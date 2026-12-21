@@ -1,0 +1,22 @@
+sampler: {chains: 4, tune: 2000, draws: 1500, target_accept: 0.95, cores: 4}
+hmm_sampler: {chains: 4, tune: 1500, draws: 1000, target_accept: 0.9, cores: 4}
+priors: {mu_sd: 2.0, sigma_sd: 1.5, beta_sd: 1.0, hmm_tau_sd: 0.5, soft_tau_sd: 0.1}
+history_length: 24
+test_meetings: ["20260128", "20260318", "20260429", "20260617", "20260729", "20260916", "20261028"]
+holdout_meeting: "20261209"
+transcript_meetings: ["2021", "20261028"]
+transcript_models: [M0, M1, M1d, M1d-cp, M1d-cps]
+
+models:
+  M1: {features: [chair, said_last, statement_last]}
+  M2: {features: [chair, said_last, statement_last, statement]}
+  M3: {features: [chair, said_last, statement_last, statement, peers]}
+  M1d: {features: [chair, statement_last], history: said}
+  M2d: {features: [chair, statement_last, statement], history: said}
+  M1d-n: {features: [chair, statement_last], history: counts}
+  M1d-c: {features: [statement_last], history: said, word_shifts: [chair]}
+  M1d-p: {features: [chair, statement_last], history: said, word_shifts: [projections]}
+  M1d+: {features: [statement_last], history: counts, word_shifts: [chair, projections]}
+  M2d+: {features: [statement_last, statement], history: counts, word_shifts: [chair, projections]}
+  M1d-cp: {features: [statement_last], history: said, word_shifts: [chair, projections]}
+  M1d-cps: {features: [statement_last], history: soft, word_shifts: [chair, projections]}

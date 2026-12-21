@@ -1,0 +1,6 @@
+{
+  "prices_inflation": ["goods inflation", "tariff inflation", "egg", "gas|gasoline|natural gas", "oil", "energy", "fuel", "diesel", "inflation expectation", "expectation", "anchor|anchored", "anchor", "stagflation", "disinflation", "overheating", "truflation", "inflation", "real wage", "commodity", "softening", "moderation", "shock"],
+  "labor_growth": ["recession", "soft landing", "layoff", "unemployment", "growth", "productivity", "consumer confidence", "confidence", "michigan", "survey", "adp", "slow down|slowdown", "spending", "earnings"],
+  "trade": ["tariff", "trade war", "china", "eu|european union", "japan|japanese|yen", "immigration", "deport|deportation", "dollar"],
+  "rates_policy": ["balance sheet", "qt|quantitative tightening", "qe|quantitative easing", "dot plot", "projection", "median", "balance of risk", "restrictive", "unchanged", "dissent", "yield curve", "r star|r*|r-star", "risk management", "recalibration", "dual", "forecast", "probability", "central bank", "pivot", "beige book", "cut", "uncertainty", "data"]
+}

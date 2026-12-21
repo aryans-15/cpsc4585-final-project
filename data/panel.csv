@@ -1,0 +1,7057 @@
+meeting,rule,opening,answers,statement
+20190130,2008|financial crisis,0,0,0
+20190130,50|fifty,0,0,0
+20190130,adp,0,0,0
+20190130,ai|artificial intelligence,0,0,0
+20190130,anchor,0,0,0
+20190130,anchor|anchored,0,0,0
+20190130,balance of risk,0,0,0
+20190130,balance sheet,12,7,0
+20190130,beige book,0,3,0
+20190130,bitcoin,0,0,0
+20190130,bitcoin|crypto,0,0,0
+20190130,central bank,0,0,0
+20190130,china,1,3,0
+20190130,citrini,0,0,0
+20190130,commodity,0,0,0
+20190130,confidence,0,4,0
+20190130,consumer confidence,0,0,0
+20190130,cook|lisa,0,0,0
+20190130,credit,0,1,0
+20190130,crypto reserve|cryptocurrency reserve,0,0,0
+20190130,crypto|cryptocurrency,0,0,0
+20190130,cut,0,1,0
+20190130,data,3,11,0
+20190130,deepseek,0,0,0
+20190130,default,0,0,0
+20190130,defense,0,0,0
+20190130,deport|deportation,0,0,0
+20190130,diesel,0,0,0
+20190130,disinflation,0,0,0
+20190130,dissent,0,0,0
+20190130,dollar,0,0,0
+20190130,dot plot,0,0,0
+20190130,dual,0,1,0
+20190130,earnings,0,0,0
+20190130,egg,0,0,0
+20190130,energy,0,0,1
+20190130,eu|european union,0,2,0
+20190130,expectation,1,0,1
+20190130,family feud|family fight,0,0,0
+20190130,forecast,0,2,0
+20190130,fort knox,0,0,0
+20190130,fraud,0,0,0
+20190130,fuel,0,0,0
+20190130,gas|gasoline|natural gas,0,0,0
+20190130,genius,0,0,0
+20190130,geopolitical,0,0,0
+20190130,gold,0,0,0
+20190130,good afternoon,1,0,0
+20190130,good day,0,0,0
+20190130,goods inflation,0,0,0
+20190130,growth,3,4,1
+20190130,immigration,0,0,0
+20190130,independence|independent,0,0,0
+20190130,inflation,8,5,1
+20190130,inflation expectation,1,0,1
+20190130,iran,0,0,0
+20190130,japan|japanese|yen,0,0,0
+20190130,judy shelton,0,0,0
+20190130,kalshi,0,0,0
+20190130,lawsuit,0,0,0
+20190130,layoff,0,1,0
+20190130,median,0,0,0
+20190130,michigan,0,0,0
+20190130,miran|stephen,0,0,0
+20190130,moderation,0,0,0
+20190130,national debt,0,0,0
+20190130,obvious,0,0,0
+20190130,oil,1,0,0
+20190130,overheating,0,0,0
+20190130,pandemic,0,0,0
+20190130,pardon,0,0,0
+20190130,pivot,0,0,0
+20190130,powell,0,0,0
+20190130,president,0,1,0
+20190130,probability,0,0,0
+20190130,productivity,0,0,0
+20190130,projection,0,0,0
+20190130,qe|quantitative easing,0,0,0
+20190130,qt|quantitative tightening,0,0,0
+20190130,r star|r*|r-star,0,0,0
+20190130,real wage,0,0,0
+20190130,recalibration,0,0,0
+20190130,recession,0,0,0
+20190130,reconciliation,0,0,0
+20190130,redemption,0,0,0
+20190130,renovation,0,0,0
+20190130,replace|replaced|replacement|replaces,0,0,0
+20190130,resign,0,0,0
+20190130,restrictive,0,0,0
+20190130,risk management,1,0,0
+20190130,shock,0,0,0
+20190130,shut down|shutdown,1,10,0
+20190130,slow down|slowdown,0,0,0
+20190130,soft landing,0,0,0
+20190130,softening,0,0,0
+20190130,spending,0,1,1
+20190130,stablecoin,0,0,0
+20190130,stagflation,0,0,0
+20190130,subpoena|subpoenaed,0,0,0
+20190130,survey,2,0,0
+20190130,tariff,0,1,0
+20190130,tariff inflation,0,0,0
+20190130,tax,0,0,0
+20190130,trade war,0,0,0
+20190130,truflation,0,0,0
+20190130,trump,0,0,0
+20190130,uncertainty,2,2,0
+20190130,unchanged,0,0,0
+20190130,unemployment,1,0,1
+20190130,volatility,0,0,0
+20190130,wife,0,0,0
+20190130,yield curve,0,0,0
+20190320,2008|financial crisis,0,2,0
+20190320,50|fifty,0,0,0
+20190320,adp,0,0,0
+20190320,ai|artificial intelligence,0,0,0
+20190320,anchor,0,0,0
+20190320,anchor|anchored,0,1,0
+20190320,balance of risk,0,0,0
+20190320,balance sheet,4,12,0
+20190320,beige book,0,0,0
+20190320,bitcoin,0,0,0
+20190320,bitcoin|crypto,0,0,0
+20190320,central bank,0,2,0
+20190320,china,1,3,0
+20190320,citrini,0,0,0
+20190320,commodity,0,0,0
+20190320,confidence,0,3,0
+20190320,consumer confidence,0,0,0
+20190320,cook|lisa,0,0,0
+20190320,credit,0,1,0
+20190320,crypto reserve|cryptocurrency reserve,0,0,0
+20190320,crypto|cryptocurrency,0,0,0
+20190320,cut,0,2,0
+20190320,data,4,8,0
+20190320,deepseek,0,0,0
+20190320,default,0,0,0
+20190320,defense,0,0,0
+20190320,deport|deportation,0,0,0
+20190320,diesel,0,0,0
+20190320,disinflation,0,0,0
+20190320,dissent,0,0,0
+20190320,dollar,0,3,0
+20190320,dot plot,1,0,0
+20190320,dual,0,0,0
+20190320,earnings,0,0,0
+20190320,egg,0,0,0
+20190320,energy,1,0,1
+20190320,eu|european union,0,2,0
+20190320,expectation,1,6,1
+20190320,family feud|family fight,0,0,0
+20190320,forecast,2,0,0
+20190320,fort knox,0,0,0
+20190320,fraud,0,0,0
+20190320,fuel,0,0,0
+20190320,gas|gasoline|natural gas,0,0,0
+20190320,genius,0,0,0
+20190320,geopolitical,0,0,0
+20190320,gold,0,0,0
+20190320,good afternoon,1,0,0
+20190320,good day,0,0,0
+20190320,goods inflation,0,0,0
+20190320,growth,13,16,1
+20190320,immigration,0,0,0
+20190320,independence|independent,0,0,0
+20190320,inflation,7,24,1
+20190320,inflation expectation,1,2,1
+20190320,iran,0,0,0
+20190320,japan|japanese|yen,0,0,0
+20190320,judy shelton,0,0,0
+20190320,kalshi,0,0,0
+20190320,lawsuit,0,0,0
+20190320,layoff,0,0,0
+20190320,median,0,0,0
+20190320,michigan,0,0,0
+20190320,miran|stephen,0,0,0
+20190320,moderation,0,0,0
+20190320,national debt,0,0,0
+20190320,obvious,0,0,0
+20190320,oil,1,1,0
+20190320,overheating,0,0,0
+20190320,pandemic,0,0,0
+20190320,pardon,0,0,0
+20190320,pivot,0,0,0
+20190320,powell,0,0,0
+20190320,president,0,0,0
+20190320,probability,0,0,0
+20190320,productivity,0,4,0
+20190320,projection,6,3,0
+20190320,qe|quantitative easing,0,0,0
+20190320,qt|quantitative tightening,0,0,0
+20190320,r star|r*|r-star,0,0,0
+20190320,real wage,0,0,0
+20190320,recalibration,0,0,0
+20190320,recession,0,1,0
+20190320,reconciliation,0,0,0
+20190320,redemption,0,0,0
+20190320,renovation,0,0,0
+20190320,replace|replaced|replacement|replaces,0,0,0
+20190320,resign,0,0,0
+20190320,restrictive,0,0,0
+20190320,risk management,0,0,0
+20190320,shock,0,1,0
+20190320,shut down|shutdown,0,0,0
+20190320,slow down|slowdown,2,1,0
+20190320,soft landing,0,0,0
+20190320,softening,0,0,0
+20190320,spending,1,2,1
+20190320,stablecoin,0,0,0
+20190320,stagflation,0,0,0
+20190320,subpoena|subpoenaed,0,0,0
+20190320,survey,0,3,0
+20190320,tariff,0,4,0
+20190320,tariff inflation,0,0,0
+20190320,tax,0,3,0
+20190320,trade war,0,0,0
+20190320,truflation,0,0,0
+20190320,trump,0,0,0
+20190320,uncertainty,0,1,0
+20190320,unchanged,0,0,0
+20190320,unemployment,2,5,1
+20190320,volatility,0,0,0
+20190320,wife,0,0,0
+20190320,yield curve,0,0,0
+20190501,2008|financial crisis,1,0,0
+20190501,50|fifty,0,0,0
+20190501,adp,0,0,0
+20190501,ai|artificial intelligence,0,0,0
+20190501,anchor,0,0,0
+20190501,anchor|anchored,0,1,0
+20190501,balance of risk,0,0,0
+20190501,balance sheet,4,1,0
+20190501,beige book,0,0,0
+20190501,bitcoin,0,0,0
+20190501,bitcoin|crypto,0,0,0
+20190501,central bank,0,1,0
+20190501,china,3,0,0
+20190501,citrini,0,0,0
+20190501,commodity,0,0,0
+20190501,confidence,0,1,0
+20190501,consumer confidence,0,0,0
+20190501,cook|lisa,0,0,0
+20190501,credit,0,0,0
+20190501,crypto reserve|cryptocurrency reserve,0,0,0
+20190501,crypto|cryptocurrency,0,0,0
+20190501,cut,0,1,0
+20190501,data,3,4,0
+20190501,deepseek,0,0,0
+20190501,default,0,1,0
+20190501,defense,0,1,0
+20190501,deport|deportation,0,0,0
+20190501,diesel,0,0,0
+20190501,disinflation,0,0,0
+20190501,dissent,0,0,0
+20190501,dollar,0,0,0
+20190501,dot plot,0,0,0
+20190501,dual,0,0,0
+20190501,earnings,0,0,0
+20190501,egg,0,0,0
+20190501,energy,2,0,1
+20190501,eu|european union,0,0,0
+20190501,expectation,2,5,1
+20190501,family feud|family fight,0,0,0
+20190501,forecast,0,0,0
+20190501,fort knox,0,0,0
+20190501,fraud,0,0,0
+20190501,fuel,0,0,0
+20190501,gas|gasoline|natural gas,0,0,0
+20190501,genius,0,0,0
+20190501,geopolitical,0,0,0
+20190501,gold,0,0,0
+20190501,good afternoon,1,0,0
+20190501,good day,0,0,0
+20190501,goods inflation,0,0,0
+20190501,growth,7,4,1
+20190501,immigration,0,0,0
+20190501,independence|independent,0,0,0
+20190501,inflation,11,34,1
+20190501,inflation expectation,0,3,1
+20190501,iran,0,0,0
+20190501,japan|japanese|yen,0,0,0
+20190501,judy shelton,0,0,0
+20190501,kalshi,0,0,0
+20190501,lawsuit,0,0,0
+20190501,layoff,0,0,0
+20190501,median,0,0,0
+20190501,michigan,0,0,0
+20190501,miran|stephen,0,0,0
+20190501,moderation,0,0,0
+20190501,national debt,0,0,0
+20190501,obvious,0,0,0
+20190501,oil,1,0,0
+20190501,overheating,0,4,0
+20190501,pandemic,0,0,0
+20190501,pardon,0,0,0
+20190501,pivot,0,0,0
+20190501,powell,0,0,0
+20190501,president,0,0,0
+20190501,probability,0,0,0
+20190501,productivity,0,7,0
+20190501,projection,0,0,0
+20190501,qe|quantitative easing,0,0,0
+20190501,qt|quantitative tightening,0,0,0
+20190501,r star|r*|r-star,0,0,0
+20190501,real wage,0,0,0
+20190501,recalibration,0,0,0
+20190501,recession,0,0,0
+20190501,reconciliation,0,0,0
+20190501,redemption,0,0,0
+20190501,renovation,0,0,0
+20190501,replace|replaced|replacement|replaces,0,0,0
+20190501,resign,0,0,0
+20190501,restrictive,0,0,0
+20190501,risk management,0,0,0
+20190501,shock,0,2,0
+20190501,shut down|shutdown,0,0,0
+20190501,slow down|slowdown,0,0,0
+20190501,soft landing,0,0,0
+20190501,softening,0,0,0
+20190501,spending,0,4,1
+20190501,stablecoin,0,0,0
+20190501,stagflation,0,0,0
+20190501,subpoena|subpoenaed,0,0,0
+20190501,survey,0,0,0
+20190501,tariff,0,0,0
+20190501,tariff inflation,0,0,0
+20190501,tax,0,0,0
+20190501,trade war,0,0,0
+20190501,truflation,0,0,0
+20190501,trump,0,0,0
+20190501,uncertainty,1,2,0
+20190501,unchanged,2,0,0
+20190501,unemployment,1,0,1
+20190501,volatility,0,0,0
+20190501,wife,0,0,0
+20190501,yield curve,0,0,0
+20190619,2008|financial crisis,0,0,0
+20190619,50|fifty,0,0,0
+20190619,adp,0,0,0
+20190619,ai|artificial intelligence,0,0,0
+20190619,anchor,0,0,0
+20190619,anchor|anchored,0,0,0
+20190619,balance of risk,0,0,0
+20190619,balance sheet,0,2,0
+20190619,beige book,0,0,0
+20190619,bitcoin,0,0,0
+20190619,bitcoin|crypto,0,0,0
+20190619,central bank,0,8,0
+20190619,china,2,1,0
+20190619,citrini,0,0,0
+20190619,commodity,0,0,0
+20190619,confidence,1,1,0
+20190619,consumer confidence,0,0,0
+20190619,cook|lisa,0,0,0
+20190619,credit,0,1,0
+20190619,crypto reserve|cryptocurrency reserve,0,0,0
+20190619,crypto|cryptocurrency,0,0,0
+20190619,cut,2,6,0
+20190619,data,5,6,0
+20190619,deepseek,0,0,0
+20190619,default,0,0,0
+20190619,defense,0,0,0
+20190619,deport|deportation,0,0,0
+20190619,diesel,0,0,0
+20190619,disinflation,0,0,0
+20190619,dissent,0,2,0
+20190619,dollar,0,4,0
+20190619,dot plot,0,0,0
+20190619,dual,0,0,0
+20190619,earnings,0,0,0
+20190619,egg,0,0,0
+20190619,energy,1,0,1
+20190619,eu|european union,0,0,0
+20190619,expectation,3,2,1
+20190619,family feud|family fight,0,0,0
+20190619,forecast,0,2,0
+20190619,fort knox,0,0,0
+20190619,fraud,0,0,0
+20190619,fuel,0,0,0
+20190619,gas|gasoline|natural gas,0,1,0
+20190619,genius,0,0,0
+20190619,geopolitical,0,0,0
+20190619,gold,0,0,0
+20190619,good afternoon,1,0,0
+20190619,good day,0,0,0
+20190619,goods inflation,0,0,0
+20190619,growth,15,6,1
+20190619,immigration,0,0,0
+20190619,independence|independent,0,1,0
+20190619,inflation,17,19,1
+20190619,inflation expectation,2,1,1
+20190619,iran,0,0,0
+20190619,japan|japanese|yen,0,0,0
+20190619,judy shelton,0,0,0
+20190619,kalshi,0,0,0
+20190619,lawsuit,0,0,0
+20190619,layoff,0,0,0
+20190619,median,0,0,0
+20190619,michigan,0,0,0
+20190619,miran|stephen,0,0,0
+20190619,moderation,0,0,0
+20190619,national debt,0,0,0
+20190619,obvious,0,0,0
+20190619,oil,0,1,0
+20190619,overheating,0,0,0
+20190619,pandemic,0,0,0
+20190619,pardon,0,0,0
+20190619,pivot,0,0,0
+20190619,powell,1,0,0
+20190619,president,0,0,0
+20190619,probability,0,0,0
+20190619,productivity,0,1,0
+20190619,projection,3,0,0
+20190619,qe|quantitative easing,0,0,0
+20190619,qt|quantitative tightening,0,0,0
+20190619,r star|r*|r-star,0,0,0
+20190619,real wage,0,0,0
+20190619,recalibration,0,0,0
+20190619,recession,0,0,0
+20190619,reconciliation,0,0,0
+20190619,redemption,0,0,0
+20190619,renovation,0,0,0
+20190619,replace|replaced|replacement|replaces,0,0,0
+20190619,resign,0,0,0
+20190619,restrictive,0,0,0
+20190619,risk management,0,0,0
+20190619,shock,0,0,0
+20190619,shut down|shutdown,0,0,0
+20190619,slow down|slowdown,0,0,0
+20190619,soft landing,0,0,0
+20190619,softening,0,0,0
+20190619,spending,1,5,1
+20190619,stablecoin,0,0,0
+20190619,stagflation,0,0,0
+20190619,subpoena|subpoenaed,0,0,0
+20190619,survey,1,3,0
+20190619,tariff,0,0,0
+20190619,tariff inflation,0,0,0
+20190619,tax,0,0,0
+20190619,trade war,0,0,0
+20190619,truflation,0,0,0
+20190619,trump,0,0,0
+20190619,uncertainty,2,2,0
+20190619,unchanged,0,0,0
+20190619,unemployment,1,4,1
+20190619,volatility,0,0,0
+20190619,wife,0,0,0
+20190619,yield curve,0,0,0
+20190731,2008|financial crisis,0,1,0
+20190731,50|fifty,0,0,0
+20190731,adp,0,0,0
+20190731,ai|artificial intelligence,0,0,0
+20190731,anchor,0,0,0
+20190731,anchor|anchored,0,0,0
+20190731,balance of risk,0,0,0
+20190731,balance sheet,0,2,0
+20190731,beige book,0,0,0
+20190731,bitcoin,0,0,0
+20190731,bitcoin|crypto,0,0,0
+20190731,central bank,1,2,0
+20190731,china,1,2,0
+20190731,citrini,0,0,0
+20190731,commodity,0,0,0
+20190731,confidence,1,7,0
+20190731,consumer confidence,0,0,0
+20190731,cook|lisa,0,0,0
+20190731,credit,0,2,0
+20190731,crypto reserve|cryptocurrency reserve,0,0,0
+20190731,crypto|cryptocurrency,0,0,0
+20190731,cut,0,12,0
+20190731,data,1,5,0
+20190731,deepseek,0,0,0
+20190731,default,0,0,0
+20190731,defense,0,0,0
+20190731,deport|deportation,0,0,0
+20190731,diesel,0,0,0
+20190731,disinflation,0,0,0
+20190731,dissent,0,0,0
+20190731,dollar,0,0,0
+20190731,dot plot,0,0,0
+20190731,dual,0,0,0
+20190731,earnings,0,0,0
+20190731,egg,0,0,0
+20190731,energy,1,0,1
+20190731,eu|european union,0,1,0
+20190731,expectation,2,0,1
+20190731,family feud|family fight,0,0,0
+20190731,forecast,0,1,0
+20190731,fort knox,0,0,0
+20190731,fraud,0,0,0
+20190731,fuel,0,0,0
+20190731,gas|gasoline|natural gas,0,0,0
+20190731,genius,0,0,0
+20190731,geopolitical,0,0,0
+20190731,gold,0,0,0
+20190731,good afternoon,1,0,0
+20190731,good day,0,0,0
+20190731,goods inflation,0,0,0
+20190731,growth,7,17,1
+20190731,immigration,0,0,0
+20190731,independence|independent,0,1,0
+20190731,inflation,14,10,1
+20190731,inflation expectation,0,0,1
+20190731,iran,0,0,0
+20190731,japan|japanese|yen,0,0,0
+20190731,judy shelton,0,0,0
+20190731,kalshi,0,0,0
+20190731,lawsuit,0,0,0
+20190731,layoff,0,0,0
+20190731,median,1,0,0
+20190731,michigan,0,0,0
+20190731,miran|stephen,0,0,0
+20190731,moderation,0,0,0
+20190731,national debt,0,0,0
+20190731,obvious,0,0,0
+20190731,oil,0,0,0
+20190731,overheating,0,1,0
+20190731,pandemic,0,0,0
+20190731,pardon,0,0,0
+20190731,pivot,0,0,0
+20190731,powell,0,0,0
+20190731,president,0,0,0
+20190731,probability,0,0,0
+20190731,productivity,0,0,0
+20190731,projection,0,0,0
+20190731,qe|quantitative easing,0,0,0
+20190731,qt|quantitative tightening,0,0,0
+20190731,r star|r*|r-star,0,1,0
+20190731,real wage,0,0,0
+20190731,recalibration,0,0,0
+20190731,recession,0,1,0
+20190731,reconciliation,0,0,0
+20190731,redemption,0,0,0
+20190731,renovation,0,0,0
+20190731,replace|replaced|replacement|replaces,0,0,0
+20190731,resign,0,0,0
+20190731,restrictive,0,0,0
+20190731,risk management,0,1,0
+20190731,shock,0,0,0
+20190731,shut down|shutdown,0,0,0
+20190731,slow down|slowdown,0,2,0
+20190731,soft landing,0,0,0
+20190731,softening,0,0,0
+20190731,spending,1,0,1
+20190731,stablecoin,0,0,0
+20190731,stagflation,0,0,0
+20190731,subpoena|subpoenaed,0,0,0
+20190731,survey,0,0,0
+20190731,tariff,0,1,0
+20190731,tariff inflation,0,0,0
+20190731,tax,0,0,0
+20190731,trade war,0,0,0
+20190731,truflation,0,0,0
+20190731,trump,0,0,0
+20190731,uncertainty,4,5,0
+20190731,unchanged,0,0,0
+20190731,unemployment,4,1,1
+20190731,volatility,0,0,0
+20190731,wife,0,0,0
+20190731,yield curve,0,0,0
+20190918,2008|financial crisis,0,2,0
+20190918,50|fifty,0,0,0
+20190918,adp,0,0,0
+20190918,ai|artificial intelligence,0,0,0
+20190918,anchor,0,0,0
+20190918,anchor|anchored,0,0,0
+20190918,balance of risk,0,0,0
+20190918,balance sheet,0,2,0
+20190918,beige book,0,1,0
+20190918,bitcoin,0,0,0
+20190918,bitcoin|crypto,0,0,0
+20190918,central bank,0,0,0
+20190918,china,1,1,0
+20190918,citrini,0,0,0
+20190918,commodity,0,0,0
+20190918,confidence,1,4,0
+20190918,consumer confidence,1,0,0
+20190918,cook|lisa,0,0,0
+20190918,credit,0,0,0
+20190918,crypto reserve|cryptocurrency reserve,0,0,0
+20190918,crypto|cryptocurrency,0,0,0
+20190918,cut,0,6,0
+20190918,data,0,13,0
+20190918,deepseek,0,0,0
+20190918,default,0,0,0
+20190918,defense,0,0,0
+20190918,deport|deportation,0,0,0
+20190918,diesel,0,0,0
+20190918,disinflation,0,0,0
+20190918,dissent,0,0,0
+20190918,dollar,0,0,0
+20190918,dot plot,0,0,0
+20190918,dual,0,0,0
+20190918,earnings,0,0,0
+20190918,egg,0,0,0
+20190918,energy,1,0,1
+20190918,eu|european union,0,1,0
+20190918,expectation,3,3,1
+20190918,family feud|family fight,0,0,0
+20190918,forecast,1,3,0
+20190918,fort knox,0,0,0
+20190918,fraud,0,0,0
+20190918,fuel,0,0,0
+20190918,gas|gasoline|natural gas,0,0,0
+20190918,genius,0,0,0
+20190918,geopolitical,1,3,0
+20190918,gold,0,0,0
+20190918,good afternoon,1,0,0
+20190918,good day,0,0,0
+20190918,goods inflation,0,0,0
+20190918,growth,5,20,0
+20190918,immigration,0,0,0
+20190918,independence|independent,0,2,0
+20190918,inflation,14,3,1
+20190918,inflation expectation,2,0,1
+20190918,iran,0,0,0
+20190918,japan|japanese|yen,0,0,0
+20190918,judy shelton,0,0,0
+20190918,kalshi,0,0,0
+20190918,lawsuit,0,0,0
+20190918,layoff,0,0,0
+20190918,median,4,0,0
+20190918,michigan,0,0,0
+20190918,miran|stephen,0,0,0
+20190918,moderation,0,0,0
+20190918,national debt,0,0,0
+20190918,obvious,0,0,0
+20190918,oil,0,0,0
+20190918,overheating,0,0,0
+20190918,pandemic,0,0,0
+20190918,pardon,0,0,0
+20190918,pivot,0,0,0
+20190918,powell,1,0,0
+20190918,president,0,0,0
+20190918,probability,0,0,0
+20190918,productivity,0,1,0
+20190918,projection,5,0,0
+20190918,qe|quantitative easing,0,0,0
+20190918,qt|quantitative tightening,0,0,0
+20190918,r star|r*|r-star,0,0,0
+20190918,real wage,0,0,0
+20190918,recalibration,0,0,0
+20190918,recession,0,2,0
+20190918,reconciliation,0,0,0
+20190918,redemption,0,0,0
+20190918,renovation,0,0,0
+20190918,replace|replaced|replacement|replaces,0,0,0
+20190918,resign,0,0,0
+20190918,restrictive,0,0,0
+20190918,risk management,0,1,0
+20190918,shock,0,1,0
+20190918,shut down|shutdown,0,0,0
+20190918,slow down|slowdown,0,0,0
+20190918,soft landing,0,0,0
+20190918,softening,0,0,0
+20190918,spending,2,2,1
+20190918,stablecoin,0,0,0
+20190918,stagflation,0,0,0
+20190918,subpoena|subpoenaed,0,0,0
+20190918,survey,0,0,0
+20190918,tariff,1,2,0
+20190918,tariff inflation,0,0,0
+20190918,tax,1,2,0
+20190918,trade war,0,0,0
+20190918,truflation,0,0,0
+20190918,trump,0,0,0
+20190918,uncertainty,4,8,0
+20190918,unchanged,0,0,0
+20190918,unemployment,2,0,1
+20190918,volatility,0,2,0
+20190918,wife,0,0,0
+20190918,yield curve,0,5,0
+20191030,2008|financial crisis,1,1,0
+20191030,50|fifty,0,0,0
+20191030,adp,0,0,0
+20191030,ai|artificial intelligence,0,0,0
+20191030,anchor,0,0,0
+20191030,anchor|anchored,0,3,0
+20191030,balance of risk,0,0,0
+20191030,balance sheet,1,1,0
+20191030,beige book,0,1,0
+20191030,bitcoin,0,0,0
+20191030,bitcoin|crypto,0,0,0
+20191030,central bank,0,0,0
+20191030,china,0,2,0
+20191030,citrini,0,0,0
+20191030,commodity,0,0,0
+20191030,confidence,1,5,0
+20191030,consumer confidence,1,1,0
+20191030,cook|lisa,0,0,0
+20191030,credit,0,1,0
+20191030,crypto reserve|cryptocurrency reserve,0,0,0
+20191030,crypto|cryptocurrency,0,0,0
+20191030,cut,0,2,0
+20191030,data,0,5,0
+20191030,deepseek,0,0,0
+20191030,default,0,0,0
+20191030,defense,0,0,0
+20191030,deport|deportation,0,0,0
+20191030,diesel,0,0,0
+20191030,disinflation,0,0,0
+20191030,dissent,0,0,0
+20191030,dollar,0,0,0
+20191030,dot plot,0,0,0
+20191030,dual,0,0,0
+20191030,earnings,0,0,0
+20191030,egg,0,0,0
+20191030,energy,0,0,1
+20191030,eu|european union,0,0,0
+20191030,expectation,2,7,1
+20191030,family feud|family fight,0,0,0
+20191030,forecast,0,0,0
+20191030,fort knox,0,0,0
+20191030,fraud,0,0,0
+20191030,fuel,0,0,0
+20191030,gas|gasoline|natural gas,0,0,0
+20191030,genius,0,0,0
+20191030,geopolitical,0,0,0
+20191030,gold,0,0,0
+20191030,good afternoon,1,0,0
+20191030,good day,0,0,0
+20191030,goods inflation,0,0,0
+20191030,growth,4,15,0
+20191030,immigration,0,0,0
+20191030,independence|independent,0,0,0
+20191030,inflation,12,33,1
+20191030,inflation expectation,2,6,1
+20191030,iran,0,0,0
+20191030,japan|japanese|yen,0,1,0
+20191030,judy shelton,0,0,0
+20191030,kalshi,0,0,0
+20191030,lawsuit,0,0,0
+20191030,layoff,0,1,0
+20191030,median,0,0,0
+20191030,michigan,0,0,0
+20191030,miran|stephen,0,0,0
+20191030,moderation,0,0,0
+20191030,national debt,0,0,0
+20191030,obvious,0,0,0
+20191030,oil,0,0,0
+20191030,overheating,0,0,0
+20191030,pandemic,0,0,0
+20191030,pardon,0,0,0
+20191030,pivot,0,0,0
+20191030,powell,0,0,0
+20191030,president,0,0,0
+20191030,probability,0,0,0
+20191030,productivity,0,0,0
+20191030,projection,0,0,0
+20191030,qe|quantitative easing,0,0,0
+20191030,qt|quantitative tightening,0,0,0
+20191030,r star|r*|r-star,0,0,0
+20191030,real wage,0,0,0
+20191030,recalibration,0,0,0
+20191030,recession,0,0,0
+20191030,reconciliation,0,0,0
+20191030,redemption,0,0,0
+20191030,renovation,0,0,0
+20191030,replace|replaced|replacement|replaces,0,0,0
+20191030,resign,0,0,0
+20191030,restrictive,0,0,0
+20191030,risk management,0,0,0
+20191030,shock,0,0,0
+20191030,shut down|shutdown,0,0,0
+20191030,slow down|slowdown,0,1,0
+20191030,soft landing,0,0,0
+20191030,softening,0,0,0
+20191030,spending,2,3,1
+20191030,stablecoin,0,0,0
+20191030,stagflation,0,0,0
+20191030,subpoena|subpoenaed,0,0,0
+20191030,survey,0,2,0
+20191030,tariff,0,0,0
+20191030,tariff inflation,0,0,0
+20191030,tax,0,0,0
+20191030,trade war,0,0,0
+20191030,truflation,0,0,0
+20191030,trump,0,0,0
+20191030,uncertainty,0,3,0
+20191030,unchanged,0,0,0
+20191030,unemployment,1,4,1
+20191030,volatility,0,1,0
+20191030,wife,0,0,0
+20191030,yield curve,0,0,0
+20191211,2008|financial crisis,0,0,0
+20191211,50|fifty,0,1,0
+20191211,adp,0,0,0
+20191211,ai|artificial intelligence,0,0,0
+20191211,anchor,0,0,0
+20191211,anchor|anchored,0,1,0
+20191211,balance of risk,0,0,0
+20191211,balance sheet,0,1,0
+20191211,beige book,0,1,0
+20191211,bitcoin,0,0,0
+20191211,bitcoin|crypto,0,0,0
+20191211,central bank,0,0,0
+20191211,china,0,3,0
+20191211,citrini,0,0,0
+20191211,commodity,0,0,0
+20191211,confidence,1,2,0
+20191211,consumer confidence,1,0,0
+20191211,cook|lisa,0,0,0
+20191211,credit,0,1,0
+20191211,crypto reserve|cryptocurrency reserve,0,0,0
+20191211,crypto|cryptocurrency,0,0,0
+20191211,cut,0,4,0
+20191211,data,0,2,0
+20191211,deepseek,0,0,0
+20191211,default,0,0,0
+20191211,defense,0,0,0
+20191211,deport|deportation,0,0,0
+20191211,diesel,0,0,0
+20191211,disinflation,0,0,0
+20191211,dissent,0,0,0
+20191211,dollar,0,1,0
+20191211,dot plot,0,0,0
+20191211,dual,0,0,0
+20191211,earnings,0,1,0
+20191211,egg,0,0,0
+20191211,energy,1,0,1
+20191211,eu|european union,0,0,0
+20191211,expectation,2,3,1
+20191211,family feud|family fight,0,0,0
+20191211,forecast,0,1,0
+20191211,fort knox,0,0,0
+20191211,fraud,0,0,0
+20191211,fuel,0,0,0
+20191211,gas|gasoline|natural gas,0,0,0
+20191211,genius,0,0,0
+20191211,geopolitical,0,0,0
+20191211,gold,0,0,0
+20191211,good afternoon,1,0,0
+20191211,good day,0,0,0
+20191211,goods inflation,0,0,0
+20191211,growth,7,1,0
+20191211,immigration,0,0,0
+20191211,independence|independent,0,0,0
+20191211,inflation,17,40,1
+20191211,inflation expectation,1,2,1
+20191211,iran,0,0,0
+20191211,japan|japanese|yen,0,0,0
+20191211,judy shelton,0,0,0
+20191211,kalshi,0,0,0
+20191211,lawsuit,0,0,0
+20191211,layoff,0,0,0
+20191211,median,4,2,0
+20191211,michigan,0,0,0
+20191211,miran|stephen,0,0,0
+20191211,moderation,0,0,0
+20191211,national debt,0,0,0
+20191211,obvious,0,1,0
+20191211,oil,0,0,0
+20191211,overheating,0,0,0
+20191211,pandemic,0,0,0
+20191211,pardon,0,0,0
+20191211,pivot,0,0,0
+20191211,powell,0,1,0
+20191211,president,0,0,0
+20191211,probability,0,0,0
+20191211,productivity,0,4,0
+20191211,projection,5,0,0
+20191211,qe|quantitative easing,0,0,0
+20191211,qt|quantitative tightening,0,0,0
+20191211,r star|r*|r-star,0,0,0
+20191211,real wage,0,0,0
+20191211,recalibration,0,0,0
+20191211,recession,0,0,0
+20191211,reconciliation,0,0,0
+20191211,redemption,0,0,0
+20191211,renovation,0,0,0
+20191211,replace|replaced|replacement|replaces,0,0,0
+20191211,resign,0,0,0
+20191211,restrictive,0,1,0
+20191211,risk management,0,0,0
+20191211,shock,0,0,0
+20191211,shut down|shutdown,0,0,0
+20191211,slow down|slowdown,0,1,0
+20191211,soft landing,0,0,0
+20191211,softening,0,0,0
+20191211,spending,1,0,1
+20191211,stablecoin,0,0,0
+20191211,stagflation,0,0,0
+20191211,subpoena|subpoenaed,0,0,0
+20191211,survey,0,0,0
+20191211,tariff,0,1,0
+20191211,tariff inflation,0,0,0
+20191211,tax,0,0,0
+20191211,trade war,0,0,0
+20191211,truflation,0,0,0
+20191211,trump,0,0,0
+20191211,uncertainty,0,5,0
+20191211,unchanged,1,0,0
+20191211,unemployment,3,12,1
+20191211,volatility,0,3,0
+20191211,wife,0,0,0
+20191211,yield curve,0,1,0
+20200129,2008|financial crisis,0,2,0
+20200129,50|fifty,0,1,0
+20200129,adp,0,0,0
+20200129,ai|artificial intelligence,0,0,0
+20200129,anchor,0,0,0
+20200129,anchor|anchored,0,0,0
+20200129,balance of risk,0,0,0
+20200129,balance sheet,1,0,0
+20200129,beige book,0,0,0
+20200129,bitcoin,0,0,0
+20200129,bitcoin|crypto,0,0,0
+20200129,central bank,0,3,0
+20200129,china,0,8,0
+20200129,citrini,0,0,0
+20200129,commodity,0,0,0
+20200129,confidence,1,1,0
+20200129,consumer confidence,1,0,0
+20200129,cook|lisa,0,0,0
+20200129,credit,0,0,0
+20200129,crypto reserve|cryptocurrency reserve,0,0,0
+20200129,crypto|cryptocurrency,0,0,0
+20200129,cut,0,0,0
+20200129,data,1,1,0
+20200129,deepseek,0,0,0
+20200129,default,0,0,0
+20200129,defense,0,0,0
+20200129,deport|deportation,0,0,0
+20200129,diesel,0,0,0
+20200129,disinflation,0,0,0
+20200129,dissent,0,0,0
+20200129,dollar,0,0,0
+20200129,dot plot,0,0,0
+20200129,dual,0,1,0
+20200129,earnings,0,0,0
+20200129,egg,0,0,0
+20200129,energy,1,0,1
+20200129,eu|european union,0,0,0
+20200129,expectation,1,1,1
+20200129,family feud|family fight,0,0,0
+20200129,forecast,0,1,0
+20200129,fort knox,0,0,0
+20200129,fraud,0,0,0
+20200129,fuel,0,0,0
+20200129,gas|gasoline|natural gas,0,0,0
+20200129,genius,0,0,0
+20200129,geopolitical,0,0,0
+20200129,gold,0,0,0
+20200129,good afternoon,1,0,0
+20200129,good day,0,0,0
+20200129,goods inflation,0,0,0
+20200129,growth,7,15,0
+20200129,immigration,0,0,0
+20200129,independence|independent,0,0,0
+20200129,inflation,11,12,1
+20200129,inflation expectation,1,0,1
+20200129,iran,0,0,0
+20200129,japan|japanese|yen,0,0,0
+20200129,judy shelton,0,0,0
+20200129,kalshi,0,0,0
+20200129,lawsuit,0,0,0
+20200129,layoff,0,0,0
+20200129,median,0,0,0
+20200129,michigan,0,0,0
+20200129,miran|stephen,0,0,0
+20200129,moderation,0,0,0
+20200129,national debt,0,0,0
+20200129,obvious,0,0,0
+20200129,oil,0,0,0
+20200129,overheating,0,0,0
+20200129,pandemic,0,0,0
+20200129,pardon,0,0,0
+20200129,pivot,0,0,0
+20200129,powell,0,0,0
+20200129,president,0,0,0
+20200129,probability,0,0,0
+20200129,productivity,0,1,0
+20200129,projection,1,1,0
+20200129,qe|quantitative easing,0,0,0
+20200129,qt|quantitative tightening,0,0,0
+20200129,r star|r*|r-star,0,0,0
+20200129,real wage,0,0,0
+20200129,recalibration,0,0,0
+20200129,recession,0,0,0
+20200129,reconciliation,0,0,0
+20200129,redemption,0,0,0
+20200129,renovation,0,0,0
+20200129,replace|replaced|replacement|replaces,0,0,0
+20200129,resign,0,0,0
+20200129,restrictive,0,0,0
+20200129,risk management,0,0,0
+20200129,shock,0,1,0
+20200129,shut down|shutdown,0,0,0
+20200129,slow down|slowdown,0,0,0
+20200129,soft landing,0,0,0
+20200129,softening,0,0,0
+20200129,spending,2,0,1
+20200129,stablecoin,0,0,0
+20200129,stagflation,0,0,0
+20200129,subpoena|subpoenaed,0,0,0
+20200129,survey,0,0,0
+20200129,tariff,0,0,0
+20200129,tariff inflation,0,0,0
+20200129,tax,0,1,0
+20200129,trade war,0,0,0
+20200129,truflation,0,0,0
+20200129,trump,0,0,0
+20200129,uncertainty,0,4,0
+20200129,unchanged,1,0,0
+20200129,unemployment,1,7,1
+20200129,volatility,0,6,0
+20200129,wife,0,0,0
+20200129,yield curve,0,0,0
+20200429,2008|financial crisis,0,2,0
+20200429,50|fifty,0,0,0
+20200429,adp,0,0,0
+20200429,ai|artificial intelligence,0,0,0
+20200429,anchor,0,0,0
+20200429,anchor|anchored,0,1,0
+20200429,balance of risk,0,0,0
+20200429,balance sheet,0,0,0
+20200429,beige book,0,0,0
+20200429,bitcoin,0,0,0
+20200429,bitcoin|crypto,0,0,0
+20200429,central bank,0,0,0
+20200429,china,0,0,0
+20200429,citrini,0,0,0
+20200429,commodity,0,0,0
+20200429,confidence,0,3,0
+20200429,consumer confidence,0,0,0
+20200429,cook|lisa,0,0,0
+20200429,credit,8,6,1
+20200429,crypto reserve|cryptocurrency reserve,0,0,0
+20200429,crypto|cryptocurrency,0,0,0
+20200429,cut,1,1,0
+20200429,data,0,4,0
+20200429,deepseek,0,0,0
+20200429,default,0,0,0
+20200429,defense,0,0,0
+20200429,deport|deportation,0,0,0
+20200429,diesel,0,0,0
+20200429,disinflation,0,0,0
+20200429,dissent,0,0,0
+20200429,dollar,0,1,0
+20200429,dot plot,0,0,0
+20200429,dual,0,0,0
+20200429,earnings,0,1,0
+20200429,egg,0,0,0
+20200429,energy,1,2,0
+20200429,eu|european union,0,0,0
+20200429,expectation,1,3,1
+20200429,family feud|family fight,0,0,0
+20200429,forecast,0,1,0
+20200429,fort knox,0,0,0
+20200429,fraud,0,0,0
+20200429,fuel,0,0,0
+20200429,gas|gasoline|natural gas,0,0,0
+20200429,genius,0,0,0
+20200429,geopolitical,0,0,0
+20200429,gold,0,0,0
+20200429,good afternoon,1,0,0
+20200429,good day,0,0,0
+20200429,goods inflation,0,0,0
+20200429,growth,0,0,0
+20200429,immigration,0,0,0
+20200429,independence|independent,0,0,0
+20200429,inflation,1,13,1
+20200429,inflation expectation,0,3,1
+20200429,iran,0,0,0
+20200429,japan|japanese|yen,0,0,0
+20200429,judy shelton,0,0,0
+20200429,kalshi,0,0,0
+20200429,lawsuit,0,0,0
+20200429,layoff,0,0,0
+20200429,median,0,0,0
+20200429,michigan,0,0,0
+20200429,miran|stephen,0,0,0
+20200429,moderation,0,0,0
+20200429,national debt,0,0,0
+20200429,obvious,0,0,0
+20200429,oil,0,0,1
+20200429,overheating,0,0,0
+20200429,pandemic,0,0,0
+20200429,pardon,0,0,0
+20200429,pivot,0,0,0
+20200429,powell,0,0,0
+20200429,president,0,0,0
+20200429,probability,0,0,0
+20200429,productivity,0,0,0
+20200429,projection,0,0,0
+20200429,qe|quantitative easing,0,0,0
+20200429,qt|quantitative tightening,0,0,0
+20200429,r star|r*|r-star,0,0,0
+20200429,real wage,0,0,0
+20200429,recalibration,0,0,0
+20200429,recession,0,1,0
+20200429,reconciliation,0,0,0
+20200429,redemption,0,0,0
+20200429,renovation,0,0,0
+20200429,replace|replaced|replacement|replaces,0,0,0
+20200429,resign,0,0,0
+20200429,restrictive,0,0,0
+20200429,risk management,0,0,0
+20200429,shock,0,4,0
+20200429,shut down|shutdown,0,0,0
+20200429,slow down|slowdown,0,0,0
+20200429,soft landing,0,0,0
+20200429,softening,0,0,0
+20200429,spending,2,4,0
+20200429,stablecoin,0,0,0
+20200429,stagflation,0,0,0
+20200429,subpoena|subpoenaed,0,0,0
+20200429,survey,0,1,0
+20200429,tariff,0,0,0
+20200429,tariff inflation,0,0,0
+20200429,tax,1,0,0
+20200429,trade war,0,0,0
+20200429,truflation,0,0,0
+20200429,trump,0,0,0
+20200429,uncertainty,0,3,0
+20200429,unchanged,0,0,0
+20200429,unemployment,1,9,0
+20200429,volatility,0,2,0
+20200429,wife,0,0,0
+20200429,yield curve,0,0,0
+20200610,2008|financial crisis,1,1,0
+20200610,50|fifty,0,1,0
+20200610,adp,0,0,0
+20200610,ai|artificial intelligence,0,0,0
+20200610,anchor,0,0,0
+20200610,anchor|anchored,0,0,0
+20200610,balance of risk,0,0,0
+20200610,balance sheet,0,0,0
+20200610,beige book,0,0,0
+20200610,bitcoin,0,0,0
+20200610,bitcoin|crypto,0,0,0
+20200610,central bank,0,0,0
+20200610,china,0,1,0
+20200610,citrini,0,0,0
+20200610,commodity,0,0,0
+20200610,confidence,1,2,0
+20200610,consumer confidence,0,0,0
+20200610,cook|lisa,0,0,0
+20200610,credit,8,4,1
+20200610,crypto reserve|cryptocurrency reserve,0,0,0
+20200610,crypto|cryptocurrency,0,0,0
+20200610,cut,1,2,0
+20200610,data,0,8,0
+20200610,deepseek,0,0,0
+20200610,default,0,0,0
+20200610,defense,0,0,0
+20200610,deport|deportation,0,0,0
+20200610,diesel,0,0,0
+20200610,disinflation,0,0,0
+20200610,dissent,0,0,0
+20200610,dollar,0,0,0
+20200610,dot plot,0,1,0
+20200610,dual,0,0,0
+20200610,earnings,0,0,0
+20200610,egg,0,0,0
+20200610,energy,0,0,0
+20200610,eu|european union,0,0,0
+20200610,expectation,3,3,1
+20200610,family feud|family fight,0,0,0
+20200610,forecast,1,4,0
+20200610,fort knox,0,0,0
+20200610,fraud,0,0,0
+20200610,fuel,0,0,0
+20200610,gas|gasoline|natural gas,0,0,0
+20200610,genius,0,0,0
+20200610,geopolitical,0,0,0
+20200610,gold,0,0,0
+20200610,good afternoon,1,0,0
+20200610,good day,0,0,0
+20200610,goods inflation,0,0,0
+20200610,growth,0,4,0
+20200610,immigration,0,0,0
+20200610,independence|independent,0,0,0
+20200610,inflation,2,11,1
+20200610,inflation expectation,1,0,1
+20200610,iran,0,1,0
+20200610,japan|japanese|yen,0,0,0
+20200610,judy shelton,0,0,0
+20200610,kalshi,0,0,0
+20200610,lawsuit,0,0,0
+20200610,layoff,1,0,0
+20200610,median,0,1,0
+20200610,michigan,0,0,0
+20200610,miran|stephen,0,0,0
+20200610,moderation,0,0,0
+20200610,national debt,0,0,0
+20200610,obvious,0,0,0
+20200610,oil,0,0,1
+20200610,overheating,0,0,0
+20200610,pandemic,2,8,0
+20200610,pardon,0,0,0
+20200610,pivot,0,0,0
+20200610,powell,0,1,0
+20200610,president,0,0,0
+20200610,probability,0,0,0
+20200610,productivity,0,0,0
+20200610,projection,1,0,0
+20200610,qe|quantitative easing,0,0,0
+20200610,qt|quantitative tightening,0,0,0
+20200610,r star|r*|r-star,0,0,0
+20200610,real wage,0,0,0
+20200610,recalibration,0,0,0
+20200610,recession,0,0,0
+20200610,reconciliation,0,0,0
+20200610,redemption,0,0,0
+20200610,renovation,0,0,0
+20200610,replace|replaced|replacement|replaces,0,0,0
+20200610,resign,0,0,0
+20200610,restrictive,0,0,0
+20200610,risk management,0,0,0
+20200610,shock,0,3,0
+20200610,shut down|shutdown,0,0,0
+20200610,slow down|slowdown,0,0,0
+20200610,soft landing,0,0,0
+20200610,softening,0,0,0
+20200610,spending,3,1,0
+20200610,stablecoin,0,0,0
+20200610,stagflation,0,0,0
+20200610,subpoena|subpoenaed,0,0,0
+20200610,survey,0,1,0
+20200610,tariff,0,0,0
+20200610,tariff inflation,0,0,0
+20200610,tax,1,2,0
+20200610,trade war,0,0,0
+20200610,truflation,0,0,0
+20200610,trump,0,0,0
+20200610,uncertainty,2,1,0
+20200610,unchanged,0,0,0
+20200610,unemployment,6,23,0
+20200610,volatility,0,0,0
+20200610,wife,0,0,0
+20200610,yield curve,1,1,0
+20200729,2008|financial crisis,1,2,0
+20200729,50|fifty,0,4,0
+20200729,adp,0,0,0
+20200729,ai|artificial intelligence,0,0,0
+20200729,anchor,0,0,0
+20200729,anchor|anchored,0,0,0
+20200729,balance of risk,0,0,0
+20200729,balance sheet,0,3,0
+20200729,beige book,0,0,0
+20200729,bitcoin,0,0,0
+20200729,bitcoin|crypto,0,0,0
+20200729,central bank,0,1,0
+20200729,china,0,0,0
+20200729,citrini,0,0,0
+20200729,commodity,0,0,0
+20200729,confidence,0,0,0
+20200729,consumer confidence,0,0,0
+20200729,cook|lisa,0,0,0
+20200729,credit,7,5,1
+20200729,crypto reserve|cryptocurrency reserve,0,0,0
+20200729,crypto|cryptocurrency,0,0,0
+20200729,cut,1,1,0
+20200729,data,0,14,0
+20200729,deepseek,0,0,0
+20200729,default,0,0,0
+20200729,defense,0,0,0
+20200729,deport|deportation,0,0,0
+20200729,diesel,0,0,0
+20200729,disinflation,0,0,0
+20200729,dissent,0,0,0
+20200729,dollar,0,3,0
+20200729,dot plot,0,0,0
+20200729,dual,0,0,0
+20200729,earnings,0,1,0
+20200729,egg,0,0,0
+20200729,energy,0,0,0
+20200729,eu|european union,0,0,0
+20200729,expectation,1,0,1
+20200729,family feud|family fight,0,0,0
+20200729,forecast,0,0,0
+20200729,fort knox,0,0,0
+20200729,fraud,0,0,0
+20200729,fuel,0,0,0
+20200729,gas|gasoline|natural gas,0,1,0
+20200729,genius,0,0,0
+20200729,geopolitical,0,0,0
+20200729,gold,0,0,0
+20200729,good afternoon,1,0,0
+20200729,good day,0,0,0
+20200729,goods inflation,0,0,0
+20200729,growth,1,4,0
+20200729,immigration,0,0,0
+20200729,independence|independent,0,0,0
+20200729,inflation,2,4,1
+20200729,inflation expectation,0,0,1
+20200729,iran,0,0,0
+20200729,japan|japanese|yen,0,1,0
+20200729,judy shelton,0,0,0
+20200729,kalshi,0,0,0
+20200729,lawsuit,0,0,0
+20200729,layoff,1,0,0
+20200729,median,0,0,0
+20200729,michigan,0,0,0
+20200729,miran|stephen,0,0,0
+20200729,moderation,0,0,0
+20200729,national debt,0,0,0
+20200729,obvious,0,1,0
+20200729,oil,0,0,1
+20200729,overheating,0,0,0
+20200729,pandemic,7,14,0
+20200729,pardon,0,0,0
+20200729,pivot,0,0,0
+20200729,powell,0,0,0
+20200729,president,0,0,0
+20200729,probability,0,0,0
+20200729,productivity,0,0,0
+20200729,projection,0,0,0
+20200729,qe|quantitative easing,0,1,0
+20200729,qt|quantitative tightening,0,0,0
+20200729,r star|r*|r-star,0,0,0
+20200729,real wage,0,0,0
+20200729,recalibration,0,0,0
+20200729,recession,0,0,0
+20200729,reconciliation,0,0,0
+20200729,redemption,0,0,0
+20200729,renovation,0,0,0
+20200729,replace|replaced|replacement|replaces,0,1,0
+20200729,resign,0,0,0
+20200729,restrictive,0,0,0
+20200729,risk management,0,0,0
+20200729,shock,0,3,0
+20200729,shut down|shutdown,0,1,0
+20200729,slow down|slowdown,0,2,0
+20200729,soft landing,0,0,0
+20200729,softening,0,1,0
+20200729,spending,5,8,0
+20200729,stablecoin,0,0,0
+20200729,stagflation,0,0,0
+20200729,subpoena|subpoenaed,0,0,0
+20200729,survey,0,2,0
+20200729,tariff,0,0,0
+20200729,tariff inflation,0,0,0
+20200729,tax,1,0,0
+20200729,trade war,0,0,0
+20200729,truflation,0,0,0
+20200729,trump,0,0,0
+20200729,uncertainty,1,1,0
+20200729,unchanged,0,0,0
+20200729,unemployment,2,7,0
+20200729,volatility,0,0,0
+20200729,wife,0,0,0
+20200729,yield curve,0,0,0
+20200916,2008|financial crisis,0,2,0
+20200916,50|fifty,0,0,0
+20200916,adp,0,0,0
+20200916,ai|artificial intelligence,0,0,0
+20200916,anchor,0,1,0
+20200916,anchor|anchored,2,1,1
+20200916,balance of risk,0,2,0
+20200916,balance sheet,0,1,0
+20200916,beige book,0,0,0
+20200916,bitcoin,0,0,0
+20200916,bitcoin|crypto,0,0,0
+20200916,central bank,0,3,0
+20200916,china,0,0,0
+20200916,citrini,0,0,0
+20200916,commodity,0,0,0
+20200916,confidence,0,4,0
+20200916,consumer confidence,0,0,0
+20200916,cook|lisa,0,0,0
+20200916,credit,5,5,1
+20200916,crypto reserve|cryptocurrency reserve,0,0,0
+20200916,crypto|cryptocurrency,0,0,0
+20200916,cut,0,1,0
+20200916,data,0,5,0
+20200916,deepseek,0,0,0
+20200916,default,0,1,0
+20200916,defense,0,4,0
+20200916,deport|deportation,0,0,0
+20200916,diesel,0,0,0
+20200916,disinflation,0,0,0
+20200916,dissent,0,0,0
+20200916,dollar,0,0,0
+20200916,dot plot,0,0,0
+20200916,dual,0,0,0
+20200916,earnings,0,0,0
+20200916,egg,0,0,0
+20200916,energy,0,0,0
+20200916,eu|european union,0,0,0
+20200916,expectation,4,7,1
+20200916,family feud|family fight,0,0,0
+20200916,forecast,1,3,0
+20200916,fort knox,0,0,0
+20200916,fraud,0,0,0
+20200916,fuel,0,0,0
+20200916,gas|gasoline|natural gas,0,0,0
+20200916,genius,0,0,0
+20200916,geopolitical,0,0,0
+20200916,gold,0,0,0
+20200916,good afternoon,1,0,0
+20200916,good day,0,0,0
+20200916,goods inflation,0,0,0
+20200916,growth,1,1,0
+20200916,immigration,0,0,0
+20200916,independence|independent,0,0,0
+20200916,inflation,14,34,1
+20200916,inflation expectation,3,2,1
+20200916,iran,0,0,0
+20200916,japan|japanese|yen,0,0,0
+20200916,judy shelton,0,0,0
+20200916,kalshi,0,0,0
+20200916,lawsuit,0,0,0
+20200916,layoff,0,0,0
+20200916,median,2,1,0
+20200916,michigan,0,0,0
+20200916,miran|stephen,0,0,0
+20200916,moderation,0,0,0
+20200916,national debt,0,0,0
+20200916,obvious,0,0,0
+20200916,oil,0,0,1
+20200916,overheating,0,0,0
+20200916,pandemic,6,5,1
+20200916,pardon,0,0,0
+20200916,pivot,0,0,0
+20200916,powell,0,0,0
+20200916,president,0,1,0
+20200916,probability,0,0,0
+20200916,productivity,0,0,0
+20200916,projection,3,2,0
+20200916,qe|quantitative easing,0,2,0
+20200916,qt|quantitative tightening,0,0,0
+20200916,r star|r*|r-star,0,0,0
+20200916,real wage,0,0,0
+20200916,recalibration,0,0,0
+20200916,recession,0,0,0
+20200916,reconciliation,0,0,0
+20200916,redemption,0,0,0
+20200916,renovation,0,0,0
+20200916,replace|replaced|replacement|replaces,0,0,0
+20200916,resign,0,0,0
+20200916,restrictive,0,0,0
+20200916,risk management,0,0,0
+20200916,shock,0,0,0
+20200916,shut down|shutdown,1,1,0
+20200916,slow down|slowdown,0,1,0
+20200916,soft landing,0,0,0
+20200916,softening,0,0,0
+20200916,spending,4,3,0
+20200916,stablecoin,0,0,0
+20200916,stagflation,0,0,0
+20200916,subpoena|subpoenaed,0,0,0
+20200916,survey,0,2,0
+20200916,tariff,0,0,0
+20200916,tariff inflation,0,0,0
+20200916,tax,1,0,0
+20200916,trade war,0,0,0
+20200916,truflation,0,0,0
+20200916,trump,0,0,0
+20200916,uncertainty,1,0,0
+20200916,unchanged,0,0,0
+20200916,unemployment,3,14,0
+20200916,volatility,0,0,0
+20200916,wife,0,0,0
+20200916,yield curve,0,0,0
+20201105,2008|financial crisis,0,2,0
+20201105,50|fifty,0,0,0
+20201105,adp,0,0,0
+20201105,ai|artificial intelligence,0,0,0
+20201105,anchor,0,0,0
+20201105,anchor|anchored,2,0,1
+20201105,balance of risk,0,0,0
+20201105,balance sheet,0,4,0
+20201105,beige book,0,0,0
+20201105,bitcoin,0,0,0
+20201105,bitcoin|crypto,0,0,0
+20201105,central bank,0,4,0
+20201105,china,0,0,0
+20201105,citrini,0,0,0
+20201105,commodity,0,0,0
+20201105,confidence,0,0,0
+20201105,consumer confidence,0,0,0
+20201105,cook|lisa,0,0,0
+20201105,credit,5,3,1
+20201105,crypto reserve|cryptocurrency reserve,0,0,0
+20201105,crypto|cryptocurrency,0,0,0
+20201105,cut,0,1,0
+20201105,data,0,1,0
+20201105,deepseek,0,0,0
+20201105,default,0,0,0
+20201105,defense,0,0,0
+20201105,deport|deportation,0,0,0
+20201105,diesel,0,0,0
+20201105,disinflation,0,0,0
+20201105,dissent,0,0,0
+20201105,dollar,0,0,0
+20201105,dot plot,0,0,0
+20201105,dual,0,0,0
+20201105,earnings,0,0,0
+20201105,egg,0,0,0
+20201105,energy,0,0,0
+20201105,eu|european union,0,0,0
+20201105,expectation,3,2,1
+20201105,family feud|family fight,0,0,0
+20201105,forecast,1,1,0
+20201105,fort knox,0,0,0
+20201105,fraud,0,0,0
+20201105,fuel,0,0,0
+20201105,gas|gasoline|natural gas,0,0,0
+20201105,genius,0,0,0
+20201105,geopolitical,0,0,0
+20201105,gold,0,0,0
+20201105,good afternoon,1,0,0
+20201105,good day,0,0,0
+20201105,goods inflation,0,0,0
+20201105,growth,0,2,0
+20201105,immigration,0,0,0
+20201105,independence|independent,0,0,0
+20201105,inflation,9,0,1
+20201105,inflation expectation,2,0,1
+20201105,iran,0,0,0
+20201105,japan|japanese|yen,0,0,0
+20201105,judy shelton,0,0,0
+20201105,kalshi,0,0,0
+20201105,lawsuit,0,0,0
+20201105,layoff,0,0,0
+20201105,median,0,0,0
+20201105,michigan,0,0,0
+20201105,miran|stephen,0,0,0
+20201105,moderation,0,0,0
+20201105,national debt,0,0,0
+20201105,obvious,0,0,0
+20201105,oil,0,0,1
+20201105,overheating,0,0,0
+20201105,pandemic,6,2,1
+20201105,pardon,0,0,0
+20201105,pivot,0,0,0
+20201105,powell,0,0,0
+20201105,president,0,0,0
+20201105,probability,0,0,0
+20201105,productivity,0,0,0
+20201105,projection,3,0,0
+20201105,qe|quantitative easing,0,1,0
+20201105,qt|quantitative tightening,0,0,0
+20201105,r star|r*|r-star,0,0,0
+20201105,real wage,0,0,0
+20201105,recalibration,0,0,0
+20201105,recession,0,1,0
+20201105,reconciliation,0,0,0
+20201105,redemption,0,0,0
+20201105,renovation,0,0,0
+20201105,replace|replaced|replacement|replaces,0,1,0
+20201105,resign,0,0,0
+20201105,restrictive,0,0,0
+20201105,risk management,0,0,0
+20201105,shock,0,1,0
+20201105,shut down|shutdown,0,0,0
+20201105,slow down|slowdown,0,0,0
+20201105,soft landing,0,0,0
+20201105,softening,0,0,0
+20201105,spending,4,1,0
+20201105,stablecoin,0,0,0
+20201105,stagflation,0,0,0
+20201105,subpoena|subpoenaed,0,0,0
+20201105,survey,0,0,0
+20201105,tariff,0,0,0
+20201105,tariff inflation,0,0,0
+20201105,tax,1,0,0
+20201105,trade war,0,0,0
+20201105,truflation,0,0,0
+20201105,trump,0,0,0
+20201105,uncertainty,3,0,0
+20201105,unchanged,0,0,0
+20201105,unemployment,2,1,0
+20201105,volatility,0,0,0
+20201105,wife,0,0,0
+20201105,yield curve,0,0,0
+20201216,2008|financial crisis,0,3,0
+20201216,50|fifty,0,0,0
+20201216,adp,0,0,0
+20201216,ai|artificial intelligence,0,0,0
+20201216,anchor,0,0,0
+20201216,anchor|anchored,2,0,1
+20201216,balance of risk,1,0,0
+20201216,balance sheet,4,1,0
+20201216,beige book,0,0,0
+20201216,bitcoin,0,0,0
+20201216,bitcoin|crypto,0,0,0
+20201216,central bank,0,2,0
+20201216,china,0,0,0
+20201216,citrini,0,0,0
+20201216,commodity,0,0,0
+20201216,confidence,0,0,0
+20201216,consumer confidence,0,0,0
+20201216,cook|lisa,0,0,0
+20201216,credit,4,3,1
+20201216,crypto reserve|cryptocurrency reserve,0,0,0
+20201216,crypto|cryptocurrency,0,0,0
+20201216,cut,0,1,0
+20201216,data,0,2,0
+20201216,deepseek,0,0,0
+20201216,default,0,1,0
+20201216,defense,0,0,0
+20201216,deport|deportation,0,0,0
+20201216,diesel,0,0,0
+20201216,disinflation,0,0,0
+20201216,dissent,0,0,0
+20201216,dollar,0,0,0
+20201216,dot plot,0,0,0
+20201216,dual,0,0,0
+20201216,earnings,0,0,0
+20201216,egg,0,0,0
+20201216,energy,0,1,0
+20201216,eu|european union,0,0,0
+20201216,expectation,3,4,1
+20201216,family feud|family fight,0,0,0
+20201216,forecast,1,0,0
+20201216,fort knox,0,0,0
+20201216,fraud,0,0,0
+20201216,fuel,0,0,0
+20201216,gas|gasoline|natural gas,0,1,0
+20201216,genius,0,0,0
+20201216,geopolitical,0,0,0
+20201216,gold,0,0,0
+20201216,good afternoon,1,0,0
+20201216,good day,0,0,0
+20201216,goods inflation,0,0,0
+20201216,growth,2,1,0
+20201216,immigration,0,0,0
+20201216,independence|independent,0,2,0
+20201216,inflation,12,20,1
+20201216,inflation expectation,2,0,1
+20201216,iran,0,0,0
+20201216,japan|japanese|yen,0,0,0
+20201216,judy shelton,0,0,0
+20201216,kalshi,0,0,0
+20201216,lawsuit,0,0,0
+20201216,layoff,0,0,0
+20201216,median,2,0,0
+20201216,michigan,0,0,0
+20201216,miran|stephen,0,0,0
+20201216,moderation,0,0,0
+20201216,national debt,0,0,0
+20201216,obvious,0,2,0
+20201216,oil,0,2,1
+20201216,overheating,0,0,0
+20201216,pandemic,7,4,1
+20201216,pardon,0,0,0
+20201216,pivot,0,0,0
+20201216,powell,0,0,0
+20201216,president,0,0,0
+20201216,probability,0,0,0
+20201216,productivity,0,0,0
+20201216,projection,3,0,0
+20201216,qe|quantitative easing,0,0,0
+20201216,qt|quantitative tightening,0,0,0
+20201216,r star|r*|r-star,0,0,0
+20201216,real wage,0,0,0
+20201216,recalibration,0,0,0
+20201216,recession,0,1,0
+20201216,reconciliation,0,0,0
+20201216,redemption,0,0,0
+20201216,renovation,0,0,0
+20201216,replace|replaced|replacement|replaces,0,3,0
+20201216,resign,0,0,0
+20201216,restrictive,0,0,0
+20201216,risk management,0,0,0
+20201216,shock,0,1,0
+20201216,shut down|shutdown,0,0,0
+20201216,slow down|slowdown,0,0,0
+20201216,soft landing,0,0,0
+20201216,softening,0,0,0
+20201216,spending,4,0,0
+20201216,stablecoin,0,0,0
+20201216,stagflation,0,0,0
+20201216,subpoena|subpoenaed,0,0,0
+20201216,survey,0,1,0
+20201216,tariff,0,0,0
+20201216,tariff inflation,0,0,0
+20201216,tax,1,3,0
+20201216,trade war,0,0,0
+20201216,truflation,0,0,0
+20201216,trump,0,0,0
+20201216,uncertainty,3,0,0
+20201216,unchanged,0,0,0
+20201216,unemployment,3,5,0
+20201216,volatility,0,0,0
+20201216,wife,0,0,0
+20201216,yield curve,0,0,0
+20210127,2008|financial crisis,0,4,0
+20210127,50|fifty,0,0,0
+20210127,adp,0,0,0
+20210127,ai|artificial intelligence,0,0,0
+20210127,anchor,0,0,0
+20210127,anchor|anchored,2,0,1
+20210127,balance of risk,0,0,0
+20210127,balance sheet,6,2,0
+20210127,beige book,0,0,0
+20210127,bitcoin,0,0,0
+20210127,bitcoin|crypto,0,0,0
+20210127,central bank,0,1,0
+20210127,china,0,0,0
+20210127,citrini,0,0,0
+20210127,commodity,0,0,0
+20210127,confidence,0,0,0
+20210127,consumer confidence,0,0,0
+20210127,cook|lisa,0,0,0
+20210127,credit,1,2,1
+20210127,crypto reserve|cryptocurrency reserve,0,0,0
+20210127,crypto|cryptocurrency,0,0,0
+20210127,cut,0,0,0
+20210127,data,0,3,0
+20210127,deepseek,0,0,0
+20210127,default,0,3,0
+20210127,defense,0,0,0
+20210127,deport|deportation,0,0,0
+20210127,diesel,0,0,0
+20210127,disinflation,0,0,0
+20210127,dissent,0,0,0
+20210127,dollar,0,0,0
+20210127,dot plot,0,0,0
+20210127,dual,0,0,0
+20210127,earnings,0,0,0
+20210127,egg,0,0,0
+20210127,energy,0,0,0
+20210127,eu|european union,0,0,0
+20210127,expectation,2,2,1
+20210127,family feud|family fight,0,0,0
+20210127,forecast,0,5,0
+20210127,fort knox,0,0,0
+20210127,fraud,0,0,0
+20210127,fuel,0,0,0
+20210127,gas|gasoline|natural gas,0,0,0
+20210127,genius,0,0,0
+20210127,geopolitical,0,0,0
+20210127,gold,0,0,0
+20210127,good afternoon,1,0,0
+20210127,good day,0,0,0
+20210127,goods inflation,0,0,0
+20210127,growth,0,2,0
+20210127,immigration,0,0,0
+20210127,independence|independent,0,0,0
+20210127,inflation,11,27,1
+20210127,inflation expectation,2,0,1
+20210127,iran,0,0,0
+20210127,japan|japanese|yen,0,1,0
+20210127,judy shelton,0,0,0
+20210127,kalshi,0,0,0
+20210127,lawsuit,0,0,0
+20210127,layoff,0,0,0
+20210127,median,0,0,0
+20210127,michigan,0,0,0
+20210127,miran|stephen,0,0,0
+20210127,moderation,0,0,0
+20210127,national debt,0,0,0
+20210127,obvious,0,0,0
+20210127,oil,0,0,1
+20210127,overheating,0,0,0
+20210127,pandemic,5,17,1
+20210127,pardon,0,0,0
+20210127,pivot,0,0,0
+20210127,powell,0,0,0
+20210127,president,0,2,0
+20210127,probability,0,0,0
+20210127,productivity,0,0,0
+20210127,projection,0,0,0
+20210127,qe|quantitative easing,0,0,0
+20210127,qt|quantitative tightening,0,0,0
+20210127,r star|r*|r-star,0,0,0
+20210127,real wage,0,0,0
+20210127,recalibration,0,0,0
+20210127,recession,0,1,0
+20210127,reconciliation,0,0,0
+20210127,redemption,0,0,0
+20210127,renovation,0,0,0
+20210127,replace|replaced|replacement|replaces,0,1,0
+20210127,resign,0,0,0
+20210127,restrictive,0,0,0
+20210127,risk management,0,0,0
+20210127,shock,0,4,0
+20210127,shut down|shutdown,0,0,0
+20210127,slow down|slowdown,0,2,0
+20210127,soft landing,0,0,0
+20210127,softening,0,0,0
+20210127,spending,2,2,0
+20210127,stablecoin,0,0,0
+20210127,stagflation,0,0,0
+20210127,subpoena|subpoenaed,0,0,0
+20210127,survey,0,0,0
+20210127,tariff,0,0,0
+20210127,tariff inflation,0,0,0
+20210127,tax,0,0,0
+20210127,trade war,0,0,0
+20210127,truflation,0,0,0
+20210127,trump,0,0,0
+20210127,uncertainty,1,0,0
+20210127,unchanged,0,0,0
+20210127,unemployment,2,3,0
+20210127,volatility,0,0,0
+20210127,wife,0,0,0
+20210127,yield curve,0,0,0
+20210317,2008|financial crisis,0,4,0
+20210317,50|fifty,0,1,0
+20210317,adp,0,0,0
+20210317,ai|artificial intelligence,0,0,0
+20210317,anchor,0,0,0
+20210317,anchor|anchored,2,4,1
+20210317,balance of risk,0,0,0
+20210317,balance sheet,5,1,0
+20210317,beige book,0,0,0
+20210317,bitcoin,0,0,0
+20210317,bitcoin|crypto,0,0,0
+20210317,central bank,0,1,0
+20210317,china,0,0,0
+20210317,citrini,0,0,0
+20210317,commodity,0,0,0
+20210317,confidence,0,1,0
+20210317,consumer confidence,0,0,0
+20210317,cook|lisa,0,0,0
+20210317,credit,0,0,1
+20210317,crypto reserve|cryptocurrency reserve,0,0,0
+20210317,crypto|cryptocurrency,0,0,0
+20210317,cut,0,0,0
+20210317,data,0,15,0
+20210317,deepseek,0,0,0
+20210317,default,0,0,0
+20210317,defense,0,0,0
+20210317,deport|deportation,0,0,0
+20210317,diesel,0,0,0
+20210317,disinflation,0,0,0
+20210317,dissent,0,0,0
+20210317,dollar,0,0,0
+20210317,dot plot,0,1,0
+20210317,dual,0,0,0
+20210317,earnings,0,0,0
+20210317,egg,0,0,0
+20210317,energy,0,0,0
+20210317,eu|european union,0,0,0
+20210317,expectation,2,6,1
+20210317,family feud|family fight,0,0,0
+20210317,forecast,1,11,0
+20210317,fort knox,0,0,0
+20210317,fraud,0,0,0
+20210317,fuel,0,0,0
+20210317,gas|gasoline|natural gas,0,0,0
+20210317,genius,0,0,0
+20210317,geopolitical,0,0,0
+20210317,gold,0,0,0
+20210317,good afternoon,1,0,0
+20210317,good day,0,0,0
+20210317,goods inflation,0,0,0
+20210317,growth,1,4,0
+20210317,immigration,0,0,0
+20210317,independence|independent,0,0,0
+20210317,inflation,14,33,1
+20210317,inflation expectation,2,4,1
+20210317,iran,0,0,0
+20210317,japan|japanese|yen,0,0,0
+20210317,judy shelton,0,0,0
+20210317,kalshi,0,0,0
+20210317,lawsuit,0,0,0
+20210317,layoff,0,0,0
+20210317,median,2,0,0
+20210317,michigan,0,0,0
+20210317,miran|stephen,0,0,0
+20210317,moderation,1,0,1
+20210317,national debt,0,0,0
+20210317,obvious,0,0,0
+20210317,oil,0,0,0
+20210317,overheating,0,0,0
+20210317,pandemic,3,1,1
+20210317,pardon,0,0,0
+20210317,pivot,0,0,0
+20210317,powell,0,0,0
+20210317,president,0,0,0
+20210317,probability,0,0,0
+20210317,productivity,0,2,0
+20210317,projection,3,5,0
+20210317,qe|quantitative easing,0,1,0
+20210317,qt|quantitative tightening,0,0,0
+20210317,r star|r*|r-star,0,0,0
+20210317,real wage,0,0,0
+20210317,recalibration,0,0,0
+20210317,recession,0,1,0
+20210317,reconciliation,0,0,0
+20210317,redemption,0,0,0
+20210317,renovation,0,0,0
+20210317,replace|replaced|replacement|replaces,0,0,0
+20210317,resign,0,0,0
+20210317,restrictive,0,0,0
+20210317,risk management,0,0,0
+20210317,shock,0,0,0
+20210317,shut down|shutdown,0,1,0
+20210317,slow down|slowdown,0,0,0
+20210317,soft landing,0,0,0
+20210317,softening,0,0,0
+20210317,spending,3,4,0
+20210317,stablecoin,0,0,0
+20210317,stagflation,0,0,0
+20210317,subpoena|subpoenaed,0,0,0
+20210317,survey,0,0,0
+20210317,tariff,0,0,0
+20210317,tariff inflation,0,0,0
+20210317,tax,0,0,0
+20210317,trade war,0,0,0
+20210317,truflation,0,0,0
+20210317,trump,0,0,0
+20210317,uncertainty,1,2,0
+20210317,unchanged,0,0,0
+20210317,unemployment,2,23,0
+20210317,volatility,0,0,0
+20210317,wife,0,0,0
+20210317,yield curve,0,0,0
+20210428,2008|financial crisis,0,5,0
+20210428,50|fifty,0,0,0
+20210428,adp,0,0,0
+20210428,ai|artificial intelligence,0,0,0
+20210428,anchor,0,1,0
+20210428,anchor|anchored,2,2,1
+20210428,balance of risk,0,0,0
+20210428,balance sheet,3,1,0
+20210428,beige book,0,0,0
+20210428,bitcoin,0,0,0
+20210428,bitcoin|crypto,0,0,0
+20210428,central bank,0,3,0
+20210428,china,0,2,0
+20210428,citrini,0,0,0
+20210428,commodity,0,0,0
+20210428,confidence,0,1,0
+20210428,consumer confidence,0,0,0
+20210428,cook|lisa,0,0,0
+20210428,credit,0,1,1
+20210428,crypto reserve|cryptocurrency reserve,0,0,0
+20210428,crypto|cryptocurrency,0,0,0
+20210428,cut,0,0,0
+20210428,data,0,3,0
+20210428,deepseek,0,0,0
+20210428,default,0,1,0
+20210428,defense,0,0,0
+20210428,deport|deportation,0,0,0
+20210428,diesel,0,0,0
+20210428,disinflation,0,0,0
+20210428,dissent,0,0,0
+20210428,dollar,0,2,0
+20210428,dot plot,0,0,0
+20210428,dual,0,0,0
+20210428,earnings,0,0,0
+20210428,egg,0,0,0
+20210428,energy,1,1,0
+20210428,eu|european union,0,0,0
+20210428,expectation,2,12,1
+20210428,family feud|family fight,0,0,0
+20210428,forecast,0,1,0
+20210428,fort knox,0,0,0
+20210428,fraud,0,0,0
+20210428,fuel,0,0,0
+20210428,gas|gasoline|natural gas,0,0,0
+20210428,genius,0,0,0
+20210428,geopolitical,0,0,0
+20210428,gold,0,0,0
+20210428,good afternoon,1,0,0
+20210428,good day,0,0,0
+20210428,goods inflation,0,0,0
+20210428,growth,0,2,0
+20210428,immigration,0,0,0
+20210428,independence|independent,0,1,0
+20210428,inflation,12,42,1
+20210428,inflation expectation,2,9,1
+20210428,iran,0,0,0
+20210428,japan|japanese|yen,0,0,0
+20210428,judy shelton,0,0,0
+20210428,kalshi,0,0,0
+20210428,lawsuit,0,0,0
+20210428,layoff,0,0,0
+20210428,median,0,0,0
+20210428,michigan,0,0,0
+20210428,miran|stephen,0,0,0
+20210428,moderation,0,0,0
+20210428,national debt,0,0,0
+20210428,obvious,0,0,0
+20210428,oil,1,0,0
+20210428,overheating,0,0,0
+20210428,pandemic,3,7,1
+20210428,pardon,0,0,0
+20210428,pivot,0,0,0
+20210428,powell,0,0,0
+20210428,president,0,0,0
+20210428,probability,0,0,0
+20210428,productivity,0,0,0
+20210428,projection,0,0,0
+20210428,qe|quantitative easing,0,0,0
+20210428,qt|quantitative tightening,0,0,0
+20210428,r star|r*|r-star,0,0,0
+20210428,real wage,0,0,0
+20210428,recalibration,0,0,0
+20210428,recession,0,0,0
+20210428,reconciliation,0,0,0
+20210428,redemption,0,0,0
+20210428,renovation,0,0,0
+20210428,replace|replaced|replacement|replaces,0,0,0
+20210428,resign,0,0,0
+20210428,restrictive,0,0,0
+20210428,risk management,0,0,0
+20210428,shock,0,0,0
+20210428,shut down|shutdown,0,1,0
+20210428,slow down|slowdown,0,0,0
+20210428,soft landing,0,0,0
+20210428,softening,0,0,0
+20210428,spending,3,0,0
+20210428,stablecoin,0,0,0
+20210428,stagflation,0,0,0
+20210428,subpoena|subpoenaed,0,0,0
+20210428,survey,0,2,0
+20210428,tariff,0,0,0
+20210428,tariff inflation,0,0,0
+20210428,tax,0,0,0
+20210428,trade war,0,0,0
+20210428,truflation,0,0,0
+20210428,trump,0,0,0
+20210428,uncertainty,1,0,0
+20210428,unchanged,0,0,0
+20210428,unemployment,1,4,0
+20210428,volatility,0,0,0
+20210428,wife,0,0,0
+20210428,yield curve,0,0,0
+20210616,2008|financial crisis,0,1,0
+20210616,50|fifty,0,0,0
+20210616,adp,0,0,0
+20210616,ai|artificial intelligence,0,0,0
+20210616,anchor,0,0,0
+20210616,anchor|anchored,1,4,1
+20210616,balance of risk,0,0,0
+20210616,balance sheet,2,1,0
+20210616,beige book,0,0,0
+20210616,bitcoin,0,0,0
+20210616,bitcoin|crypto,0,0,0
+20210616,central bank,0,1,0
+20210616,china,0,0,0
+20210616,citrini,0,0,0
+20210616,commodity,0,1,0
+20210616,confidence,0,1,0
+20210616,consumer confidence,0,0,0
+20210616,cook|lisa,0,0,0
+20210616,credit,0,0,1
+20210616,crypto reserve|cryptocurrency reserve,0,0,0
+20210616,crypto|cryptocurrency,0,0,0
+20210616,cut,0,2,0
+20210616,data,0,8,0
+20210616,deepseek,0,0,0
+20210616,default,0,0,0
+20210616,defense,0,0,0
+20210616,deport|deportation,0,0,0
+20210616,diesel,0,0,0
+20210616,disinflation,0,0,0
+20210616,dissent,0,0,0
+20210616,dollar,0,0,0
+20210616,dot plot,0,1,0
+20210616,dual,0,0,0
+20210616,earnings,0,0,0
+20210616,egg,0,0,0
+20210616,energy,1,0,0
+20210616,eu|european union,0,0,0
+20210616,expectation,4,17,1
+20210616,family feud|family fight,0,0,0
+20210616,forecast,3,16,0
+20210616,fort knox,0,0,0
+20210616,fraud,0,0,0
+20210616,fuel,0,0,0
+20210616,gas|gasoline|natural gas,0,3,0
+20210616,genius,0,0,0
+20210616,geopolitical,0,0,0
+20210616,gold,0,0,0
+20210616,good afternoon,1,0,0
+20210616,good day,0,0,0
+20210616,goods inflation,0,0,0
+20210616,growth,3,8,0
+20210616,immigration,0,0,0
+20210616,independence|independent,0,0,0
+20210616,inflation,16,56,1
+20210616,inflation expectation,4,11,1
+20210616,iran,0,0,0
+20210616,japan|japanese|yen,0,1,0
+20210616,judy shelton,0,0,0
+20210616,kalshi,0,0,0
+20210616,lawsuit,0,0,0
+20210616,layoff,0,0,0
+20210616,median,3,0,0
+20210616,michigan,0,0,0
+20210616,miran|stephen,0,0,0
+20210616,moderation,0,0,0
+20210616,national debt,0,0,0
+20210616,obvious,0,0,0
+20210616,oil,1,0,0
+20210616,overheating,0,0,0
+20210616,pandemic,6,6,1
+20210616,pardon,0,0,0
+20210616,pivot,0,0,0
+20210616,powell,0,0,0
+20210616,president,0,0,0
+20210616,probability,0,0,0
+20210616,productivity,0,3,0
+20210616,projection,6,5,0
+20210616,qe|quantitative easing,0,0,0
+20210616,qt|quantitative tightening,0,0,0
+20210616,r star|r*|r-star,0,3,0
+20210616,real wage,0,0,0
+20210616,recalibration,0,0,0
+20210616,recession,0,0,0
+20210616,reconciliation,0,0,0
+20210616,redemption,0,0,0
+20210616,renovation,0,0,0
+20210616,replace|replaced|replacement|replaces,0,0,0
+20210616,resign,0,0,0
+20210616,restrictive,0,0,0
+20210616,risk management,0,0,0
+20210616,shock,0,0,0
+20210616,shut down|shutdown,1,0,0
+20210616,slow down|slowdown,0,0,0
+20210616,soft landing,0,0,0
+20210616,softening,0,0,0
+20210616,spending,2,0,0
+20210616,stablecoin,0,0,0
+20210616,stagflation,0,0,0
+20210616,subpoena|subpoenaed,0,0,0
+20210616,survey,0,3,0
+20210616,tariff,0,0,0
+20210616,tariff inflation,0,0,0
+20210616,tax,0,0,0
+20210616,trade war,0,0,0
+20210616,truflation,0,0,0
+20210616,trump,0,0,0
+20210616,uncertainty,0,2,0
+20210616,unchanged,0,0,0
+20210616,unemployment,3,7,0
+20210616,volatility,0,0,0
+20210616,wife,0,0,0
+20210616,yield curve,0,0,0
+20210728,2008|financial crisis,0,0,0
+20210728,50|fifty,0,0,0
+20210728,adp,0,0,0
+20210728,ai|artificial intelligence,0,0,0
+20210728,anchor,0,0,0
+20210728,anchor|anchored,1,0,1
+20210728,balance of risk,0,0,0
+20210728,balance sheet,1,0,0
+20210728,beige book,0,0,0
+20210728,bitcoin,0,0,0
+20210728,bitcoin|crypto,0,0,0
+20210728,central bank,0,1,0
+20210728,china,0,0,0
+20210728,citrini,0,0,0
+20210728,commodity,0,0,0
+20210728,confidence,0,2,0
+20210728,consumer confidence,0,0,0
+20210728,cook|lisa,0,0,0
+20210728,credit,0,3,1
+20210728,crypto reserve|cryptocurrency reserve,0,0,0
+20210728,crypto|cryptocurrency,0,0,0
+20210728,cut,0,1,0
+20210728,data,1,3,0
+20210728,deepseek,0,0,0
+20210728,default,0,0,0
+20210728,defense,0,0,0
+20210728,deport|deportation,0,0,0
+20210728,diesel,0,0,0
+20210728,disinflation,0,0,0
+20210728,dissent,0,0,0
+20210728,dollar,0,0,0
+20210728,dot plot,0,0,0
+20210728,dual,0,0,0
+20210728,earnings,0,0,0
+20210728,egg,0,0,0
+20210728,energy,2,0,0
+20210728,eu|european union,0,0,0
+20210728,expectation,4,7,1
+20210728,family feud|family fight,0,0,0
+20210728,forecast,0,2,0
+20210728,fort knox,0,0,0
+20210728,fraud,0,0,0
+20210728,fuel,0,0,0
+20210728,gas|gasoline|natural gas,0,0,0
+20210728,genius,0,0,0
+20210728,geopolitical,0,0,0
+20210728,gold,0,0,0
+20210728,good afternoon,1,0,0
+20210728,good day,0,0,0
+20210728,goods inflation,0,0,0
+20210728,growth,2,2,0
+20210728,immigration,0,0,0
+20210728,independence|independent,0,0,0
+20210728,inflation,14,57,1
+20210728,inflation expectation,4,5,1
+20210728,iran,0,0,0
+20210728,japan|japanese|yen,0,0,0
+20210728,judy shelton,0,0,0
+20210728,kalshi,0,0,0
+20210728,lawsuit,0,0,0
+20210728,layoff,0,0,0
+20210728,median,0,0,0
+20210728,michigan,0,0,0
+20210728,miran|stephen,0,0,0
+20210728,moderation,0,0,0
+20210728,national debt,0,0,0
+20210728,obvious,0,0,0
+20210728,oil,1,0,0
+20210728,overheating,0,0,0
+20210728,pandemic,6,1,1
+20210728,pardon,0,0,0
+20210728,pivot,0,0,0
+20210728,powell,0,0,0
+20210728,president,0,0,0
+20210728,probability,0,0,0
+20210728,productivity,0,1,0
+20210728,projection,0,0,0
+20210728,qe|quantitative easing,0,0,0
+20210728,qt|quantitative tightening,0,0,0
+20210728,r star|r*|r-star,0,0,0
+20210728,real wage,0,0,0
+20210728,recalibration,0,0,0
+20210728,recession,0,0,0
+20210728,reconciliation,0,0,0
+20210728,redemption,0,0,0
+20210728,renovation,0,0,0
+20210728,replace|replaced|replacement|replaces,0,0,0
+20210728,resign,0,0,0
+20210728,restrictive,0,0,0
+20210728,risk management,0,0,0
+20210728,shock,0,2,0
+20210728,shut down|shutdown,1,1,0
+20210728,slow down|slowdown,0,0,0
+20210728,soft landing,0,0,0
+20210728,softening,0,0,0
+20210728,spending,2,0,0
+20210728,stablecoin,0,0,0
+20210728,stagflation,0,0,0
+20210728,subpoena|subpoenaed,0,0,0
+20210728,survey,0,1,0
+20210728,tariff,0,0,0
+20210728,tariff inflation,0,0,0
+20210728,tax,0,0,0
+20210728,trade war,0,0,0
+20210728,truflation,0,0,0
+20210728,trump,0,0,0
+20210728,uncertainty,0,0,0
+20210728,unchanged,0,0,0
+20210728,unemployment,2,5,0
+20210728,volatility,0,0,0
+20210728,wife,0,0,0
+20210728,yield curve,0,0,0
+20210922,2008|financial crisis,0,0,0
+20210922,50|fifty,0,1,0
+20210922,adp,0,0,0
+20210922,ai|artificial intelligence,0,0,0
+20210922,anchor,0,0,0
+20210922,anchor|anchored,0,1,1
+20210922,balance of risk,0,0,0
+20210922,balance sheet,2,0,0
+20210922,beige book,0,0,0
+20210922,bitcoin,0,0,0
+20210922,bitcoin|crypto,0,0,0
+20210922,central bank,0,3,0
+20210922,china,0,1,0
+20210922,citrini,0,0,0
+20210922,commodity,0,0,0
+20210922,confidence,0,2,0
+20210922,consumer confidence,0,0,0
+20210922,cook|lisa,0,0,0
+20210922,credit,0,0,1
+20210922,crypto reserve|cryptocurrency reserve,0,0,0
+20210922,crypto|cryptocurrency,0,0,0
+20210922,cut,0,0,0
+20210922,data,0,0,0
+20210922,deepseek,0,0,0
+20210922,default,0,4,0
+20210922,defense,0,0,0
+20210922,deport|deportation,0,0,0
+20210922,diesel,0,0,0
+20210922,disinflation,0,0,0
+20210922,dissent,0,0,0
+20210922,dollar,0,0,0
+20210922,dot plot,0,0,0
+20210922,dual,0,0,0
+20210922,earnings,0,0,0
+20210922,egg,0,0,0
+20210922,energy,0,0,0
+20210922,eu|european union,0,0,0
+20210922,expectation,2,11,1
+20210922,family feud|family fight,0,0,0
+20210922,forecast,3,2,0
+20210922,fort knox,0,0,0
+20210922,fraud,0,0,0
+20210922,fuel,0,0,0
+20210922,gas|gasoline|natural gas,0,0,0
+20210922,genius,0,0,0
+20210922,geopolitical,0,0,0
+20210922,gold,0,0,0
+20210922,good afternoon,1,0,0
+20210922,good day,0,0,0
+20210922,goods inflation,0,0,0
+20210922,growth,4,0,0
+20210922,immigration,0,0,0
+20210922,independence|independent,0,0,0
+20210922,inflation,11,23,1
+20210922,inflation expectation,2,6,1
+20210922,iran,0,0,0
+20210922,japan|japanese|yen,0,0,0
+20210922,judy shelton,0,0,0
+20210922,kalshi,0,0,0
+20210922,lawsuit,0,0,0
+20210922,layoff,0,0,0
+20210922,median,3,0,0
+20210922,michigan,0,0,0
+20210922,miran|stephen,0,0,0
+20210922,moderation,1,0,1
+20210922,national debt,0,0,0
+20210922,obvious,0,0,0
+20210922,oil,0,0,0
+20210922,overheating,0,0,0
+20210922,pandemic,5,4,1
+20210922,pardon,0,1,0
+20210922,pivot,0,0,0
+20210922,powell,0,0,0
+20210922,president,0,1,0
+20210922,probability,0,0,0
+20210922,productivity,0,0,0
+20210922,projection,6,0,0
+20210922,qe|quantitative easing,0,0,0
+20210922,qt|quantitative tightening,0,0,0
+20210922,r star|r*|r-star,0,0,0
+20210922,real wage,0,0,0
+20210922,recalibration,0,0,0
+20210922,recession,0,1,0
+20210922,reconciliation,0,0,0
+20210922,redemption,0,0,0
+20210922,renovation,0,0,0
+20210922,replace|replaced|replacement|replaces,0,0,0
+20210922,resign,0,0,0
+20210922,restrictive,0,0,0
+20210922,risk management,0,0,0
+20210922,shock,0,1,0
+20210922,shut down|shutdown,1,0,0
+20210922,slow down|slowdown,1,1,0
+20210922,soft landing,0,0,0
+20210922,softening,0,0,0
+20210922,spending,3,1,0
+20210922,stablecoin,0,0,0
+20210922,stagflation,0,0,0
+20210922,subpoena|subpoenaed,0,0,0
+20210922,survey,0,5,0
+20210922,tariff,0,0,0
+20210922,tariff inflation,0,0,0
+20210922,tax,0,0,0
+20210922,trade war,0,0,0
+20210922,truflation,0,0,0
+20210922,trump,0,0,0
+20210922,uncertainty,0,0,0
+20210922,unchanged,0,0,0
+20210922,unemployment,2,10,0
+20210922,volatility,0,0,0
+20210922,wife,0,1,0
+20210922,yield curve,0,0,0
+20211103,2008|financial crisis,0,0,0
+20211103,50|fifty,0,0,0
+20211103,adp,0,0,0
+20211103,ai|artificial intelligence,0,0,0
+20211103,anchor,0,0,0
+20211103,anchor|anchored,1,0,1
+20211103,balance of risk,0,1,0
+20211103,balance sheet,1,1,0
+20211103,beige book,0,0,0
+20211103,bitcoin,0,0,0
+20211103,bitcoin|crypto,0,0,0
+20211103,central bank,0,0,0
+20211103,china,0,0,0
+20211103,citrini,0,0,0
+20211103,commodity,0,0,0
+20211103,confidence,0,0,0
+20211103,consumer confidence,0,0,0
+20211103,cook|lisa,0,0,0
+20211103,credit,0,0,1
+20211103,crypto reserve|cryptocurrency reserve,0,0,0
+20211103,crypto|cryptocurrency,0,0,0
+20211103,cut,0,0,0
+20211103,data,0,2,0
+20211103,deepseek,0,0,0
+20211103,default,0,0,0
+20211103,defense,0,0,0
+20211103,deport|deportation,0,0,0
+20211103,diesel,0,0,0
+20211103,disinflation,0,0,0
+20211103,dissent,0,0,0
+20211103,dollar,0,0,0
+20211103,dot plot,0,0,0
+20211103,dual,0,0,0
+20211103,earnings,0,0,0
+20211103,egg,0,0,0
+20211103,energy,0,0,0
+20211103,eu|european union,0,0,0
+20211103,expectation,3,2,1
+20211103,family feud|family fight,0,0,0
+20211103,forecast,0,2,0
+20211103,fort knox,0,0,0
+20211103,fraud,0,0,0
+20211103,fuel,0,0,0
+20211103,gas|gasoline|natural gas,0,1,0
+20211103,genius,0,0,0
+20211103,geopolitical,0,0,0
+20211103,gold,0,0,0
+20211103,good afternoon,1,0,0
+20211103,good day,0,0,0
+20211103,goods inflation,0,0,0
+20211103,growth,3,1,0
+20211103,immigration,0,0,0
+20211103,independence|independent,0,0,0
+20211103,inflation,9,37,1
+20211103,inflation expectation,2,0,1
+20211103,iran,0,0,0
+20211103,japan|japanese|yen,0,0,0
+20211103,judy shelton,0,0,0
+20211103,kalshi,0,0,0
+20211103,lawsuit,0,0,0
+20211103,layoff,0,0,0
+20211103,median,0,0,0
+20211103,michigan,0,0,0
+20211103,miran|stephen,0,0,0
+20211103,moderation,0,0,0
+20211103,national debt,0,0,0
+20211103,obvious,0,0,0
+20211103,oil,0,0,0
+20211103,overheating,0,0,0
+20211103,pandemic,7,5,1
+20211103,pardon,0,0,0
+20211103,pivot,0,0,0
+20211103,powell,0,0,0
+20211103,president,0,0,0
+20211103,probability,0,0,0
+20211103,productivity,0,2,0
+20211103,projection,0,0,0
+20211103,qe|quantitative easing,0,1,0
+20211103,qt|quantitative tightening,0,0,0
+20211103,r star|r*|r-star,0,0,0
+20211103,real wage,0,1,0
+20211103,recalibration,0,0,0
+20211103,recession,0,1,0
+20211103,reconciliation,0,0,0
+20211103,redemption,0,0,0
+20211103,renovation,0,0,0
+20211103,replace|replaced|replacement|replaces,0,1,0
+20211103,resign,0,0,0
+20211103,restrictive,0,0,0
+20211103,risk management,0,2,0
+20211103,shock,0,0,0
+20211103,shut down|shutdown,1,0,0
+20211103,slow down|slowdown,1,1,0
+20211103,soft landing,0,0,0
+20211103,softening,0,0,0
+20211103,spending,1,1,0
+20211103,stablecoin,0,0,0
+20211103,stagflation,0,0,0
+20211103,subpoena|subpoenaed,0,0,0
+20211103,survey,0,0,0
+20211103,tariff,0,0,0
+20211103,tariff inflation,0,0,0
+20211103,tax,0,0,0
+20211103,trade war,0,0,0
+20211103,truflation,0,0,0
+20211103,trump,0,0,0
+20211103,uncertainty,0,2,0
+20211103,unchanged,0,0,0
+20211103,unemployment,1,2,0
+20211103,volatility,0,0,0
+20211103,wife,0,0,0
+20211103,yield curve,0,0,0
+20211215,2008|financial crisis,0,0,0
+20211215,50|fifty,0,0,0
+20211215,adp,0,0,0
+20211215,ai|artificial intelligence,0,0,0
+20211215,anchor,0,0,0
+20211215,anchor|anchored,0,0,0
+20211215,balance of risk,0,0,0
+20211215,balance sheet,1,9,0
+20211215,beige book,0,0,0
+20211215,bitcoin,0,0,0
+20211215,bitcoin|crypto,0,0,0
+20211215,central bank,0,0,0
+20211215,china,0,0,0
+20211215,citrini,0,0,0
+20211215,commodity,0,0,0
+20211215,confidence,0,0,0
+20211215,consumer confidence,0,0,0
+20211215,cook|lisa,0,0,0
+20211215,credit,0,0,1
+20211215,crypto reserve|cryptocurrency reserve,0,0,0
+20211215,crypto|cryptocurrency,0,0,0
+20211215,cut,0,0,0
+20211215,data,0,8,0
+20211215,deepseek,0,0,0
+20211215,default,0,1,0
+20211215,defense,0,0,0
+20211215,deport|deportation,0,0,0
+20211215,diesel,0,0,0
+20211215,disinflation,0,0,0
+20211215,dissent,0,0,0
+20211215,dollar,0,1,0
+20211215,dot plot,0,0,0
+20211215,dual,0,0,0
+20211215,earnings,0,0,0
+20211215,egg,0,0,0
+20211215,energy,0,0,0
+20211215,eu|european union,0,0,0
+20211215,expectation,1,4,1
+20211215,family feud|family fight,0,0,0
+20211215,forecast,1,5,0
+20211215,fort knox,0,0,0
+20211215,fraud,0,0,0
+20211215,fuel,0,0,0
+20211215,gas|gasoline|natural gas,0,0,0
+20211215,genius,0,0,0
+20211215,geopolitical,0,0,0
+20211215,gold,0,0,0
+20211215,good afternoon,1,0,0
+20211215,good day,0,0,0
+20211215,goods inflation,0,0,0
+20211215,growth,5,7,0
+20211215,immigration,0,0,0
+20211215,independence|independent,0,0,0
+20211215,inflation,12,42,1
+20211215,inflation expectation,0,1,1
+20211215,iran,0,0,0
+20211215,japan|japanese|yen,0,1,0
+20211215,judy shelton,0,0,0
+20211215,kalshi,0,0,0
+20211215,lawsuit,0,0,0
+20211215,layoff,0,0,0
+20211215,median,4,5,0
+20211215,michigan,0,0,0
+20211215,miran|stephen,0,0,0
+20211215,moderation,0,0,0
+20211215,national debt,0,0,0
+20211215,obvious,0,0,0
+20211215,oil,0,0,0
+20211215,overheating,0,0,0
+20211215,pandemic,3,7,1
+20211215,pardon,0,0,0
+20211215,pivot,0,0,0
+20211215,powell,0,0,0
+20211215,president,0,3,0
+20211215,probability,0,0,0
+20211215,productivity,1,1,0
+20211215,projection,8,0,0
+20211215,qe|quantitative easing,0,0,0
+20211215,qt|quantitative tightening,0,0,0
+20211215,r star|r*|r-star,0,0,0
+20211215,real wage,1,1,0
+20211215,recalibration,0,0,0
+20211215,recession,0,0,0
+20211215,reconciliation,0,0,0
+20211215,redemption,0,0,0
+20211215,renovation,0,0,0
+20211215,replace|replaced|replacement|replaces,0,1,0
+20211215,resign,0,0,0
+20211215,restrictive,0,0,0
+20211215,risk management,0,0,0
+20211215,shock,0,1,0
+20211215,shut down|shutdown,0,0,0
+20211215,slow down|slowdown,0,1,0
+20211215,soft landing,0,0,0
+20211215,softening,0,0,0
+20211215,spending,0,2,0
+20211215,stablecoin,0,2,0
+20211215,stagflation,0,0,0
+20211215,subpoena|subpoenaed,0,0,0
+20211215,survey,0,0,0
+20211215,tariff,0,0,0
+20211215,tariff inflation,0,0,0
+20211215,tax,0,0,0
+20211215,trade war,0,0,0
+20211215,truflation,0,0,0
+20211215,trump,0,0,0
+20211215,uncertainty,0,1,0
+20211215,unchanged,0,0,0
+20211215,unemployment,3,10,1
+20211215,volatility,0,0,0
+20211215,wife,0,0,0
+20211215,yield curve,0,0,0
+20220126,2008|financial crisis,0,1,0
+20220126,50|fifty,0,0,0
+20220126,adp,0,0,0
+20220126,ai|artificial intelligence,0,0,0
+20220126,anchor,0,0,0
+20220126,anchor|anchored,0,2,0
+20220126,balance of risk,0,0,0
+20220126,balance sheet,6,17,0
+20220126,beige book,0,0,0
+20220126,bitcoin,0,0,0
+20220126,bitcoin|crypto,0,0,0
+20220126,central bank,0,0,0
+20220126,china,0,1,0
+20220126,citrini,0,0,0
+20220126,commodity,0,0,0
+20220126,confidence,0,2,0
+20220126,consumer confidence,0,0,0
+20220126,cook|lisa,0,0,0
+20220126,credit,0,0,1
+20220126,crypto reserve|cryptocurrency reserve,0,0,0
+20220126,crypto|cryptocurrency,0,0,0
+20220126,cut,0,0,0
+20220126,data,0,4,0
+20220126,deepseek,0,0,0
+20220126,default,0,1,0
+20220126,defense,0,0,0
+20220126,deport|deportation,0,0,0
+20220126,diesel,0,0,0
+20220126,disinflation,0,0,0
+20220126,dissent,0,0,0
+20220126,dollar,0,0,0
+20220126,dot plot,0,0,0
+20220126,dual,0,2,0
+20220126,earnings,0,0,0
+20220126,egg,0,0,0
+20220126,energy,0,0,0
+20220126,eu|european union,0,0,0
+20220126,expectation,2,5,1
+20220126,family feud|family fight,0,0,0
+20220126,forecast,0,4,0
+20220126,fort knox,0,0,0
+20220126,fraud,0,0,0
+20220126,fuel,0,0,0
+20220126,gas|gasoline|natural gas,0,1,0
+20220126,genius,0,0,0
+20220126,geopolitical,0,0,0
+20220126,gold,0,0,0
+20220126,good afternoon,1,0,0
+20220126,good day,0,0,0
+20220126,goods inflation,0,0,0
+20220126,growth,4,16,0
+20220126,immigration,0,0,0
+20220126,independence|independent,0,0,0
+20220126,inflation,10,49,1
+20220126,inflation expectation,0,2,1
+20220126,iran,0,0,0
+20220126,japan|japanese|yen,0,0,0
+20220126,judy shelton,0,0,0
+20220126,kalshi,0,0,0
+20220126,lawsuit,0,0,0
+20220126,layoff,0,0,0
+20220126,median,0,3,0
+20220126,michigan,0,0,0
+20220126,miran|stephen,0,0,0
+20220126,moderation,0,0,0
+20220126,national debt,0,0,0
+20220126,obvious,0,1,0
+20220126,oil,0,0,0
+20220126,overheating,0,0,0
+20220126,pandemic,4,5,1
+20220126,pardon,0,0,0
+20220126,pivot,0,0,0
+20220126,powell,0,0,0
+20220126,president,0,0,0
+20220126,probability,0,0,0
+20220126,productivity,1,0,0
+20220126,projection,0,1,0
+20220126,qe|quantitative easing,0,0,0
+20220126,qt|quantitative tightening,0,0,0
+20220126,r star|r*|r-star,0,0,0
+20220126,real wage,1,0,0
+20220126,recalibration,0,0,0
+20220126,recession,0,0,0
+20220126,reconciliation,0,0,0
+20220126,redemption,0,0,0
+20220126,renovation,0,0,0
+20220126,replace|replaced|replacement|replaces,0,1,0
+20220126,resign,0,0,0
+20220126,restrictive,0,0,0
+20220126,risk management,0,0,0
+20220126,shock,0,0,0
+20220126,shut down|shutdown,0,0,0
+20220126,slow down|slowdown,0,2,0
+20220126,soft landing,0,0,0
+20220126,softening,0,1,0
+20220126,spending,1,1,0
+20220126,stablecoin,0,0,0
+20220126,stagflation,0,0,0
+20220126,subpoena|subpoenaed,0,0,0
+20220126,survey,0,3,0
+20220126,tariff,0,0,0
+20220126,tariff inflation,0,0,0
+20220126,tax,0,0,0
+20220126,trade war,0,0,0
+20220126,truflation,0,0,0
+20220126,trump,0,0,0
+20220126,uncertainty,0,1,0
+20220126,unchanged,1,0,0
+20220126,unemployment,1,3,1
+20220126,volatility,0,0,0
+20220126,wife,0,0,0
+20220126,yield curve,0,2,0
+20220316,2008|financial crisis,0,0,0
+20220316,50|fifty,0,0,0
+20220316,adp,0,0,0
+20220316,ai|artificial intelligence,0,0,0
+20220316,anchor,0,0,0
+20220316,anchor|anchored,0,0,0
+20220316,balance of risk,0,0,0
+20220316,balance sheet,4,10,0
+20220316,beige book,0,0,0
+20220316,bitcoin,0,0,0
+20220316,bitcoin|crypto,0,0,0
+20220316,central bank,0,0,0
+20220316,china,0,0,0
+20220316,citrini,0,0,0
+20220316,commodity,1,1,0
+20220316,confidence,0,0,0
+20220316,consumer confidence,0,0,0
+20220316,cook|lisa,0,0,0
+20220316,credit,1,0,0
+20220316,crypto reserve|cryptocurrency reserve,0,0,0
+20220316,crypto|cryptocurrency,0,0,0
+20220316,cut,0,0,0
+20220316,data,1,4,0
+20220316,deepseek,0,0,0
+20220316,default,0,0,0
+20220316,defense,0,0,0
+20220316,deport|deportation,0,0,0
+20220316,diesel,0,0,0
+20220316,disinflation,0,0,0
+20220316,dissent,0,0,0
+20220316,dollar,0,0,0
+20220316,dot plot,0,0,0
+20220316,dual,0,1,0
+20220316,earnings,0,0,0
+20220316,egg,0,0,0
+20220316,energy,1,0,1
+20220316,eu|european union,0,0,0
+20220316,expectation,1,7,1
+20220316,family feud|family fight,0,0,0
+20220316,forecast,0,5,0
+20220316,fort knox,0,0,0
+20220316,fraud,0,0,0
+20220316,fuel,0,0,0
+20220316,gas|gasoline|natural gas,0,4,0
+20220316,genius,0,0,0
+20220316,geopolitical,0,0,0
+20220316,gold,0,0,0
+20220316,good afternoon,1,0,0
+20220316,good day,0,0,0
+20220316,goods inflation,0,0,0
+20220316,growth,2,10,0
+20220316,immigration,0,0,0
+20220316,independence|independent,0,0,0
+20220316,inflation,10,48,1
+20220316,inflation expectation,1,1,1
+20220316,iran,0,0,0
+20220316,japan|japanese|yen,0,0,0
+20220316,judy shelton,0,0,0
+20220316,kalshi,0,0,0
+20220316,lawsuit,0,0,0
+20220316,layoff,0,0,0
+20220316,median,7,4,0
+20220316,michigan,0,0,0
+20220316,miran|stephen,0,0,0
+20220316,moderation,0,0,0
+20220316,national debt,0,0,0
+20220316,obvious,0,0,0
+20220316,oil,2,2,0
+20220316,overheating,0,0,0
+20220316,pandemic,0,3,1
+20220316,pardon,0,0,0
+20220316,pivot,0,0,0
+20220316,powell,0,0,0
+20220316,president,0,0,0
+20220316,probability,0,1,0
+20220316,productivity,0,1,0
+20220316,projection,7,2,0
+20220316,qe|quantitative easing,0,0,0
+20220316,qt|quantitative tightening,0,0,0
+20220316,r star|r*|r-star,0,0,0
+20220316,real wage,0,0,0
+20220316,recalibration,0,0,0
+20220316,recession,0,1,0
+20220316,reconciliation,0,0,0
+20220316,redemption,0,0,0
+20220316,renovation,0,0,0
+20220316,replace|replaced|replacement|replaces,0,0,0
+20220316,resign,0,0,0
+20220316,restrictive,0,1,0
+20220316,risk management,0,0,0
+20220316,shock,0,0,0
+20220316,shut down|shutdown,0,0,0
+20220316,slow down|slowdown,1,1,0
+20220316,soft landing,0,0,0
+20220316,softening,0,0,0
+20220316,spending,0,1,0
+20220316,stablecoin,0,0,0
+20220316,stagflation,0,0,0
+20220316,subpoena|subpoenaed,0,0,0
+20220316,survey,0,0,0
+20220316,tariff,0,0,0
+20220316,tariff inflation,0,0,0
+20220316,tax,0,0,0
+20220316,trade war,0,0,0
+20220316,truflation,0,0,0
+20220316,trump,0,0,0
+20220316,uncertainty,1,1,0
+20220316,unchanged,0,0,0
+20220316,unemployment,2,3,1
+20220316,volatility,1,0,0
+20220316,wife,0,0,0
+20220316,yield curve,0,0,0
+20220504,2008|financial crisis,0,0,0
+20220504,50|fifty,0,2,0
+20220504,adp,0,0,0
+20220504,ai|artificial intelligence,0,0,0
+20220504,anchor,0,0,0
+20220504,anchor|anchored,0,1,0
+20220504,balance of risk,0,0,0
+20220504,balance sheet,6,4,1
+20220504,beige book,0,0,0
+20220504,bitcoin,0,0,0
+20220504,bitcoin|crypto,0,0,0
+20220504,central bank,0,1,0
+20220504,china,1,2,1
+20220504,citrini,0,0,0
+20220504,commodity,0,3,0
+20220504,confidence,0,0,0
+20220504,consumer confidence,0,0,0
+20220504,cook|lisa,0,0,0
+20220504,credit,0,1,0
+20220504,crypto reserve|cryptocurrency reserve,0,0,0
+20220504,crypto|cryptocurrency,0,0,0
+20220504,cut,0,0,0
+20220504,data,2,4,0
+20220504,deepseek,0,0,0
+20220504,default,0,0,0
+20220504,defense,0,0,0
+20220504,deport|deportation,0,0,0
+20220504,diesel,0,0,0
+20220504,disinflation,0,0,0
+20220504,dissent,0,0,0
+20220504,dollar,0,0,0
+20220504,dot plot,0,0,0
+20220504,dual,0,0,0
+20220504,earnings,0,0,0
+20220504,egg,0,0,0
+20220504,energy,1,2,1
+20220504,eu|european union,0,0,0
+20220504,expectation,1,13,1
+20220504,family feud|family fight,0,0,0
+20220504,forecast,0,0,0
+20220504,fort knox,0,0,0
+20220504,fraud,0,0,0
+20220504,fuel,0,0,0
+20220504,gas|gasoline|natural gas,0,1,0
+20220504,genius,0,0,0
+20220504,geopolitical,0,0,0
+20220504,gold,0,0,0
+20220504,good afternoon,1,0,0
+20220504,good day,0,0,0
+20220504,goods inflation,0,0,0
+20220504,growth,1,4,0
+20220504,immigration,0,0,0
+20220504,independence|independent,0,0,0
+20220504,inflation,11,38,1
+20220504,inflation expectation,0,5,1
+20220504,iran,0,0,0
+20220504,japan|japanese|yen,0,0,0
+20220504,judy shelton,0,0,0
+20220504,kalshi,0,0,0
+20220504,lawsuit,0,0,0
+20220504,layoff,0,0,0
+20220504,median,0,2,0
+20220504,michigan,0,0,0
+20220504,miran|stephen,0,0,0
+20220504,moderation,0,0,0
+20220504,national debt,0,0,0
+20220504,obvious,0,0,0
+20220504,oil,1,1,0
+20220504,overheating,0,0,0
+20220504,pandemic,0,4,1
+20220504,pardon,0,0,0
+20220504,pivot,0,0,0
+20220504,powell,0,0,0
+20220504,president,0,0,0
+20220504,probability,0,0,0
+20220504,productivity,0,0,0
+20220504,projection,0,1,0
+20220504,qe|quantitative easing,0,1,0
+20220504,qt|quantitative tightening,0,0,0
+20220504,r star|r*|r-star,0,0,0
+20220504,real wage,0,0,0
+20220504,recalibration,0,0,0
+20220504,recession,0,4,0
+20220504,reconciliation,0,0,0
+20220504,redemption,0,0,0
+20220504,renovation,0,0,0
+20220504,replace|replaced|replacement|replaces,0,0,0
+20220504,resign,0,0,0
+20220504,restrictive,0,1,0
+20220504,risk management,0,0,0
+20220504,shock,0,8,0
+20220504,shut down|shutdown,0,1,0
+20220504,slow down|slowdown,0,1,0
+20220504,soft landing,0,0,0
+20220504,softening,0,0,0
+20220504,spending,1,3,1
+20220504,stablecoin,0,0,0
+20220504,stagflation,0,0,0
+20220504,subpoena|subpoenaed,0,0,0
+20220504,survey,0,0,0
+20220504,tariff,0,0,0
+20220504,tariff inflation,0,0,0
+20220504,tax,0,0,0
+20220504,trade war,0,0,0
+20220504,truflation,0,0,0
+20220504,trump,0,0,0
+20220504,uncertainty,1,2,0
+20220504,unchanged,0,0,0
+20220504,unemployment,1,10,1
+20220504,volatility,0,0,0
+20220504,wife,0,0,0
+20220504,yield curve,0,0,0
+20220615,2008|financial crisis,0,0,0
+20220615,50|fifty,1,3,0
+20220615,adp,0,0,0
+20220615,ai|artificial intelligence,0,0,0
+20220615,anchor,0,0,0
+20220615,anchor|anchored,2,1,0
+20220615,balance of risk,0,0,0
+20220615,balance sheet,2,0,1
+20220615,beige book,0,0,0
+20220615,bitcoin,0,0,0
+20220615,bitcoin|crypto,0,0,0
+20220615,central bank,0,1,0
+20220615,china,1,1,1
+20220615,citrini,0,0,0
+20220615,commodity,0,5,0
+20220615,confidence,0,3,0
+20220615,consumer confidence,0,1,0
+20220615,cook|lisa,0,0,0
+20220615,credit,0,2,0
+20220615,crypto reserve|cryptocurrency reserve,0,0,0
+20220615,crypto|cryptocurrency,0,0,0
+20220615,cut,0,0,0
+20220615,data,3,18,0
+20220615,deepseek,0,0,0
+20220615,default,0,0,0
+20220615,defense,0,0,0
+20220615,deport|deportation,0,0,0
+20220615,diesel,0,0,0
+20220615,disinflation,0,0,0
+20220615,dissent,0,0,0
+20220615,dollar,0,0,0
+20220615,dot plot,0,0,0
+20220615,dual,0,0,0
+20220615,earnings,0,0,0
+20220615,egg,0,0,0
+20220615,energy,2,3,1
+20220615,eu|european union,0,0,0
+20220615,expectation,5,16,1
+20220615,family feud|family fight,0,0,0
+20220615,forecast,0,1,0
+20220615,fort knox,0,0,0
+20220615,fraud,0,0,0
+20220615,fuel,0,0,0
+20220615,gas|gasoline|natural gas,1,2,0
+20220615,genius,0,0,0
+20220615,geopolitical,0,0,0
+20220615,gold,0,0,0
+20220615,good afternoon,1,0,0
+20220615,good day,0,0,0
+20220615,goods inflation,0,0,0
+20220615,growth,5,3,0
+20220615,immigration,0,0,0
+20220615,independence|independent,0,0,0
+20220615,inflation,23,72,1
+20220615,inflation expectation,3,7,1
+20220615,iran,0,0,0
+20220615,japan|japanese|yen,0,0,0
+20220615,judy shelton,0,0,0
+20220615,kalshi,0,0,0
+20220615,lawsuit,0,0,0
+20220615,layoff,0,0,0
+20220615,median,7,1,0
+20220615,michigan,0,1,0
+20220615,miran|stephen,0,0,0
+20220615,moderation,0,0,0
+20220615,national debt,0,0,0
+20220615,obvious,0,0,0
+20220615,oil,1,0,0
+20220615,overheating,0,0,0
+20220615,pandemic,0,6,1
+20220615,pardon,0,0,0
+20220615,pivot,0,0,0
+20220615,powell,0,0,0
+20220615,president,0,0,0
+20220615,probability,0,0,0
+20220615,productivity,0,1,0
+20220615,projection,11,1,0
+20220615,qe|quantitative easing,0,0,0
+20220615,qt|quantitative tightening,0,2,0
+20220615,r star|r*|r-star,0,0,0
+20220615,real wage,0,1,0
+20220615,recalibration,0,0,0
+20220615,recession,0,2,0
+20220615,reconciliation,0,0,0
+20220615,redemption,0,0,0
+20220615,renovation,0,0,0
+20220615,replace|replaced|replacement|replaces,0,0,0
+20220615,resign,0,0,0
+20220615,restrictive,0,6,0
+20220615,risk management,0,0,0
+20220615,shock,0,4,0
+20220615,shut down|shutdown,0,1,0
+20220615,slow down|slowdown,0,4,0
+20220615,soft landing,0,0,0
+20220615,softening,1,0,0
+20220615,spending,1,3,0
+20220615,stablecoin,0,0,0
+20220615,stagflation,0,0,0
+20220615,subpoena|subpoenaed,0,0,0
+20220615,survey,0,3,0
+20220615,tariff,0,0,0
+20220615,tariff inflation,0,0,0
+20220615,tax,0,0,0
+20220615,trade war,0,0,0
+20220615,truflation,0,0,0
+20220615,trump,0,0,0
+20220615,uncertainty,1,2,0
+20220615,unchanged,0,0,0
+20220615,unemployment,2,9,1
+20220615,volatility,0,0,0
+20220615,wife,0,0,0
+20220615,yield curve,0,4,0
+20220727,2008|financial crisis,0,0,0
+20220727,50|fifty,0,1,0
+20220727,adp,0,0,0
+20220727,ai|artificial intelligence,0,0,0
+20220727,anchor,0,0,0
+20220727,anchor|anchored,1,0,0
+20220727,balance of risk,0,0,0
+20220727,balance sheet,2,4,1
+20220727,beige book,0,0,0
+20220727,bitcoin,0,0,0
+20220727,bitcoin|crypto,0,0,0
+20220727,central bank,0,1,0
+20220727,china,0,0,0
+20220727,citrini,0,0,0
+20220727,commodity,0,0,0
+20220727,confidence,0,3,0
+20220727,consumer confidence,0,0,0
+20220727,cook|lisa,0,0,0
+20220727,credit,0,0,0
+20220727,crypto reserve|cryptocurrency reserve,0,0,0
+20220727,crypto|cryptocurrency,0,0,0
+20220727,cut,0,0,0
+20220727,data,3,16,0
+20220727,deepseek,0,0,0
+20220727,default,0,0,0
+20220727,defense,0,0,0
+20220727,deport|deportation,0,0,0
+20220727,diesel,0,0,0
+20220727,disinflation,0,0,0
+20220727,dissent,0,0,0
+20220727,dollar,0,0,0
+20220727,dot plot,0,0,0
+20220727,dual,0,2,0
+20220727,earnings,0,1,0
+20220727,egg,0,0,0
+20220727,energy,1,0,1
+20220727,eu|european union,0,0,0
+20220727,expectation,2,3,1
+20220727,family feud|family fight,0,0,0
+20220727,forecast,0,0,0
+20220727,fort knox,0,0,0
+20220727,fraud,0,0,0
+20220727,fuel,0,0,0
+20220727,gas|gasoline|natural gas,1,2,0
+20220727,genius,0,0,0
+20220727,geopolitical,0,1,0
+20220727,gold,0,0,0
+20220727,good afternoon,1,0,0
+20220727,good day,0,0,0
+20220727,goods inflation,0,0,0
+20220727,growth,3,11,0
+20220727,immigration,0,0,0
+20220727,independence|independent,0,0,0
+20220727,inflation,16,47,1
+20220727,inflation expectation,1,3,1
+20220727,iran,0,0,0
+20220727,japan|japanese|yen,0,0,0
+20220727,judy shelton,0,0,0
+20220727,kalshi,0,0,0
+20220727,lawsuit,0,0,0
+20220727,layoff,0,0,0
+20220727,median,0,2,0
+20220727,michigan,0,0,0
+20220727,miran|stephen,0,0,0
+20220727,moderation,0,0,0
+20220727,national debt,0,0,0
+20220727,obvious,0,0,0
+20220727,oil,1,0,0
+20220727,overheating,0,0,0
+20220727,pandemic,0,2,1
+20220727,pardon,0,0,0
+20220727,pivot,0,0,0
+20220727,powell,0,0,0
+20220727,president,0,0,0
+20220727,probability,0,1,0
+20220727,productivity,0,0,0
+20220727,projection,0,0,0
+20220727,qe|quantitative easing,0,0,0
+20220727,qt|quantitative tightening,0,0,0
+20220727,r star|r*|r-star,0,0,0
+20220727,real wage,0,0,0
+20220727,recalibration,0,0,0
+20220727,recession,0,8,0
+20220727,reconciliation,0,0,0
+20220727,redemption,0,0,0
+20220727,renovation,0,0,0
+20220727,replace|replaced|replacement|replaces,0,0,0
+20220727,resign,0,0,0
+20220727,restrictive,0,3,0
+20220727,risk management,0,0,0
+20220727,shock,0,1,0
+20220727,shut down|shutdown,0,0,0
+20220727,slow down|slowdown,1,6,0
+20220727,soft landing,0,2,0
+20220727,softening,1,3,0
+20220727,spending,2,2,1
+20220727,stablecoin,0,0,0
+20220727,stagflation,0,0,0
+20220727,subpoena|subpoenaed,0,0,0
+20220727,survey,0,3,0
+20220727,tariff,0,0,0
+20220727,tariff inflation,0,0,0
+20220727,tax,0,0,0
+20220727,trade war,0,0,0
+20220727,truflation,0,0,0
+20220727,trump,0,0,0
+20220727,uncertainty,1,4,0
+20220727,unchanged,0,0,0
+20220727,unemployment,1,9,1
+20220727,volatility,0,1,0
+20220727,wife,0,0,0
+20220727,yield curve,0,0,0
+20220921,2008|financial crisis,0,0,0
+20220921,50|fifty,0,0,0
+20220921,adp,0,0,0
+20220921,ai|artificial intelligence,0,0,0
+20220921,anchor,0,0,0
+20220921,anchor|anchored,2,2,0
+20220921,balance of risk,0,0,0
+20220921,balance sheet,2,2,1
+20220921,beige book,0,0,0
+20220921,bitcoin,0,0,0
+20220921,bitcoin|crypto,0,0,0
+20220921,central bank,0,1,0
+20220921,china,0,0,0
+20220921,citrini,0,0,0
+20220921,commodity,0,1,0
+20220921,confidence,0,1,0
+20220921,consumer confidence,0,0,0
+20220921,cook|lisa,0,0,0
+20220921,credit,0,1,0
+20220921,crypto reserve|cryptocurrency reserve,0,0,0
+20220921,crypto|cryptocurrency,0,0,0
+20220921,cut,0,1,0
+20220921,data,1,5,0
+20220921,deepseek,0,0,0
+20220921,default,0,0,0
+20220921,defense,0,0,0
+20220921,deport|deportation,0,0,0
+20220921,diesel,0,0,0
+20220921,disinflation,0,0,0
+20220921,dissent,0,0,0
+20220921,dollar,0,0,0
+20220921,dot plot,0,0,0
+20220921,dual,0,1,0
+20220921,earnings,0,0,0
+20220921,egg,0,0,0
+20220921,energy,2,0,1
+20220921,eu|european union,0,0,0
+20220921,expectation,3,5,1
+20220921,family feud|family fight,0,0,0
+20220921,forecast,0,6,0
+20220921,fort knox,0,0,0
+20220921,fraud,0,0,0
+20220921,fuel,0,0,0
+20220921,gas|gasoline|natural gas,1,1,0
+20220921,genius,0,0,0
+20220921,geopolitical,0,0,0
+20220921,gold,0,0,0
+20220921,good afternoon,1,0,0
+20220921,good day,0,0,0
+20220921,goods inflation,0,0,0
+20220921,growth,10,13,1
+20220921,immigration,0,0,0
+20220921,independence|independent,0,0,0
+20220921,inflation,19,49,1
+20220921,inflation expectation,2,3,1
+20220921,iran,0,0,0
+20220921,japan|japanese|yen,0,0,0
+20220921,judy shelton,0,0,0
+20220921,kalshi,0,0,0
+20220921,lawsuit,0,0,0
+20220921,layoff,0,0,0
+20220921,median,9,5,0
+20220921,michigan,0,0,0
+20220921,miran|stephen,0,0,0
+20220921,moderation,0,0,0
+20220921,national debt,0,0,0
+20220921,obvious,0,1,0
+20220921,oil,0,0,0
+20220921,overheating,0,0,0
+20220921,pandemic,1,1,1
+20220921,pardon,0,0,0
+20220921,pivot,0,0,0
+20220921,powell,0,0,0
+20220921,president,0,0,0
+20220921,probability,0,0,0
+20220921,productivity,0,0,0
+20220921,projection,9,2,0
+20220921,qe|quantitative easing,0,0,0
+20220921,qt|quantitative tightening,0,0,0
+20220921,r star|r*|r-star,0,0,0
+20220921,real wage,0,0,0
+20220921,recalibration,0,0,0
+20220921,recession,1,2,0
+20220921,reconciliation,0,0,0
+20220921,redemption,0,0,0
+20220921,renovation,0,0,0
+20220921,replace|replaced|replacement|replaces,0,0,0
+20220921,resign,0,0,0
+20220921,restrictive,2,9,0
+20220921,risk management,0,0,0
+20220921,shock,0,1,0
+20220921,shut down|shutdown,0,0,0
+20220921,slow down|slowdown,1,0,0
+20220921,soft landing,0,2,0
+20220921,softening,1,3,0
+20220921,spending,2,1,1
+20220921,stablecoin,0,0,0
+20220921,stagflation,0,0,0
+20220921,subpoena|subpoenaed,0,0,0
+20220921,survey,1,0,0
+20220921,tariff,0,0,0
+20220921,tariff inflation,0,0,0
+20220921,tax,0,0,0
+20220921,trade war,0,0,0
+20220921,truflation,0,0,0
+20220921,trump,0,0,0
+20220921,uncertainty,0,0,0
+20220921,unchanged,0,0,0
+20220921,unemployment,3,8,1
+20220921,volatility,0,0,0
+20220921,wife,0,0,0
+20220921,yield curve,0,2,0
+20221102,2008|financial crisis,0,2,0
+20221102,50|fifty,0,0,0
+20221102,adp,0,0,0
+20221102,ai|artificial intelligence,0,0,0
+20221102,anchor,0,0,0
+20221102,anchor|anchored,2,1,0
+20221102,balance of risk,0,0,0
+20221102,balance sheet,2,1,1
+20221102,beige book,0,0,0
+20221102,bitcoin,0,0,0
+20221102,bitcoin|crypto,0,0,0
+20221102,central bank,0,3,0
+20221102,china,0,1,0
+20221102,citrini,0,0,0
+20221102,commodity,0,0,0
+20221102,confidence,0,1,0
+20221102,consumer confidence,0,0,0
+20221102,cook|lisa,0,0,0
+20221102,credit,0,3,0
+20221102,crypto reserve|cryptocurrency reserve,0,0,0
+20221102,crypto|cryptocurrency,0,0,0
+20221102,cut,0,1,0
+20221102,data,3,14,0
+20221102,deepseek,0,0,0
+20221102,default,0,0,0
+20221102,defense,0,0,0
+20221102,deport|deportation,0,0,0
+20221102,diesel,0,0,0
+20221102,disinflation,0,0,0
+20221102,dissent,0,0,0
+20221102,dollar,0,1,0
+20221102,dot plot,0,0,0
+20221102,dual,0,0,0
+20221102,earnings,0,2,0
+20221102,egg,0,0,0
+20221102,energy,2,4,1
+20221102,eu|european union,0,0,0
+20221102,expectation,3,5,1
+20221102,family feud|family fight,0,0,0
+20221102,forecast,0,3,0
+20221102,fort knox,0,0,0
+20221102,fraud,0,0,0
+20221102,fuel,0,0,0
+20221102,gas|gasoline|natural gas,0,0,0
+20221102,genius,0,0,0
+20221102,geopolitical,0,1,0
+20221102,gold,0,0,0
+20221102,good afternoon,1,0,0
+20221102,good day,0,0,0
+20221102,goods inflation,0,1,0
+20221102,growth,6,2,1
+20221102,immigration,0,0,0
+20221102,independence|independent,0,0,0
+20221102,inflation,20,47,1
+20221102,inflation expectation,2,2,1
+20221102,iran,0,0,0
+20221102,japan|japanese|yen,0,0,0
+20221102,judy shelton,0,0,0
+20221102,kalshi,0,0,0
+20221102,lawsuit,0,0,0
+20221102,layoff,0,0,0
+20221102,median,0,0,0
+20221102,michigan,0,0,0
+20221102,miran|stephen,0,0,0
+20221102,moderation,0,0,0
+20221102,national debt,0,0,0
+20221102,obvious,0,1,0
+20221102,oil,0,1,0
+20221102,overheating,0,0,0
+20221102,pandemic,0,2,1
+20221102,pardon,0,0,0
+20221102,pivot,0,0,0
+20221102,powell,0,0,0
+20221102,president,0,2,0
+20221102,probability,0,0,0
+20221102,productivity,0,1,0
+20221102,projection,0,1,0
+20221102,qe|quantitative easing,0,0,0
+20221102,qt|quantitative tightening,0,0,0
+20221102,r star|r*|r-star,0,0,0
+20221102,real wage,0,0,0
+20221102,recalibration,0,0,0
+20221102,recession,0,2,0
+20221102,reconciliation,0,0,0
+20221102,redemption,0,0,0
+20221102,renovation,0,0,0
+20221102,replace|replaced|replacement|replaces,0,0,0
+20221102,resign,0,0,0
+20221102,restrictive,4,10,1
+20221102,risk management,0,0,0
+20221102,shock,0,0,0
+20221102,shut down|shutdown,0,0,0
+20221102,slow down|slowdown,1,0,0
+20221102,soft landing,0,1,0
+20221102,softening,1,2,0
+20221102,spending,2,4,1
+20221102,stablecoin,0,0,0
+20221102,stagflation,0,0,0
+20221102,subpoena|subpoenaed,0,0,0
+20221102,survey,1,0,0
+20221102,tariff,0,0,0
+20221102,tariff inflation,0,0,0
+20221102,tax,0,0,0
+20221102,trade war,0,0,0
+20221102,truflation,0,0,0
+20221102,trump,0,0,0
+20221102,uncertainty,1,1,0
+20221102,unchanged,1,0,0
+20221102,unemployment,1,4,1
+20221102,volatility,0,0,0
+20221102,wife,0,0,0
+20221102,yield curve,0,1,0
+20221214,2008|financial crisis,0,0,0
+20221214,50|fifty,2,1,0
+20221214,adp,0,0,0
+20221214,ai|artificial intelligence,0,0,0
+20221214,anchor,0,0,0
+20221214,anchor|anchored,2,0,0
+20221214,balance of risk,0,0,0
+20221214,balance sheet,2,0,1
+20221214,beige book,0,0,0
+20221214,bitcoin,0,0,0
+20221214,bitcoin|crypto,0,0,0
+20221214,central bank,0,0,0
+20221214,china,0,4,0
+20221214,citrini,0,0,0
+20221214,commodity,0,1,0
+20221214,confidence,1,3,0
+20221214,consumer confidence,0,0,0
+20221214,cook|lisa,0,0,0
+20221214,credit,0,0,0
+20221214,crypto reserve|cryptocurrency reserve,0,0,0
+20221214,crypto|cryptocurrency,0,0,0
+20221214,cut,0,3,0
+20221214,data,2,10,0
+20221214,deepseek,0,0,0
+20221214,default,0,0,0
+20221214,defense,0,0,0
+20221214,deport|deportation,0,0,0
+20221214,diesel,0,0,0
+20221214,disinflation,0,0,0
+20221214,dissent,0,0,0
+20221214,dollar,0,0,0
+20221214,dot plot,0,0,0
+20221214,dual,0,0,0
+20221214,earnings,0,2,0
+20221214,egg,0,0,0
+20221214,energy,2,0,1
+20221214,eu|european union,0,0,0
+20221214,expectation,3,2,1
+20221214,family feud|family fight,0,0,0
+20221214,forecast,0,10,0
+20221214,fort knox,0,0,0
+20221214,fraud,0,0,0
+20221214,fuel,0,0,0
+20221214,gas|gasoline|natural gas,0,0,0
+20221214,genius,0,0,0
+20221214,geopolitical,0,0,0
+20221214,gold,0,0,0
+20221214,good afternoon,1,0,0
+20221214,good day,0,0,0
+20221214,goods inflation,0,4,0
+20221214,growth,8,8,1
+20221214,immigration,0,0,0
+20221214,independence|independent,0,0,0
+20221214,inflation,24,63,1
+20221214,inflation expectation,2,0,1
+20221214,iran,0,0,0
+20221214,japan|japanese|yen,0,0,0
+20221214,judy shelton,0,0,0
+20221214,kalshi,0,0,0
+20221214,lawsuit,0,0,0
+20221214,layoff,0,0,0
+20221214,median,7,1,0
+20221214,michigan,0,0,0
+20221214,miran|stephen,0,0,0
+20221214,moderation,0,0,0
+20221214,national debt,0,0,0
+20221214,obvious,0,0,0
+20221214,oil,0,0,0
+20221214,overheating,0,0,0
+20221214,pandemic,0,0,1
+20221214,pardon,0,0,0
+20221214,pivot,0,0,0
+20221214,powell,0,0,0
+20221214,president,0,0,0
+20221214,probability,0,0,0
+20221214,productivity,0,2,0
+20221214,projection,7,1,0
+20221214,qe|quantitative easing,0,0,0
+20221214,qt|quantitative tightening,0,0,0
+20221214,r star|r*|r-star,0,0,0
+20221214,real wage,0,0,0
+20221214,recalibration,0,0,0
+20221214,recession,0,4,0
+20221214,reconciliation,0,0,0
+20221214,redemption,0,0,0
+20221214,renovation,0,0,0
+20221214,replace|replaced|replacement|replaces,0,0,0
+20221214,resign,0,0,0
+20221214,restrictive,3,11,1
+20221214,risk management,0,0,0
+20221214,shock,0,0,0
+20221214,shut down|shutdown,0,0,0
+20221214,slow down|slowdown,1,0,0
+20221214,soft landing,0,0,0
+20221214,softening,1,4,0
+20221214,spending,2,0,1
+20221214,stablecoin,0,0,0
+20221214,stagflation,0,0,0
+20221214,subpoena|subpoenaed,0,0,0
+20221214,survey,1,0,0
+20221214,tariff,0,0,0
+20221214,tariff inflation,0,0,0
+20221214,tax,0,0,0
+20221214,trade war,0,0,0
+20221214,truflation,0,0,0
+20221214,trump,0,0,0
+20221214,uncertainty,0,0,0
+20221214,unchanged,1,0,0
+20221214,unemployment,2,12,1
+20221214,volatility,0,0,0
+20221214,wife,0,0,0
+20221214,yield curve,0,0,0
+20230201,2008|financial crisis,0,0,0
+20230201,50|fifty,0,1,0
+20230201,adp,0,0,0
+20230201,ai|artificial intelligence,0,0,0
+20230201,anchor,0,0,0
+20230201,anchor|anchored,2,1,0
+20230201,balance of risk,0,0,0
+20230201,balance sheet,2,0,0
+20230201,beige book,0,0,0
+20230201,bitcoin,0,0,0
+20230201,bitcoin|crypto,0,0,0
+20230201,central bank,0,0,0
+20230201,china,0,0,0
+20230201,citrini,0,0,0
+20230201,commodity,0,0,0
+20230201,confidence,0,0,0
+20230201,consumer confidence,0,0,0
+20230201,cook|lisa,0,0,0
+20230201,credit,0,0,0
+20230201,crypto reserve|cryptocurrency reserve,0,0,0
+20230201,crypto|cryptocurrency,0,0,0
+20230201,cut,0,2,0
+20230201,data,2,7,0
+20230201,deepseek,0,0,0
+20230201,default,0,0,0
+20230201,defense,0,0,0
+20230201,deport|deportation,0,0,0
+20230201,diesel,0,0,0
+20230201,disinflation,0,10,0
+20230201,dissent,0,0,0
+20230201,dollar,0,0,0
+20230201,dot plot,0,0,0
+20230201,dual,0,0,0
+20230201,earnings,0,1,0
+20230201,egg,0,0,0
+20230201,energy,1,0,0
+20230201,eu|european union,0,0,0
+20230201,expectation,3,6,1
+20230201,family feud|family fight,0,0,0
+20230201,forecast,0,18,0
+20230201,fort knox,0,0,0
+20230201,fraud,0,0,0
+20230201,fuel,0,1,0
+20230201,gas|gasoline|natural gas,0,0,0
+20230201,genius,0,0,0
+20230201,geopolitical,0,0,0
+20230201,gold,0,0,0
+20230201,good afternoon,1,0,0
+20230201,good day,0,0,0
+20230201,goods inflation,0,4,0
+20230201,growth,6,10,1
+20230201,immigration,0,0,0
+20230201,independence|independent,0,0,0
+20230201,inflation,21,59,1
+20230201,inflation expectation,2,1,1
+20230201,iran,0,0,0
+20230201,japan|japanese|yen,0,0,0
+20230201,judy shelton,0,0,0
+20230201,kalshi,0,0,0
+20230201,lawsuit,0,0,0
+20230201,layoff,0,0,0
+20230201,median,0,1,0
+20230201,michigan,0,0,0
+20230201,miran|stephen,0,0,0
+20230201,moderation,0,0,0
+20230201,national debt,0,0,0
+20230201,obvious,0,0,0
+20230201,oil,0,0,0
+20230201,overheating,0,0,0
+20230201,pandemic,0,2,0
+20230201,pardon,0,0,0
+20230201,pivot,0,0,0
+20230201,powell,0,0,0
+20230201,president,0,0,0
+20230201,probability,0,0,0
+20230201,productivity,0,0,0
+20230201,projection,0,0,0
+20230201,qe|quantitative easing,0,0,0
+20230201,qt|quantitative tightening,0,0,0
+20230201,r star|r*|r-star,0,0,0
+20230201,real wage,0,0,0
+20230201,recalibration,0,0,0
+20230201,recession,0,2,0
+20230201,reconciliation,0,0,0
+20230201,redemption,0,0,0
+20230201,renovation,0,0,0
+20230201,replace|replaced|replacement|replaces,0,0,0
+20230201,resign,0,0,0
+20230201,restrictive,4,6,1
+20230201,risk management,0,0,0
+20230201,shock,0,0,0
+20230201,shut down|shutdown,0,0,0
+20230201,slow down|slowdown,1,0,0
+20230201,soft landing,0,0,0
+20230201,softening,1,3,0
+20230201,spending,2,2,1
+20230201,stablecoin,0,0,0
+20230201,stagflation,0,0,0
+20230201,subpoena|subpoenaed,0,0,0
+20230201,survey,1,1,0
+20230201,tariff,0,0,0
+20230201,tariff inflation,0,0,0
+20230201,tax,0,1,0
+20230201,trade war,0,0,0
+20230201,truflation,0,0,0
+20230201,trump,0,0,0
+20230201,uncertainty,0,1,1
+20230201,unchanged,0,0,0
+20230201,unemployment,1,5,1
+20230201,volatility,0,0,0
+20230201,wife,0,0,0
+20230201,yield curve,0,1,0
+20230322,2008|financial crisis,0,0,0
+20230322,50|fifty,0,0,0
+20230322,adp,0,0,0
+20230322,ai|artificial intelligence,0,0,0
+20230322,anchor,0,0,0
+20230322,anchor|anchored,2,1,0
+20230322,balance of risk,0,0,0
+20230322,balance sheet,0,5,0
+20230322,beige book,0,0,0
+20230322,bitcoin,0,0,0
+20230322,bitcoin|crypto,0,0,0
+20230322,central bank,0,2,0
+20230322,china,0,0,0
+20230322,citrini,0,0,0
+20230322,commodity,0,0,0
+20230322,confidence,2,3,0
+20230322,consumer confidence,0,0,0
+20230322,cook|lisa,0,0,0
+20230322,credit,3,14,1
+20230322,crypto reserve|cryptocurrency reserve,0,0,0
+20230322,crypto|cryptocurrency,0,0,0
+20230322,cut,0,3,0
+20230322,data,2,4,0
+20230322,deepseek,0,0,0
+20230322,default,0,0,0
+20230322,defense,0,0,0
+20230322,deport|deportation,0,0,0
+20230322,diesel,0,0,0
+20230322,disinflation,0,0,0
+20230322,dissent,0,0,0
+20230322,dollar,0,0,0
+20230322,dot plot,0,0,0
+20230322,dual,0,0,0
+20230322,earnings,0,0,0
+20230322,egg,0,0,0
+20230322,energy,1,0,0
+20230322,eu|european union,0,0,0
+20230322,expectation,2,2,1
+20230322,family feud|family fight,0,0,0
+20230322,forecast,0,1,0
+20230322,fort knox,0,0,0
+20230322,fraud,0,0,0
+20230322,fuel,0,0,0
+20230322,gas|gasoline|natural gas,0,0,0
+20230322,genius,0,0,0
+20230322,geopolitical,0,0,0
+20230322,gold,0,0,0
+20230322,good afternoon,1,0,0
+20230322,good day,0,0,0
+20230322,goods inflation,0,1,0
+20230322,growth,7,1,1
+20230322,immigration,0,0,0
+20230322,independence|independent,0,1,0
+20230322,inflation,20,27,1
+20230322,inflation expectation,2,1,1
+20230322,iran,0,0,0
+20230322,japan|japanese|yen,0,0,0
+20230322,judy shelton,0,0,0
+20230322,kalshi,0,0,0
+20230322,lawsuit,0,0,0
+20230322,layoff,0,0,0
+20230322,median,5,0,0
+20230322,michigan,0,0,0
+20230322,miran|stephen,0,0,0
+20230322,moderation,0,0,0
+20230322,national debt,0,0,0
+20230322,obvious,0,0,0
+20230322,oil,0,0,0
+20230322,overheating,0,0,0
+20230322,pandemic,0,2,0
+20230322,pardon,0,0,0
+20230322,pivot,0,0,0
+20230322,powell,0,0,0
+20230322,president,0,0,0
+20230322,probability,0,0,0
+20230322,productivity,0,0,0
+20230322,projection,6,0,0
+20230322,qe|quantitative easing,0,1,0
+20230322,qt|quantitative tightening,0,1,0
+20230322,r star|r*|r-star,0,0,0
+20230322,real wage,0,0,0
+20230322,recalibration,0,0,0
+20230322,recession,0,2,0
+20230322,reconciliation,0,0,0
+20230322,redemption,0,0,0
+20230322,renovation,0,0,0
+20230322,replace|replaced|replacement|replaces,0,0,0
+20230322,resign,0,0,0
+20230322,restrictive,0,0,1
+20230322,risk management,0,0,0
+20230322,shock,0,0,0
+20230322,shut down|shutdown,0,0,0
+20230322,slow down|slowdown,0,0,0
+20230322,soft landing,0,0,0
+20230322,softening,1,2,0
+20230322,spending,1,3,1
+20230322,stablecoin,0,0,0
+20230322,stagflation,0,0,0
+20230322,subpoena|subpoenaed,0,0,0
+20230322,survey,1,0,0
+20230322,tariff,0,0,0
+20230322,tariff inflation,0,0,0
+20230322,tax,0,0,0
+20230322,trade war,0,0,0
+20230322,truflation,0,0,0
+20230322,trump,0,0,0
+20230322,uncertainty,0,3,0
+20230322,unchanged,0,0,0
+20230322,unemployment,2,1,1
+20230322,volatility,0,0,0
+20230322,wife,0,0,0
+20230322,yield curve,0,0,0
+20230503,2008|financial crisis,0,0,0
+20230503,50|fifty,0,0,0
+20230503,adp,0,0,0
+20230503,ai|artificial intelligence,0,0,0
+20230503,anchor,0,0,0
+20230503,anchor|anchored,2,0,0
+20230503,balance of risk,0,0,0
+20230503,balance sheet,0,1,0
+20230503,beige book,0,2,0
+20230503,bitcoin,0,0,0
+20230503,bitcoin|crypto,0,0,0
+20230503,central bank,0,0,0
+20230503,china,0,0,0
+20230503,citrini,0,0,0
+20230503,commodity,0,0,0
+20230503,confidence,0,1,0
+20230503,consumer confidence,0,0,0
+20230503,cook|lisa,0,0,0
+20230503,credit,4,12,1
+20230503,crypto reserve|cryptocurrency reserve,0,0,0
+20230503,crypto|cryptocurrency,0,0,0
+20230503,cut,0,3,0
+20230503,data,1,12,0
+20230503,deepseek,0,0,0
+20230503,default,0,0,0
+20230503,defense,0,0,0
+20230503,deport|deportation,0,0,0
+20230503,diesel,0,0,0
+20230503,disinflation,0,0,0
+20230503,dissent,0,0,0
+20230503,dollar,0,0,0
+20230503,dot plot,0,0,0
+20230503,dual,1,0,0
+20230503,earnings,0,2,0
+20230503,egg,0,0,0
+20230503,energy,1,0,0
+20230503,eu|european union,0,0,0
+20230503,expectation,2,0,1
+20230503,family feud|family fight,0,0,0
+20230503,forecast,0,11,0
+20230503,fort knox,0,0,0
+20230503,fraud,0,0,0
+20230503,fuel,0,0,0
+20230503,gas|gasoline|natural gas,0,0,0
+20230503,genius,0,0,0
+20230503,geopolitical,0,0,0
+20230503,gold,0,0,0
+20230503,good afternoon,1,0,0
+20230503,good day,0,0,0
+20230503,goods inflation,0,0,0
+20230503,growth,4,1,0
+20230503,immigration,0,0,0
+20230503,independence|independent,0,1,0
+20230503,inflation,20,20,1
+20230503,inflation expectation,2,0,1
+20230503,iran,0,0,0
+20230503,japan|japanese|yen,0,0,0
+20230503,judy shelton,0,0,0
+20230503,kalshi,0,0,0
+20230503,lawsuit,0,0,0
+20230503,layoff,0,0,0
+20230503,median,0,1,0
+20230503,michigan,0,0,0
+20230503,miran|stephen,0,0,0
+20230503,moderation,0,0,0
+20230503,national debt,0,0,0
+20230503,obvious,0,2,0
+20230503,oil,0,0,0
+20230503,overheating,0,0,0
+20230503,pandemic,0,0,0
+20230503,pardon,0,0,0
+20230503,pivot,0,0,0
+20230503,powell,0,0,0
+20230503,president,0,1,0
+20230503,probability,0,0,0
+20230503,productivity,0,1,0
+20230503,projection,0,2,0
+20230503,qe|quantitative easing,0,0,0
+20230503,qt|quantitative tightening,0,1,0
+20230503,r star|r*|r-star,0,0,0
+20230503,real wage,0,0,0
+20230503,recalibration,0,0,0
+20230503,recession,0,7,0
+20230503,reconciliation,0,0,0
+20230503,redemption,0,0,0
+20230503,renovation,0,0,0
+20230503,replace|replaced|replacement|replaces,0,0,0
+20230503,resign,0,0,0
+20230503,restrictive,1,3,0
+20230503,risk management,0,0,0
+20230503,shock,0,0,0
+20230503,shut down|shutdown,0,0,0
+20230503,slow down|slowdown,0,0,0
+20230503,soft landing,0,0,0
+20230503,softening,1,2,0
+20230503,spending,1,0,0
+20230503,stablecoin,0,0,0
+20230503,stagflation,0,0,0
+20230503,subpoena|subpoenaed,0,0,0
+20230503,survey,1,1,0
+20230503,tariff,0,0,0
+20230503,tariff inflation,0,0,0
+20230503,tax,0,0,0
+20230503,trade war,0,0,0
+20230503,truflation,0,0,0
+20230503,trump,0,0,0
+20230503,uncertainty,0,1,0
+20230503,unchanged,0,0,0
+20230503,unemployment,1,6,1
+20230503,volatility,0,0,0
+20230503,wife,0,0,0
+20230503,yield curve,0,0,0
+20230614,2008|financial crisis,0,0,0
+20230614,50|fifty,0,3,0
+20230614,adp,0,0,0
+20230614,ai|artificial intelligence,0,0,0
+20230614,anchor,0,0,0
+20230614,anchor|anchored,2,0,0
+20230614,balance of risk,1,1,0
+20230614,balance sheet,0,1,0
+20230614,beige book,0,0,0
+20230614,bitcoin,0,0,0
+20230614,bitcoin|crypto,0,0,0
+20230614,central bank,0,0,0
+20230614,china,0,0,0
+20230614,citrini,0,0,0
+20230614,commodity,0,0,0
+20230614,confidence,0,1,0
+20230614,consumer confidence,0,0,0
+20230614,cook|lisa,0,0,0
+20230614,credit,3,1,1
+20230614,crypto reserve|cryptocurrency reserve,0,0,0
+20230614,crypto|cryptocurrency,0,0,0
+20230614,cut,0,2,0
+20230614,data,1,15,0
+20230614,deepseek,0,0,0
+20230614,default,0,0,0
+20230614,defense,0,0,0
+20230614,deport|deportation,0,0,0
+20230614,diesel,0,0,0
+20230614,disinflation,0,3,0
+20230614,dissent,0,0,0
+20230614,dollar,0,0,0
+20230614,dot plot,0,0,0
+20230614,dual,1,0,0
+20230614,earnings,0,0,0
+20230614,egg,0,0,0
+20230614,energy,2,0,0
+20230614,eu|european union,0,0,0
+20230614,expectation,2,1,1
+20230614,family feud|family fight,0,0,0
+20230614,forecast,0,10,0
+20230614,fort knox,0,0,0
+20230614,fraud,0,0,0
+20230614,fuel,0,0,0
+20230614,gas|gasoline|natural gas,0,0,0
+20230614,genius,0,0,0
+20230614,geopolitical,0,0,0
+20230614,gold,0,0,0
+20230614,good afternoon,1,0,0
+20230614,good day,0,0,0
+20230614,goods inflation,0,1,0
+20230614,growth,7,3,0
+20230614,immigration,0,0,0
+20230614,independence|independent,0,2,0
+20230614,inflation,25,50,1
+20230614,inflation expectation,2,0,1
+20230614,iran,0,0,0
+20230614,japan|japanese|yen,0,0,0
+20230614,judy shelton,0,0,0
+20230614,kalshi,0,0,0
+20230614,lawsuit,0,0,0
+20230614,layoff,0,0,0
+20230614,median,7,3,0
+20230614,michigan,0,0,0
+20230614,miran|stephen,0,0,0
+20230614,moderation,0,0,0
+20230614,national debt,0,0,0
+20230614,obvious,0,1,0
+20230614,oil,0,0,0
+20230614,overheating,0,0,0
+20230614,pandemic,0,1,0
+20230614,pardon,0,1,0
+20230614,pivot,0,0,0
+20230614,powell,0,0,0
+20230614,president,0,0,0
+20230614,probability,0,0,0
+20230614,productivity,0,0,0
+20230614,projection,8,0,0
+20230614,qe|quantitative easing,0,0,0
+20230614,qt|quantitative tightening,0,0,0
+20230614,r star|r*|r-star,0,0,0
+20230614,real wage,0,0,0
+20230614,recalibration,0,0,0
+20230614,recession,0,0,0
+20230614,reconciliation,0,0,0
+20230614,redemption,0,0,0
+20230614,renovation,0,0,0
+20230614,replace|replaced|replacement|replaces,0,0,0
+20230614,resign,0,0,0
+20230614,restrictive,0,2,0
+20230614,risk management,0,0,0
+20230614,shock,0,0,0
+20230614,shut down|shutdown,0,0,0
+20230614,slow down|slowdown,0,0,0
+20230614,soft landing,0,0,0
+20230614,softening,1,0,0
+20230614,spending,1,3,0
+20230614,stablecoin,0,0,0
+20230614,stagflation,0,0,0
+20230614,subpoena|subpoenaed,0,0,0
+20230614,survey,1,0,0
+20230614,tariff,0,0,0
+20230614,tariff inflation,0,0,0
+20230614,tax,0,0,0
+20230614,trade war,0,0,0
+20230614,truflation,0,0,0
+20230614,trump,0,0,0
+20230614,uncertainty,0,0,0
+20230614,unchanged,1,0,0
+20230614,unemployment,2,4,1
+20230614,volatility,0,0,0
+20230614,wife,0,0,0
+20230614,yield curve,0,0,0
+20230726,2008|financial crisis,0,0,0
+20230726,50|fifty,0,0,0
+20230726,adp,0,0,0
+20230726,ai|artificial intelligence,0,0,0
+20230726,anchor,0,0,0
+20230726,anchor|anchored,2,1,0
+20230726,balance of risk,1,0,0
+20230726,balance sheet,0,1,0
+20230726,beige book,0,0,0
+20230726,bitcoin,0,0,0
+20230726,bitcoin|crypto,0,0,0
+20230726,central bank,0,1,0
+20230726,china,0,0,0
+20230726,citrini,0,0,0
+20230726,commodity,0,0,0
+20230726,confidence,0,1,0
+20230726,consumer confidence,0,1,0
+20230726,cook|lisa,0,0,0
+20230726,credit,1,3,1
+20230726,crypto reserve|cryptocurrency reserve,0,0,0
+20230726,crypto|cryptocurrency,0,0,0
+20230726,cut,0,2,0
+20230726,data,1,20,0
+20230726,deepseek,0,0,0
+20230726,default,0,0,0
+20230726,defense,0,0,0
+20230726,deport|deportation,0,0,0
+20230726,diesel,0,0,0
+20230726,disinflation,0,4,0
+20230726,dissent,0,0,0
+20230726,dollar,0,1,0
+20230726,dot plot,0,0,0
+20230726,dual,1,0,0
+20230726,earnings,0,0,0
+20230726,egg,0,0,0
+20230726,energy,1,2,0
+20230726,eu|european union,0,0,0
+20230726,expectation,2,5,1
+20230726,family feud|family fight,0,0,0
+20230726,forecast,0,8,0
+20230726,fort knox,0,0,0
+20230726,fraud,0,0,0
+20230726,fuel,0,0,0
+20230726,gas|gasoline|natural gas,0,0,0
+20230726,genius,0,0,0
+20230726,geopolitical,0,0,0
+20230726,gold,0,0,0
+20230726,good afternoon,1,0,0
+20230726,good day,0,0,0
+20230726,goods inflation,0,0,0
+20230726,growth,4,8,0
+20230726,immigration,0,0,0
+20230726,independence|independent,0,3,0
+20230726,inflation,18,60,1
+20230726,inflation expectation,2,2,1
+20230726,iran,0,0,0
+20230726,japan|japanese|yen,0,0,0
+20230726,judy shelton,0,0,0
+20230726,kalshi,0,0,0
+20230726,lawsuit,0,0,0
+20230726,layoff,0,0,0
+20230726,median,0,3,0
+20230726,michigan,0,0,0
+20230726,miran|stephen,0,0,0
+20230726,moderation,0,0,0
+20230726,national debt,0,0,0
+20230726,obvious,0,0,0
+20230726,oil,0,0,0
+20230726,overheating,0,0,0
+20230726,pandemic,0,4,0
+20230726,pardon,0,0,0
+20230726,pivot,0,0,0
+20230726,powell,0,0,0
+20230726,president,0,0,0
+20230726,probability,0,0,0
+20230726,productivity,0,0,0
+20230726,projection,0,0,0
+20230726,qe|quantitative easing,0,0,0
+20230726,qt|quantitative tightening,0,1,0
+20230726,r star|r*|r-star,0,0,0
+20230726,real wage,0,2,0
+20230726,recalibration,0,0,0
+20230726,recession,0,1,0
+20230726,reconciliation,0,0,0
+20230726,redemption,0,0,0
+20230726,renovation,0,0,0
+20230726,replace|replaced|replacement|replaces,0,0,0
+20230726,resign,0,0,0
+20230726,restrictive,0,14,0
+20230726,risk management,0,0,0
+20230726,shock,0,0,0
+20230726,shut down|shutdown,0,0,0
+20230726,slow down|slowdown,0,3,0
+20230726,soft landing,0,1,0
+20230726,softening,1,6,0
+20230726,spending,1,3,0
+20230726,stablecoin,0,0,0
+20230726,stagflation,0,0,0
+20230726,subpoena|subpoenaed,0,0,0
+20230726,survey,1,2,0
+20230726,tariff,0,0,0
+20230726,tariff inflation,0,0,0
+20230726,tax,0,0,0
+20230726,trade war,0,0,0
+20230726,truflation,0,0,0
+20230726,trump,0,0,0
+20230726,uncertainty,0,4,0
+20230726,unchanged,0,0,0
+20230726,unemployment,1,4,1
+20230726,volatility,0,0,0
+20230726,wife,0,0,0
+20230726,yield curve,0,0,0
+20230920,2008|financial crisis,0,1,0
+20230920,50|fifty,0,0,0
+20230920,adp,0,0,0
+20230920,ai|artificial intelligence,0,0,0
+20230920,anchor,0,0,0
+20230920,anchor|anchored,2,0,0
+20230920,balance of risk,1,1,0
+20230920,balance sheet,0,3,0
+20230920,beige book,0,0,0
+20230920,bitcoin,0,0,0
+20230920,bitcoin|crypto,0,0,0
+20230920,central bank,0,0,0
+20230920,china,0,0,0
+20230920,citrini,0,0,0
+20230920,commodity,0,0,0
+20230920,confidence,0,5,0
+20230920,consumer confidence,0,0,0
+20230920,cook|lisa,0,0,0
+20230920,credit,1,2,1
+20230920,crypto reserve|cryptocurrency reserve,0,0,0
+20230920,crypto|cryptocurrency,0,0,0
+20230920,cut,0,3,0
+20230920,data,4,15,0
+20230920,deepseek,0,0,0
+20230920,default,0,0,0
+20230920,defense,0,0,0
+20230920,deport|deportation,0,0,0
+20230920,diesel,0,0,0
+20230920,disinflation,0,0,0
+20230920,dissent,0,0,0
+20230920,dollar,0,0,0
+20230920,dot plot,0,0,0
+20230920,dual,1,0,0
+20230920,earnings,0,0,0
+20230920,egg,0,0,0
+20230920,energy,1,12,0
+20230920,eu|european union,0,0,0
+20230920,expectation,3,3,1
+20230920,family feud|family fight,0,0,0
+20230920,forecast,0,9,0
+20230920,fort knox,0,0,0
+20230920,fraud,0,0,0
+20230920,fuel,0,0,0
+20230920,gas|gasoline|natural gas,0,1,0
+20230920,genius,0,0,0
+20230920,geopolitical,0,0,0
+20230920,gold,0,0,0
+20230920,good afternoon,1,0,0
+20230920,good day,0,0,0
+20230920,goods inflation,0,0,0
+20230920,growth,5,8,0
+20230920,immigration,0,0,0
+20230920,independence|independent,0,0,0
+20230920,inflation,20,40,1
+20230920,inflation expectation,2,1,1
+20230920,iran,0,0,0
+20230920,japan|japanese|yen,0,0,0
+20230920,judy shelton,0,0,0
+20230920,kalshi,0,0,0
+20230920,lawsuit,0,0,0
+20230920,layoff,0,0,0
+20230920,median,6,5,0
+20230920,michigan,0,0,0
+20230920,miran|stephen,0,0,0
+20230920,moderation,0,0,0
+20230920,national debt,0,0,0
+20230920,obvious,0,0,0
+20230920,oil,0,1,0
+20230920,overheating,0,0,0
+20230920,pandemic,0,4,0
+20230920,pardon,0,0,0
+20230920,pivot,0,0,0
+20230920,powell,0,0,0
+20230920,president,0,0,0
+20230920,probability,0,0,0
+20230920,productivity,0,0,0
+20230920,projection,7,0,0
+20230920,qe|quantitative easing,0,0,0
+20230920,qt|quantitative tightening,0,0,0
+20230920,r star|r*|r-star,0,0,0
+20230920,real wage,0,2,0
+20230920,recalibration,0,0,0
+20230920,recession,0,0,0
+20230920,reconciliation,0,0,0
+20230920,redemption,0,0,0
+20230920,renovation,0,0,0
+20230920,replace|replaced|replacement|replaces,0,0,0
+20230920,resign,0,0,0
+20230920,restrictive,3,5,0
+20230920,risk management,0,0,0
+20230920,shock,0,1,0
+20230920,shut down|shutdown,0,4,0
+20230920,slow down|slowdown,0,0,0
+20230920,soft landing,0,3,0
+20230920,softening,1,1,0
+20230920,spending,1,8,0
+20230920,stablecoin,0,0,0
+20230920,stagflation,0,0,0
+20230920,subpoena|subpoenaed,0,0,0
+20230920,survey,1,5,0
+20230920,tariff,0,0,0
+20230920,tariff inflation,0,0,0
+20230920,tax,0,0,0
+20230920,trade war,0,0,0
+20230920,truflation,0,0,0
+20230920,trump,0,0,0
+20230920,uncertainty,0,3,0
+20230920,unchanged,1,0,0
+20230920,unemployment,2,10,1
+20230920,volatility,0,2,0
+20230920,wife,0,0,0
+20230920,yield curve,0,0,0
+20231101,2008|financial crisis,0,0,0
+20231101,50|fifty,0,0,0
+20231101,adp,0,0,0
+20231101,ai|artificial intelligence,0,0,0
+20231101,anchor,0,0,0
+20231101,anchor|anchored,2,0,0
+20231101,balance of risk,2,0,0
+20231101,balance sheet,0,2,0
+20231101,beige book,0,0,0
+20231101,bitcoin,0,0,0
+20231101,bitcoin|crypto,0,0,0
+20231101,central bank,0,0,0
+20231101,china,0,0,0
+20231101,citrini,0,0,0
+20231101,commodity,0,0,0
+20231101,confidence,1,1,0
+20231101,consumer confidence,0,0,0
+20231101,cook|lisa,0,0,0
+20231101,credit,0,2,1
+20231101,crypto reserve|cryptocurrency reserve,0,0,0
+20231101,crypto|cryptocurrency,0,0,0
+20231101,cut,0,3,0
+20231101,data,4,7,0
+20231101,deepseek,0,0,0
+20231101,default,0,0,0
+20231101,defense,0,0,0
+20231101,deport|deportation,0,0,0
+20231101,diesel,0,0,0
+20231101,disinflation,0,0,0
+20231101,dissent,0,0,0
+20231101,dollar,0,2,0
+20231101,dot plot,0,4,0
+20231101,dual,1,0,0
+20231101,earnings,0,1,0
+20231101,egg,0,0,0
+20231101,energy,1,0,0
+20231101,eu|european union,0,0,0
+20231101,expectation,3,7,1
+20231101,family feud|family fight,0,0,0
+20231101,forecast,0,4,0
+20231101,fort knox,0,0,0
+20231101,fraud,0,0,0
+20231101,fuel,0,0,0
+20231101,gas|gasoline|natural gas,0,0,0
+20231101,genius,0,0,0
+20231101,geopolitical,0,1,0
+20231101,gold,0,0,0
+20231101,good afternoon,1,0,0
+20231101,good day,0,0,0
+20231101,goods inflation,0,0,0
+20231101,growth,4,17,0
+20231101,immigration,1,2,0
+20231101,independence|independent,0,0,0
+20231101,inflation,22,36,1
+20231101,inflation expectation,2,3,1
+20231101,iran,0,0,0
+20231101,japan|japanese|yen,0,0,0
+20231101,judy shelton,0,0,0
+20231101,kalshi,0,0,0
+20231101,lawsuit,0,0,0
+20231101,layoff,0,0,0
+20231101,median,0,0,0
+20231101,michigan,0,0,0
+20231101,miran|stephen,0,0,0
+20231101,moderation,0,0,0
+20231101,national debt,0,0,0
+20231101,obvious,0,0,0
+20231101,oil,0,3,0
+20231101,overheating,0,0,0
+20231101,pandemic,0,6,0
+20231101,pardon,0,0,0
+20231101,pivot,0,0,0
+20231101,powell,0,0,0
+20231101,president,0,0,0
+20231101,probability,0,0,0
+20231101,productivity,0,1,0
+20231101,projection,0,0,0
+20231101,qe|quantitative easing,0,0,0
+20231101,qt|quantitative tightening,0,1,0
+20231101,r star|r*|r-star,0,2,0
+20231101,real wage,0,0,0
+20231101,recalibration,0,0,0
+20231101,recession,0,3,0
+20231101,reconciliation,0,0,0
+20231101,redemption,0,0,0
+20231101,renovation,0,0,0
+20231101,replace|replaced|replacement|replaces,0,0,0
+20231101,resign,0,0,0
+20231101,restrictive,5,13,0
+20231101,risk management,0,0,0
+20231101,shock,0,0,0
+20231101,shut down|shutdown,0,1,0
+20231101,slow down|slowdown,0,0,0
+20231101,soft landing,0,0,0
+20231101,softening,1,1,0
+20231101,spending,1,5,0
+20231101,stablecoin,0,0,0
+20231101,stagflation,0,0,0
+20231101,subpoena|subpoenaed,0,0,0
+20231101,survey,1,2,0
+20231101,tariff,0,0,0
+20231101,tariff inflation,0,0,0
+20231101,tax,0,0,0
+20231101,trade war,0,0,0
+20231101,truflation,0,0,0
+20231101,trump,0,0,0
+20231101,uncertainty,0,1,0
+20231101,unchanged,1,0,0
+20231101,unemployment,1,2,1
+20231101,volatility,0,0,0
+20231101,wife,0,0,0
+20231101,yield curve,0,0,0
+20231213,2008|financial crisis,0,0,0
+20231213,50|fifty,0,0,0
+20231213,adp,0,0,0
+20231213,ai|artificial intelligence,0,0,0
+20231213,anchor,0,0,0
+20231213,anchor|anchored,2,0,0
+20231213,balance of risk,2,1,0
+20231213,balance sheet,0,2,0
+20231213,beige book,0,0,0
+20231213,bitcoin,0,0,0
+20231213,bitcoin|crypto,0,0,0
+20231213,central bank,0,0,0
+20231213,china,0,0,0
+20231213,citrini,0,0,0
+20231213,commodity,0,0,0
+20231213,confidence,1,0,0
+20231213,consumer confidence,0,0,0
+20231213,cook|lisa,0,0,0
+20231213,credit,0,0,1
+20231213,crypto reserve|cryptocurrency reserve,0,0,0
+20231213,crypto|cryptocurrency,0,0,0
+20231213,cut,0,1,0
+20231213,data,3,4,0
+20231213,deepseek,0,0,0
+20231213,default,0,0,0
+20231213,defense,0,0,0
+20231213,deport|deportation,0,0,0
+20231213,diesel,0,0,0
+20231213,disinflation,0,0,0
+20231213,dissent,0,0,0
+20231213,dollar,0,2,0
+20231213,dot plot,0,0,0
+20231213,dual,1,0,0
+20231213,earnings,0,0,0
+20231213,egg,0,0,0
+20231213,energy,1,0,0
+20231213,eu|european union,0,0,0
+20231213,expectation,2,3,1
+20231213,family feud|family fight,0,0,0
+20231213,forecast,0,10,0
+20231213,fort knox,0,0,0
+20231213,fraud,0,0,0
+20231213,fuel,0,0,0
+20231213,gas|gasoline|natural gas,0,0,0
+20231213,genius,0,0,0
+20231213,geopolitical,0,0,0
+20231213,gold,0,0,0
+20231213,good afternoon,1,0,0
+20231213,good day,0,0,0
+20231213,goods inflation,0,0,0
+20231213,growth,4,17,1
+20231213,immigration,1,2,0
+20231213,independence|independent,0,1,0
+20231213,inflation,22,22,1
+20231213,inflation expectation,2,0,1
+20231213,iran,0,0,0
+20231213,japan|japanese|yen,0,0,0
+20231213,judy shelton,0,0,0
+20231213,kalshi,0,0,0
+20231213,lawsuit,0,0,0
+20231213,layoff,0,0,0
+20231213,median,5,2,0
+20231213,michigan,0,0,0
+20231213,miran|stephen,0,0,0
+20231213,moderation,0,0,0
+20231213,national debt,0,0,0
+20231213,obvious,0,0,0
+20231213,oil,0,0,0
+20231213,overheating,0,0,0
+20231213,pandemic,1,2,0
+20231213,pardon,0,0,0
+20231213,pivot,0,0,0
+20231213,powell,0,0,0
+20231213,president,0,0,0
+20231213,probability,0,2,0
+20231213,productivity,0,0,0
+20231213,projection,5,1,0
+20231213,qe|quantitative easing,0,0,0
+20231213,qt|quantitative tightening,0,3,0
+20231213,r star|r*|r-star,0,0,0
+20231213,real wage,0,1,0
+20231213,recalibration,0,0,0
+20231213,recession,0,5,0
+20231213,reconciliation,0,0,0
+20231213,redemption,0,0,0
+20231213,renovation,0,0,0
+20231213,replace|replaced|replacement|replaces,0,0,0
+20231213,resign,0,0,0
+20231213,restrictive,5,1,0
+20231213,risk management,0,0,0
+20231213,shock,0,1,0
+20231213,shut down|shutdown,0,0,0
+20231213,slow down|slowdown,0,0,0
+20231213,soft landing,0,0,0
+20231213,softening,0,0,0
+20231213,spending,0,0,0
+20231213,stablecoin,0,0,0
+20231213,stagflation,0,0,0
+20231213,subpoena|subpoenaed,0,0,0
+20231213,survey,1,2,0
+20231213,tariff,0,0,0
+20231213,tariff inflation,0,0,0
+20231213,tax,0,0,0
+20231213,trade war,0,0,0
+20231213,truflation,0,0,0
+20231213,trump,0,0,0
+20231213,uncertainty,0,1,0
+20231213,unchanged,1,0,0
+20231213,unemployment,3,8,1
+20231213,volatility,0,0,0
+20231213,wife,0,0,0
+20231213,yield curve,0,0,0
+20240131,2008|financial crisis,0,0,0
+20240131,50|fifty,0,1,0
+20240131,adp,0,0,0
+20240131,ai|artificial intelligence,0,3,0
+20240131,anchor,0,2,0
+20240131,anchor|anchored,2,2,0
+20240131,balance of risk,1,1,1
+20240131,balance sheet,0,5,0
+20240131,beige book,0,2,0
+20240131,bitcoin,0,0,0
+20240131,bitcoin|crypto,0,0,0
+20240131,central bank,0,0,0
+20240131,china,0,0,0
+20240131,citrini,0,0,0
+20240131,commodity,0,0,0
+20240131,confidence,2,17,1
+20240131,consumer confidence,0,1,0
+20240131,cook|lisa,0,0,0
+20240131,credit,0,0,0
+20240131,crypto reserve|cryptocurrency reserve,0,0,0
+20240131,crypto|cryptocurrency,0,0,0
+20240131,cut,0,3,0
+20240131,data,1,24,1
+20240131,deepseek,0,0,0
+20240131,default,0,0,0
+20240131,defense,0,0,0
+20240131,deport|deportation,0,0,0
+20240131,diesel,0,0,0
+20240131,disinflation,0,1,0
+20240131,dissent,0,0,0
+20240131,dollar,0,0,0
+20240131,dot plot,0,0,0
+20240131,dual,1,0,0
+20240131,earnings,0,0,0
+20240131,egg,0,0,0
+20240131,energy,1,0,0
+20240131,eu|european union,0,0,0
+20240131,expectation,2,1,1
+20240131,family feud|family fight,0,0,0
+20240131,forecast,0,2,0
+20240131,fort knox,0,0,0
+20240131,fraud,0,0,0
+20240131,fuel,0,0,0
+20240131,gas|gasoline|natural gas,0,0,0
+20240131,genius,0,0,0
+20240131,geopolitical,0,0,0
+20240131,gold,0,0,0
+20240131,good afternoon,1,0,0
+20240131,good day,0,0,0
+20240131,goods inflation,0,5,0
+20240131,growth,2,16,0
+20240131,immigration,1,2,0
+20240131,independence|independent,0,1,0
+20240131,inflation,23,64,1
+20240131,inflation expectation,2,0,1
+20240131,iran,0,0,0
+20240131,japan|japanese|yen,0,0,0
+20240131,judy shelton,0,0,0
+20240131,kalshi,0,0,0
+20240131,lawsuit,0,0,0
+20240131,layoff,0,0,0
+20240131,median,0,1,0
+20240131,michigan,0,0,0
+20240131,miran|stephen,0,0,0
+20240131,moderation,0,0,0
+20240131,national debt,0,0,0
+20240131,obvious,0,2,0
+20240131,oil,0,0,0
+20240131,overheating,0,0,0
+20240131,pandemic,1,8,0
+20240131,pardon,0,0,0
+20240131,pivot,0,0,0
+20240131,powell,0,0,0
+20240131,president,0,1,0
+20240131,probability,0,0,0
+20240131,productivity,0,7,0
+20240131,projection,0,0,0
+20240131,qe|quantitative easing,0,0,0
+20240131,qt|quantitative tightening,0,0,0
+20240131,r star|r*|r-star,0,0,0
+20240131,real wage,0,0,0
+20240131,recalibration,0,0,0
+20240131,recession,0,0,0
+20240131,reconciliation,0,0,0
+20240131,redemption,0,0,0
+20240131,renovation,0,0,0
+20240131,replace|replaced|replacement|replaces,0,0,0
+20240131,resign,0,0,0
+20240131,restrictive,2,2,0
+20240131,risk management,0,0,0
+20240131,shock,0,0,0
+20240131,shut down|shutdown,0,0,0
+20240131,slow down|slowdown,0,0,0
+20240131,soft landing,0,0,0
+20240131,softening,0,1,0
+20240131,spending,0,2,0
+20240131,stablecoin,0,0,0
+20240131,stagflation,0,0,0
+20240131,subpoena|subpoenaed,0,0,0
+20240131,survey,1,3,0
+20240131,tariff,0,0,0
+20240131,tariff inflation,0,0,0
+20240131,tax,0,0,0
+20240131,trade war,0,0,0
+20240131,truflation,0,0,0
+20240131,trump,0,0,0
+20240131,uncertainty,0,0,0
+20240131,unchanged,1,0,0
+20240131,unemployment,2,4,1
+20240131,volatility,0,0,0
+20240131,wife,0,0,0
+20240131,yield curve,0,0,0
+20240320,2008|financial crisis,0,1,0
+20240320,50|fifty,0,0,0
+20240320,adp,0,0,0
+20240320,ai|artificial intelligence,0,0,0
+20240320,anchor,0,0,0
+20240320,anchor|anchored,2,0,0
+20240320,balance of risk,1,1,1
+20240320,balance sheet,2,5,0
+20240320,beige book,0,0,0
+20240320,bitcoin,0,0,0
+20240320,bitcoin|crypto,0,0,0
+20240320,central bank,0,2,0
+20240320,china,0,0,0
+20240320,citrini,0,0,0
+20240320,commodity,0,0,0
+20240320,confidence,1,10,1
+20240320,consumer confidence,0,0,0
+20240320,cook|lisa,0,0,0
+20240320,credit,0,0,0
+20240320,crypto reserve|cryptocurrency reserve,0,0,0
+20240320,crypto|cryptocurrency,0,0,0
+20240320,cut,0,2,0
+20240320,data,4,26,1
+20240320,deepseek,0,0,0
+20240320,default,0,0,0
+20240320,defense,0,0,0
+20240320,deport|deportation,0,0,0
+20240320,diesel,0,0,0
+20240320,disinflation,0,0,0
+20240320,dissent,0,4,0
+20240320,dollar,0,2,0
+20240320,dot plot,0,0,0
+20240320,dual,2,0,0
+20240320,earnings,0,0,0
+20240320,egg,0,0,0
+20240320,energy,1,0,0
+20240320,eu|european union,0,0,0
+20240320,expectation,2,1,1
+20240320,family feud|family fight,0,0,0
+20240320,forecast,0,4,0
+20240320,fort knox,0,0,0
+20240320,fraud,0,0,0
+20240320,fuel,0,0,0
+20240320,gas|gasoline|natural gas,0,0,0
+20240320,genius,0,0,0
+20240320,geopolitical,0,0,0
+20240320,gold,0,0,0
+20240320,good afternoon,1,0,0
+20240320,good day,0,0,0
+20240320,goods inflation,0,0,0
+20240320,growth,4,8,0
+20240320,immigration,1,0,0
+20240320,independence|independent,0,0,0
+20240320,inflation,20,36,1
+20240320,inflation expectation,2,0,1
+20240320,iran,0,0,0
+20240320,japan|japanese|yen,0,0,0
+20240320,judy shelton,0,0,0
+20240320,kalshi,0,0,0
+20240320,lawsuit,0,0,0
+20240320,layoff,0,1,0
+20240320,median,5,0,0
+20240320,michigan,0,0,0
+20240320,miran|stephen,0,0,0
+20240320,moderation,0,0,0
+20240320,national debt,0,0,0
+20240320,obvious,0,0,0
+20240320,oil,0,0,0
+20240320,overheating,0,0,0
+20240320,pandemic,0,2,0
+20240320,pardon,0,0,0
+20240320,pivot,0,0,0
+20240320,powell,0,0,0
+20240320,president,0,1,0
+20240320,probability,0,0,0
+20240320,productivity,0,1,0
+20240320,projection,6,1,0
+20240320,qe|quantitative easing,0,0,0
+20240320,qt|quantitative tightening,0,0,0
+20240320,r star|r*|r-star,0,0,0
+20240320,real wage,0,0,0
+20240320,recalibration,0,0,0
+20240320,recession,0,0,0
+20240320,reconciliation,0,0,0
+20240320,redemption,0,0,0
+20240320,renovation,0,0,0
+20240320,replace|replaced|replacement|replaces,0,0,0
+20240320,resign,0,0,0
+20240320,restrictive,1,1,0
+20240320,risk management,0,0,0
+20240320,shock,0,1,0
+20240320,shut down|shutdown,0,0,0
+20240320,slow down|slowdown,0,1,0
+20240320,soft landing,0,0,0
+20240320,softening,0,0,0
+20240320,spending,0,1,0
+20240320,stablecoin,0,0,0
+20240320,stagflation,0,0,0
+20240320,subpoena|subpoenaed,0,0,0
+20240320,survey,1,3,0
+20240320,tariff,0,0,0
+20240320,tariff inflation,0,0,0
+20240320,tax,0,0,0
+20240320,trade war,0,0,0
+20240320,truflation,0,0,0
+20240320,trump,0,0,0
+20240320,uncertainty,0,3,0
+20240320,unchanged,1,0,0
+20240320,unemployment,2,2,1
+20240320,volatility,0,0,0
+20240320,wife,0,0,0
+20240320,yield curve,0,0,0
+20240501,2008|financial crisis,0,0,0
+20240501,50|fifty,0,0,0
+20240501,adp,0,0,0
+20240501,ai|artificial intelligence,0,0,0
+20240501,anchor,0,0,0
+20240501,anchor|anchored,2,2,0
+20240501,balance of risk,1,2,1
+20240501,balance sheet,2,1,0
+20240501,beige book,0,0,0
+20240501,bitcoin,0,0,0
+20240501,bitcoin|crypto,0,0,0
+20240501,central bank,0,0,0
+20240501,china,0,0,0
+20240501,citrini,0,0,0
+20240501,commodity,0,0,0
+20240501,confidence,3,13,1
+20240501,consumer confidence,0,0,0
+20240501,cook|lisa,0,0,0
+20240501,credit,0,0,0
+20240501,crypto reserve|cryptocurrency reserve,0,0,0
+20240501,crypto|cryptocurrency,0,0,0
+20240501,cut,0,9,0
+20240501,data,3,18,1
+20240501,deepseek,0,0,0
+20240501,default,0,0,0
+20240501,defense,0,0,0
+20240501,deport|deportation,0,0,0
+20240501,diesel,0,0,0
+20240501,disinflation,0,0,0
+20240501,dissent,0,3,0
+20240501,dollar,0,0,0
+20240501,dot plot,0,0,0
+20240501,dual,2,0,0
+20240501,earnings,0,0,0
+20240501,egg,0,0,0
+20240501,energy,1,0,0
+20240501,eu|european union,0,0,0
+20240501,expectation,4,5,1
+20240501,family feud|family fight,0,0,0
+20240501,forecast,0,3,0
+20240501,fort knox,0,0,0
+20240501,fraud,0,0,0
+20240501,fuel,0,0,0
+20240501,gas|gasoline|natural gas,0,0,0
+20240501,genius,0,0,0
+20240501,geopolitical,0,0,0
+20240501,gold,0,0,0
+20240501,good afternoon,1,0,0
+20240501,good day,0,0,0
+20240501,goods inflation,0,1,0
+20240501,growth,2,16,0
+20240501,immigration,1,1,0
+20240501,independence|independent,0,0,0
+20240501,inflation,21,57,1
+20240501,inflation expectation,3,2,1
+20240501,iran,0,0,0
+20240501,japan|japanese|yen,0,0,0
+20240501,judy shelton,0,0,0
+20240501,kalshi,0,0,0
+20240501,lawsuit,0,0,0
+20240501,layoff,0,0,0
+20240501,median,0,0,0
+20240501,michigan,0,0,0
+20240501,miran|stephen,0,0,0
+20240501,moderation,0,0,0
+20240501,national debt,0,0,0
+20240501,obvious,0,2,0
+20240501,oil,0,0,0
+20240501,overheating,0,0,0
+20240501,pandemic,0,2,0
+20240501,pardon,0,1,0
+20240501,pivot,0,0,0
+20240501,powell,0,0,0
+20240501,president,0,0,0
+20240501,probability,0,1,0
+20240501,productivity,0,6,0
+20240501,projection,0,0,0
+20240501,qe|quantitative easing,0,0,0
+20240501,qt|quantitative tightening,0,0,0
+20240501,r star|r*|r-star,0,0,0
+20240501,real wage,0,0,0
+20240501,recalibration,0,0,0
+20240501,recession,0,0,0
+20240501,reconciliation,0,0,0
+20240501,redemption,1,0,1
+20240501,renovation,0,0,0
+20240501,replace|replaced|replacement|replaces,0,0,0
+20240501,resign,0,0,0
+20240501,restrictive,1,15,0
+20240501,risk management,0,0,0
+20240501,shock,0,0,0
+20240501,shut down|shutdown,0,0,0
+20240501,slow down|slowdown,0,0,0
+20240501,soft landing,0,0,0
+20240501,softening,0,0,0
+20240501,spending,2,2,0
+20240501,stablecoin,0,0,0
+20240501,stagflation,0,3,0
+20240501,subpoena|subpoenaed,0,0,0
+20240501,survey,1,2,0
+20240501,tariff,0,0,0
+20240501,tariff inflation,0,0,0
+20240501,tax,0,0,0
+20240501,trade war,0,0,0
+20240501,truflation,0,0,0
+20240501,trump,0,0,0
+20240501,uncertainty,0,0,0
+20240501,unchanged,2,0,0
+20240501,unemployment,1,3,1
+20240501,volatility,0,0,0
+20240501,wife,0,0,0
+20240501,yield curve,0,0,0
+20240612,2008|financial crisis,0,0,0
+20240612,50|fifty,0,0,0
+20240612,adp,0,0,0
+20240612,ai|artificial intelligence,0,0,0
+20240612,anchor,0,0,0
+20240612,anchor|anchored,2,0,0
+20240612,balance of risk,2,4,1
+20240612,balance sheet,0,0,0
+20240612,beige book,0,0,0
+20240612,bitcoin,0,0,0
+20240612,bitcoin|crypto,0,0,0
+20240612,central bank,0,0,0
+20240612,china,0,0,0
+20240612,citrini,0,0,0
+20240612,commodity,0,0,0
+20240612,confidence,3,13,1
+20240612,consumer confidence,0,0,0
+20240612,cook|lisa,0,0,0
+20240612,credit,0,3,0
+20240612,crypto reserve|cryptocurrency reserve,0,0,0
+20240612,crypto|cryptocurrency,0,0,0
+20240612,cut,0,4,0
+20240612,data,5,22,1
+20240612,deepseek,0,0,0
+20240612,default,0,1,0
+20240612,defense,0,0,0
+20240612,deport|deportation,0,0,0
+20240612,diesel,0,0,0
+20240612,disinflation,0,1,0
+20240612,dissent,0,0,0
+20240612,dollar,0,3,0
+20240612,dot plot,0,2,0
+20240612,dual,2,1,0
+20240612,earnings,0,0,0
+20240612,egg,0,0,0
+20240612,energy,1,0,0
+20240612,eu|european union,0,0,0
+20240612,expectation,2,0,1
+20240612,family feud|family fight,0,0,0
+20240612,forecast,0,10,0
+20240612,fort knox,0,0,0
+20240612,fraud,0,0,0
+20240612,fuel,0,0,0
+20240612,gas|gasoline|natural gas,0,0,0
+20240612,genius,0,0,0
+20240612,geopolitical,0,0,0
+20240612,gold,0,0,0
+20240612,good afternoon,1,0,0
+20240612,good day,0,0,0
+20240612,goods inflation,0,0,0
+20240612,growth,4,14,0
+20240612,immigration,1,2,0
+20240612,independence|independent,0,0,0
+20240612,inflation,19,49,1
+20240612,inflation expectation,2,0,1
+20240612,iran,0,0,0
+20240612,japan|japanese|yen,0,0,0
+20240612,judy shelton,0,0,0
+20240612,kalshi,0,0,0
+20240612,lawsuit,0,0,0
+20240612,layoff,0,0,0
+20240612,median,4,1,0
+20240612,michigan,0,0,0
+20240612,miran|stephen,0,0,0
+20240612,moderation,0,0,0
+20240612,national debt,0,0,0
+20240612,obvious,0,0,0
+20240612,oil,0,0,0
+20240612,overheating,0,0,0
+20240612,pandemic,1,4,0
+20240612,pardon,0,0,0
+20240612,pivot,0,0,0
+20240612,powell,0,0,0
+20240612,president,0,0,0
+20240612,probability,0,0,0
+20240612,productivity,0,1,0
+20240612,projection,5,1,0
+20240612,qe|quantitative easing,0,0,0
+20240612,qt|quantitative tightening,0,0,0
+20240612,r star|r*|r-star,0,1,0
+20240612,real wage,0,0,0
+20240612,recalibration,0,0,0
+20240612,recession,0,1,0
+20240612,reconciliation,0,0,0
+20240612,redemption,0,0,0
+20240612,renovation,0,0,0
+20240612,replace|replaced|replacement|replaces,0,0,0
+20240612,resign,0,0,0
+20240612,restrictive,1,7,0
+20240612,risk management,0,0,0
+20240612,shock,0,5,0
+20240612,shut down|shutdown,0,0,0
+20240612,slow down|slowdown,0,0,0
+20240612,soft landing,0,0,0
+20240612,softening,0,0,0
+20240612,spending,2,4,0
+20240612,stablecoin,0,0,0
+20240612,stagflation,0,0,0
+20240612,subpoena|subpoenaed,0,0,0
+20240612,survey,1,2,0
+20240612,tariff,0,0,0
+20240612,tariff inflation,0,0,0
+20240612,tax,0,0,0
+20240612,trade war,0,0,0
+20240612,truflation,0,0,0
+20240612,trump,0,0,0
+20240612,uncertainty,0,1,0
+20240612,unchanged,1,0,0
+20240612,unemployment,3,6,1
+20240612,volatility,0,0,0
+20240612,wife,0,0,0
+20240612,yield curve,0,0,0
+20240731,2008|financial crisis,0,0,0
+20240731,50|fifty,0,0,0
+20240731,adp,0,0,0
+20240731,ai|artificial intelligence,0,0,0
+20240731,anchor,0,0,0
+20240731,anchor|anchored,2,0,0
+20240731,balance of risk,1,5,1
+20240731,balance sheet,0,0,0
+20240731,beige book,0,1,0
+20240731,bitcoin,0,0,0
+20240731,bitcoin|crypto,0,0,0
+20240731,central bank,0,2,0
+20240731,china,0,0,0
+20240731,citrini,0,0,0
+20240731,commodity,0,0,0
+20240731,confidence,3,9,1
+20240731,consumer confidence,0,0,0
+20240731,cook|lisa,0,0,0
+20240731,credit,0,0,0
+20240731,crypto reserve|cryptocurrency reserve,0,0,0
+20240731,crypto|cryptocurrency,0,0,0
+20240731,cut,0,6,0
+20240731,data,2,47,1
+20240731,deepseek,0,0,0
+20240731,default,0,0,0
+20240731,defense,0,0,0
+20240731,deport|deportation,0,0,0
+20240731,diesel,0,0,0
+20240731,disinflation,0,1,0
+20240731,dissent,0,5,0
+20240731,dollar,0,0,0
+20240731,dot plot,0,0,0
+20240731,dual,4,0,1
+20240731,earnings,0,0,0
+20240731,egg,0,0,0
+20240731,energy,1,0,0
+20240731,eu|european union,0,0,0
+20240731,expectation,2,1,1
+20240731,family feud|family fight,0,0,0
+20240731,forecast,0,1,0
+20240731,fort knox,0,0,0
+20240731,fraud,0,0,0
+20240731,fuel,0,0,0
+20240731,gas|gasoline|natural gas,0,0,0
+20240731,genius,0,0,0
+20240731,geopolitical,0,0,0
+20240731,gold,0,0,0
+20240731,good afternoon,1,0,0
+20240731,good day,0,0,0
+20240731,goods inflation,0,0,0
+20240731,growth,3,4,0
+20240731,immigration,1,0,0
+20240731,independence|independent,0,0,0
+20240731,inflation,14,43,1
+20240731,inflation expectation,2,0,1
+20240731,iran,0,0,0
+20240731,japan|japanese|yen,0,0,0
+20240731,judy shelton,0,0,0
+20240731,kalshi,0,0,0
+20240731,lawsuit,0,0,0
+20240731,layoff,0,1,0
+20240731,median,0,0,0
+20240731,michigan,0,0,0
+20240731,miran|stephen,0,0,0
+20240731,moderation,0,0,0
+20240731,national debt,0,0,0
+20240731,obvious,0,0,0
+20240731,oil,0,0,0
+20240731,overheating,0,5,0
+20240731,pandemic,1,3,0
+20240731,pardon,0,0,0
+20240731,pivot,0,0,0
+20240731,powell,0,0,0
+20240731,president,0,1,0
+20240731,probability,0,0,0
+20240731,productivity,0,0,0
+20240731,projection,0,0,0
+20240731,qe|quantitative easing,0,0,0
+20240731,qt|quantitative tightening,0,0,0
+20240731,r star|r*|r-star,0,0,0
+20240731,real wage,0,0,0
+20240731,recalibration,0,0,0
+20240731,recession,0,0,0
+20240731,reconciliation,0,0,0
+20240731,redemption,0,0,0
+20240731,renovation,0,0,0
+20240731,replace|replaced|replacement|replaces,0,0,0
+20240731,resign,0,0,0
+20240731,restrictive,1,6,0
+20240731,risk management,0,0,0
+20240731,shock,0,0,0
+20240731,shut down|shutdown,0,1,0
+20240731,slow down|slowdown,0,0,0
+20240731,soft landing,0,0,0
+20240731,softening,0,1,0
+20240731,spending,2,1,0
+20240731,stablecoin,0,0,0
+20240731,stagflation,0,0,0
+20240731,subpoena|subpoenaed,0,0,0
+20240731,survey,1,1,0
+20240731,tariff,0,0,0
+20240731,tariff inflation,0,0,0
+20240731,tax,0,0,0
+20240731,trade war,0,0,0
+20240731,truflation,0,0,0
+20240731,trump,0,0,0
+20240731,uncertainty,0,0,0
+20240731,unchanged,1,0,0
+20240731,unemployment,2,9,1
+20240731,volatility,0,0,0
+20240731,wife,0,0,0
+20240731,yield curve,0,1,0
+20240918,2008|financial crisis,0,0,0
+20240918,50|fifty,0,1,0
+20240918,adp,0,0,0
+20240918,ai|artificial intelligence,0,0,0
+20240918,anchor,0,0,0
+20240918,anchor|anchored,3,0,0
+20240918,balance of risk,3,3,1
+20240918,balance sheet,0,2,0
+20240918,beige book,0,1,0
+20240918,bitcoin,0,0,0
+20240918,bitcoin|crypto,0,0,0
+20240918,central bank,0,5,0
+20240918,china,0,0,0
+20240918,citrini,0,0,0
+20240918,commodity,0,0,0
+20240918,confidence,2,4,1
+20240918,consumer confidence,0,0,0
+20240918,cook|lisa,0,0,0
+20240918,credit,0,0,0
+20240918,crypto reserve|cryptocurrency reserve,0,0,0
+20240918,crypto|cryptocurrency,0,0,0
+20240918,cut,0,7,0
+20240918,data,3,16,1
+20240918,deepseek,0,0,0
+20240918,default,0,0,0
+20240918,defense,0,0,0
+20240918,deport|deportation,0,0,0
+20240918,diesel,0,0,0
+20240918,disinflation,0,1,0
+20240918,dissent,0,1,0
+20240918,dollar,0,1,0
+20240918,dot plot,0,0,0
+20240918,dual,3,1,1
+20240918,earnings,0,0,0
+20240918,egg,0,0,0
+20240918,energy,1,0,0
+20240918,eu|european union,0,0,0
+20240918,expectation,3,0,1
+20240918,family feud|family fight,0,0,0
+20240918,forecast,0,2,0
+20240918,fort knox,0,0,0
+20240918,fraud,0,0,0
+20240918,fuel,0,0,0
+20240918,gas|gasoline|natural gas,0,0,0
+20240918,genius,0,0,0
+20240918,geopolitical,0,0,0
+20240918,gold,0,0,0
+20240918,good afternoon,1,0,0
+20240918,good day,0,0,0
+20240918,goods inflation,0,0,0
+20240918,growth,5,2,0
+20240918,immigration,0,0,0
+20240918,independence|independent,0,2,0
+20240918,inflation,23,41,1
+20240918,inflation expectation,3,0,1
+20240918,iran,0,0,0
+20240918,japan|japanese|yen,0,0,0
+20240918,judy shelton,0,0,0
+20240918,kalshi,0,0,0
+20240918,lawsuit,0,0,0
+20240918,layoff,0,2,0
+20240918,median,6,0,0
+20240918,michigan,0,0,0
+20240918,miran|stephen,0,0,0
+20240918,moderation,0,0,0
+20240918,national debt,0,0,0
+20240918,obvious,0,1,0
+20240918,oil,0,0,0
+20240918,overheating,0,0,0
+20240918,pandemic,1,0,0
+20240918,pardon,0,0,0
+20240918,pivot,0,0,0
+20240918,powell,0,0,0
+20240918,president,0,0,0
+20240918,probability,0,0,0
+20240918,productivity,0,0,0
+20240918,projection,8,3,0
+20240918,qe|quantitative easing,0,0,0
+20240918,qt|quantitative tightening,0,0,0
+20240918,r star|r*|r-star,0,0,0
+20240918,real wage,0,0,0
+20240918,recalibration,2,1,0
+20240918,recession,0,1,0
+20240918,reconciliation,0,0,0
+20240918,redemption,0,0,0
+20240918,renovation,0,0,0
+20240918,replace|replaced|replacement|replaces,0,0,0
+20240918,resign,0,0,0
+20240918,restrictive,1,3,0
+20240918,risk management,0,0,0
+20240918,shock,0,0,0
+20240918,shut down|shutdown,0,0,0
+20240918,slow down|slowdown,0,0,0
+20240918,soft landing,0,0,0
+20240918,softening,0,0,0
+20240918,spending,1,0,0
+20240918,stablecoin,0,0,0
+20240918,stagflation,0,0,0
+20240918,subpoena|subpoenaed,0,0,0
+20240918,survey,1,0,0
+20240918,tariff,0,0,0
+20240918,tariff inflation,0,0,0
+20240918,tax,0,0,0
+20240918,trade war,0,0,0
+20240918,truflation,0,0,0
+20240918,trump,0,0,0
+20240918,uncertainty,0,0,0
+20240918,unchanged,0,0,0
+20240918,unemployment,3,12,1
+20240918,volatility,0,2,0
+20240918,wife,0,0,0
+20240918,yield curve,0,0,0
+20241107,2008|financial crisis,0,0,0
+20241107,50|fifty,0,2,0
+20241107,adp,0,0,0
+20241107,ai|artificial intelligence,0,0,0
+20241107,anchor,0,0,0
+20241107,anchor|anchored,2,0,0
+20241107,balance of risk,1,0,1
+20241107,balance sheet,0,0,0
+20241107,beige book,0,0,0
+20241107,bitcoin,0,0,0
+20241107,bitcoin|crypto,0,0,0
+20241107,central bank,0,0,0
+20241107,china,0,0,0
+20241107,citrini,0,0,0
+20241107,commodity,0,0,0
+20241107,confidence,0,3,0
+20241107,consumer confidence,0,0,0
+20241107,cook|lisa,0,0,0
+20241107,credit,0,0,0
+20241107,crypto reserve|cryptocurrency reserve,0,0,0
+20241107,crypto|cryptocurrency,0,0,0
+20241107,cut,0,2,0
+20241107,data,1,12,1
+20241107,deepseek,0,0,0
+20241107,default,0,0,0
+20241107,defense,0,0,0
+20241107,deport|deportation,0,0,0
+20241107,diesel,0,0,0
+20241107,disinflation,0,1,0
+20241107,dissent,0,0,0
+20241107,dollar,0,0,0
+20241107,dot plot,0,0,0
+20241107,dual,2,0,1
+20241107,earnings,0,0,0
+20241107,egg,0,0,0
+20241107,energy,1,0,0
+20241107,eu|european union,0,0,0
+20241107,expectation,2,6,1
+20241107,family feud|family fight,0,0,0
+20241107,forecast,0,6,0
+20241107,fort knox,0,0,0
+20241107,fraud,0,0,0
+20241107,fuel,0,0,0
+20241107,gas|gasoline|natural gas,0,0,0
+20241107,genius,0,0,0
+20241107,geopolitical,0,1,0
+20241107,gold,0,0,0
+20241107,good afternoon,1,0,0
+20241107,good day,0,0,0
+20241107,goods inflation,0,0,0
+20241107,growth,2,3,0
+20241107,immigration,0,0,0
+20241107,independence|independent,0,0,0
+20241107,inflation,14,36,1
+20241107,inflation expectation,2,3,1
+20241107,iran,0,0,0
+20241107,japan|japanese|yen,0,0,0
+20241107,judy shelton,0,0,0
+20241107,kalshi,0,0,0
+20241107,lawsuit,0,0,0
+20241107,layoff,0,0,0
+20241107,median,0,0,0
+20241107,michigan,0,0,0
+20241107,miran|stephen,0,0,0
+20241107,moderation,0,0,0
+20241107,national debt,0,0,0
+20241107,obvious,0,0,0
+20241107,oil,0,1,0
+20241107,overheating,0,0,0
+20241107,pandemic,1,0,0
+20241107,pardon,0,0,0
+20241107,pivot,0,0,0
+20241107,powell,0,0,0
+20241107,president,0,1,0
+20241107,probability,0,0,0
+20241107,productivity,0,5,0
+20241107,projection,0,0,0
+20241107,qe|quantitative easing,0,0,0
+20241107,qt|quantitative tightening,0,1,0
+20241107,r star|r*|r-star,0,0,0
+20241107,real wage,0,1,0
+20241107,recalibration,2,1,0
+20241107,recession,0,0,0
+20241107,reconciliation,0,0,0
+20241107,redemption,0,0,0
+20241107,renovation,0,0,0
+20241107,replace|replaced|replacement|replaces,0,0,0
+20241107,resign,0,0,0
+20241107,restrictive,0,6,0
+20241107,risk management,0,0,0
+20241107,shock,0,1,0
+20241107,shut down|shutdown,0,0,0
+20241107,slow down|slowdown,0,0,0
+20241107,soft landing,0,0,0
+20241107,softening,0,0,0
+20241107,spending,1,0,0
+20241107,stablecoin,0,0,0
+20241107,stagflation,0,1,0
+20241107,subpoena|subpoenaed,0,0,0
+20241107,survey,1,1,0
+20241107,tariff,0,0,0
+20241107,tariff inflation,0,0,0
+20241107,tax,0,2,0
+20241107,trade war,0,0,0
+20241107,truflation,0,0,0
+20241107,trump,0,0,0
+20241107,uncertainty,0,4,0
+20241107,unchanged,0,0,0
+20241107,unemployment,1,4,1
+20241107,volatility,0,0,0
+20241107,wife,0,0,0
+20241107,yield curve,0,0,0
+20241218,2008|financial crisis,0,0,0
+20241218,50|fifty,0,1,0
+20241218,adp,0,0,0
+20241218,ai|artificial intelligence,0,0,0
+20241218,anchor,0,0,0
+20241218,anchor|anchored,2,0,0
+20241218,balance of risk,1,0,1
+20241218,balance sheet,0,0,0
+20241218,beige book,0,0,0
+20241218,bitcoin,0,1,0
+20241218,bitcoin|crypto,0,1,0
+20241218,central bank,0,0,0
+20241218,china,0,1,0
+20241218,citrini,0,0,0
+20241218,commodity,0,0,0
+20241218,confidence,0,1,0
+20241218,consumer confidence,0,0,0
+20241218,cook|lisa,0,0,0
+20241218,credit,0,0,0
+20241218,crypto reserve|cryptocurrency reserve,0,0,0
+20241218,crypto|cryptocurrency,0,0,0
+20241218,cut,0,15,0
+20241218,data,2,3,1
+20241218,deepseek,0,0,0
+20241218,default,0,0,0
+20241218,defense,0,0,0
+20241218,deport|deportation,0,0,0
+20241218,diesel,0,0,0
+20241218,disinflation,0,0,0
+20241218,dissent,0,0,0
+20241218,dollar,0,0,0
+20241218,dot plot,0,0,0
+20241218,dual,2,0,1
+20241218,earnings,0,0,0
+20241218,egg,0,0,0
+20241218,energy,1,6,0
+20241218,eu|european union,0,0,0
+20241218,expectation,2,4,1
+20241218,family feud|family fight,0,0,0
+20241218,forecast,0,7,0
+20241218,fort knox,0,0,0
+20241218,fraud,0,0,0
+20241218,fuel,0,0,0
+20241218,gas|gasoline|natural gas,0,0,0
+20241218,genius,0,0,0
+20241218,geopolitical,0,3,0
+20241218,gold,0,0,0
+20241218,good afternoon,1,0,0
+20241218,good day,0,0,0
+20241218,goods inflation,0,2,0
+20241218,growth,3,7,0
+20241218,immigration,0,0,0
+20241218,independence|independent,0,0,0
+20241218,inflation,13,88,1
+20241218,inflation expectation,2,0,1
+20241218,iran,0,0,0
+20241218,japan|japanese|yen,0,0,0
+20241218,judy shelton,0,0,0
+20241218,kalshi,0,0,0
+20241218,lawsuit,0,0,0
+20241218,layoff,0,1,0
+20241218,median,6,1,0
+20241218,michigan,0,0,0
+20241218,miran|stephen,0,0,0
+20241218,moderation,0,0,0
+20241218,national debt,0,0,0
+20241218,obvious,0,0,0
+20241218,oil,0,2,0
+20241218,overheating,0,0,0
+20241218,pandemic,0,1,0
+20241218,pardon,0,0,0
+20241218,pivot,0,0,0
+20241218,powell,0,0,0
+20241218,president,0,0,0
+20241218,probability,0,0,0
+20241218,productivity,0,2,0
+20241218,projection,9,2,0
+20241218,qe|quantitative easing,0,0,0
+20241218,qt|quantitative tightening,0,0,0
+20241218,r star|r*|r-star,0,1,0
+20241218,real wage,0,2,0
+20241218,recalibration,0,0,0
+20241218,recession,0,2,0
+20241218,reconciliation,0,0,0
+20241218,redemption,0,0,0
+20241218,renovation,0,0,0
+20241218,replace|replaced|replacement|replaces,0,0,0
+20241218,resign,0,0,0
+20241218,restrictive,1,7,0
+20241218,risk management,0,0,0
+20241218,shock,0,3,0
+20241218,shut down|shutdown,0,0,0
+20241218,slow down|slowdown,0,2,0
+20241218,soft landing,0,0,0
+20241218,softening,0,5,0
+20241218,spending,1,0,0
+20241218,stablecoin,0,0,0
+20241218,stagflation,0,0,0
+20241218,subpoena|subpoenaed,0,0,0
+20241218,survey,1,2,0
+20241218,tariff,0,3,0
+20241218,tariff inflation,0,0,0
+20241218,tax,0,0,0
+20241218,trade war,0,0,0
+20241218,truflation,0,0,0
+20241218,trump,0,0,0
+20241218,uncertainty,0,11,0
+20241218,unchanged,0,0,0
+20241218,unemployment,2,10,1
+20241218,volatility,0,0,0
+20241218,wife,0,0,0
+20241218,yield curve,0,0,0
+20250129,2008|financial crisis,0,1,0
+20250129,50|fifty,0,0,0
+20250129,adp,0,0,0
+20250129,ai|artificial intelligence,0,2,0
+20250129,anchor,0,0,0
+20250129,anchor|anchored,2,0,0
+20250129,balance of risk,1,1,1
+20250129,balance sheet,0,2,0
+20250129,beige book,0,0,0
+20250129,bitcoin,0,1,0
+20250129,bitcoin|crypto,0,5,0
+20250129,central bank,1,4,0
+20250129,china,0,1,0
+20250129,citrini,0,0,0
+20250129,commodity,0,0,0
+20250129,confidence,0,2,0
+20250129,consumer confidence,0,0,0
+20250129,cook|lisa,0,0,0
+20250129,credit,0,0,0
+20250129,crypto reserve|cryptocurrency reserve,0,0,0
+20250129,crypto|cryptocurrency,0,4,0
+20250129,cut,0,2,0
+20250129,data,2,11,1
+20250129,deepseek,0,0,0
+20250129,default,0,0,0
+20250129,defense,0,0,0
+20250129,deport|deportation,0,0,0
+20250129,diesel,0,0,0
+20250129,disinflation,0,1,0
+20250129,dissent,0,0,0
+20250129,dollar,0,0,0
+20250129,dot plot,0,0,0
+20250129,dual,2,0,1
+20250129,earnings,0,0,0
+20250129,egg,0,0,0
+20250129,energy,1,0,0
+20250129,eu|european union,0,0,0
+20250129,expectation,2,7,1
+20250129,family feud|family fight,0,0,0
+20250129,forecast,0,1,0
+20250129,fort knox,0,0,0
+20250129,fraud,0,0,0
+20250129,fuel,0,0,0
+20250129,gas|gasoline|natural gas,0,0,0
+20250129,genius,0,0,0
+20250129,geopolitical,0,0,0
+20250129,gold,0,0,0
+20250129,good afternoon,1,0,0
+20250129,good day,0,0,0
+20250129,goods inflation,0,0,0
+20250129,growth,1,3,0
+20250129,immigration,0,2,0
+20250129,independence|independent,0,0,0
+20250129,inflation,11,36,1
+20250129,inflation expectation,2,0,1
+20250129,iran,0,0,0
+20250129,japan|japanese|yen,0,0,0
+20250129,judy shelton,0,0,0
+20250129,kalshi,0,0,0
+20250129,lawsuit,0,0,0
+20250129,layoff,0,1,0
+20250129,median,0,0,0
+20250129,michigan,0,0,0
+20250129,miran|stephen,0,0,0
+20250129,moderation,0,0,0
+20250129,national debt,0,0,0
+20250129,obvious,0,0,0
+20250129,oil,0,0,0
+20250129,overheating,0,0,0
+20250129,pandemic,0,3,0
+20250129,pardon,0,0,0
+20250129,pivot,0,0,0
+20250129,powell,0,0,0
+20250129,president,0,1,0
+20250129,probability,0,0,0
+20250129,productivity,0,0,0
+20250129,projection,0,0,0
+20250129,qe|quantitative easing,0,0,0
+20250129,qt|quantitative tightening,0,1,0
+20250129,r star|r*|r-star,0,0,0
+20250129,real wage,0,0,0
+20250129,recalibration,1,0,0
+20250129,recession,0,0,0
+20250129,reconciliation,0,0,0
+20250129,redemption,0,0,0
+20250129,renovation,0,0,0
+20250129,replace|replaced|replacement|replaces,0,0,0
+20250129,resign,0,0,0
+20250129,restrictive,1,8,0
+20250129,risk management,0,0,0
+20250129,shock,0,0,0
+20250129,shut down|shutdown,0,0,0
+20250129,slow down|slowdown,0,0,0
+20250129,soft landing,0,0,0
+20250129,softening,0,0,0
+20250129,spending,1,1,0
+20250129,stablecoin,0,0,0
+20250129,stagflation,0,0,0
+20250129,subpoena|subpoenaed,0,0,0
+20250129,survey,1,0,0
+20250129,tariff,0,6,0
+20250129,tariff inflation,0,0,0
+20250129,tax,0,0,0
+20250129,trade war,0,0,0
+20250129,truflation,0,0,0
+20250129,trump,0,0,0
+20250129,uncertainty,0,9,0
+20250129,unchanged,1,0,0
+20250129,unemployment,1,13,1
+20250129,volatility,0,0,0
+20250129,wife,0,0,0
+20250129,yield curve,0,0,0
+20250319,2008|financial crisis,0,0,0
+20250319,50|fifty,0,0,0
+20250319,adp,0,0,0
+20250319,ai|artificial intelligence,0,0,0
+20250319,anchor,0,0,0
+20250319,anchor|anchored,1,6,0
+20250319,balance of risk,1,1,1
+20250319,balance sheet,4,7,0
+20250319,beige book,0,1,0
+20250319,bitcoin,0,0,0
+20250319,bitcoin|crypto,0,0,0
+20250319,central bank,0,1,0
+20250319,china,0,0,0
+20250319,citrini,0,0,0
+20250319,commodity,0,0,0
+20250319,confidence,0,2,0
+20250319,consumer confidence,0,0,0
+20250319,cook|lisa,0,0,0
+20250319,credit,0,0,0
+20250319,crypto reserve|cryptocurrency reserve,0,0,0
+20250319,crypto|cryptocurrency,0,0,0
+20250319,cut,0,5,0
+20250319,data,2,15,1
+20250319,deepseek,0,0,0
+20250319,default,0,0,0
+20250319,defense,0,0,0
+20250319,deport|deportation,0,0,0
+20250319,diesel,0,0,0
+20250319,disinflation,0,0,0
+20250319,dissent,0,0,0
+20250319,dollar,0,0,0
+20250319,dot plot,0,0,0
+20250319,dual,2,0,1
+20250319,earnings,0,0,0
+20250319,egg,0,0,0
+20250319,energy,1,0,0
+20250319,eu|european union,0,0,0
+20250319,expectation,3,15,1
+20250319,family feud|family fight,0,0,0
+20250319,forecast,1,8,0
+20250319,fort knox,0,0,0
+20250319,fraud,0,0,0
+20250319,fuel,0,0,0
+20250319,gas|gasoline|natural gas,0,0,0
+20250319,genius,0,0,0
+20250319,geopolitical,0,0,0
+20250319,gold,0,0,0
+20250319,good afternoon,1,0,0
+20250319,good day,0,0,0
+20250319,goods inflation,0,3,0
+20250319,growth,1,10,0
+20250319,immigration,1,0,0
+20250319,independence|independent,0,0,0
+20250319,inflation,10,58,1
+20250319,inflation expectation,2,13,1
+20250319,iran,0,0,0
+20250319,japan|japanese|yen,0,0,0
+20250319,judy shelton,0,0,0
+20250319,kalshi,0,0,0
+20250319,lawsuit,0,0,0
+20250319,layoff,0,4,0
+20250319,median,5,2,0
+20250319,michigan,0,1,0
+20250319,miran|stephen,0,0,0
+20250319,moderation,1,0,0
+20250319,national debt,0,0,0
+20250319,obvious,0,0,0
+20250319,oil,0,0,0
+20250319,overheating,0,0,0
+20250319,pandemic,1,1,0
+20250319,pardon,0,0,0
+20250319,pivot,0,0,0
+20250319,powell,0,0,0
+20250319,president,0,0,0
+20250319,probability,0,1,0
+20250319,productivity,0,1,0
+20250319,projection,5,0,0
+20250319,qe|quantitative easing,0,0,0
+20250319,qt|quantitative tightening,0,2,0
+20250319,r star|r*|r-star,0,0,0
+20250319,real wage,0,0,0
+20250319,recalibration,0,0,0
+20250319,recession,0,4,0
+20250319,reconciliation,0,0,0
+20250319,redemption,1,0,1
+20250319,renovation,0,0,0
+20250319,replace|replaced|replacement|replaces,0,0,0
+20250319,resign,0,0,0
+20250319,restrictive,0,1,0
+20250319,risk management,0,0,0
+20250319,shock,0,0,0
+20250319,shut down|shutdown,0,0,0
+20250319,slow down|slowdown,0,1,0
+20250319,soft landing,0,0,0
+20250319,softening,0,0,0
+20250319,spending,2,1,0
+20250319,stablecoin,0,0,0
+20250319,stagflation,0,0,0
+20250319,subpoena|subpoenaed,0,0,0
+20250319,survey,2,8,0
+20250319,tariff,1,30,0
+20250319,tariff inflation,0,5,0
+20250319,tax,0,0,0
+20250319,trade war,0,0,0
+20250319,truflation,0,0,0
+20250319,trump,0,0,0
+20250319,uncertainty,5,5,1
+20250319,unchanged,3,0,0
+20250319,unemployment,2,10,1
+20250319,volatility,0,0,0
+20250319,wife,0,0,0
+20250319,yield curve,0,0,0
+20250507,2008|financial crisis,0,0,0
+20250507,50|fifty,0,0,0
+20250507,adp,0,0,0
+20250507,ai|artificial intelligence,0,0,0
+20250507,anchor,0,0,0
+20250507,anchor|anchored,3,0,0
+20250507,balance of risk,1,1,1
+20250507,balance sheet,1,0,0
+20250507,beige book,0,0,0
+20250507,bitcoin,0,0,0
+20250507,bitcoin|crypto,0,0,0
+20250507,central bank,0,0,0
+20250507,china,0,0,0
+20250507,citrini,0,0,0
+20250507,commodity,0,0,0
+20250507,confidence,0,0,0
+20250507,consumer confidence,0,0,0
+20250507,cook|lisa,0,0,0
+20250507,credit,0,1,0
+20250507,crypto reserve|cryptocurrency reserve,0,0,0
+20250507,crypto|cryptocurrency,0,0,0
+20250507,cut,0,4,0
+20250507,data,1,20,1
+20250507,deepseek,0,0,0
+20250507,default,0,0,0
+20250507,defense,0,0,0
+20250507,deport|deportation,0,0,0
+20250507,diesel,0,0,0
+20250507,disinflation,0,0,0
+20250507,dissent,0,0,0
+20250507,dollar,0,0,0
+20250507,dot plot,0,0,0
+20250507,dual,1,0,1
+20250507,earnings,0,0,0
+20250507,egg,0,0,0
+20250507,energy,1,1,0
+20250507,eu|european union,0,0,0
+20250507,expectation,5,1,1
+20250507,family feud|family fight,0,0,0
+20250507,forecast,0,6,0
+20250507,fort knox,0,0,0
+20250507,fraud,0,0,0
+20250507,fuel,0,0,0
+20250507,gas|gasoline|natural gas,0,0,0
+20250507,genius,0,0,0
+20250507,geopolitical,0,0,0
+20250507,gold,0,0,0
+20250507,good afternoon,1,0,0
+20250507,good day,0,0,0
+20250507,goods inflation,0,0,0
+20250507,growth,4,1,0
+20250507,immigration,1,0,0
+20250507,independence|independent,0,1,0
+20250507,inflation,14,23,1
+20250507,inflation expectation,4,0,1
+20250507,iran,0,0,0
+20250507,japan|japanese|yen,0,0,0
+20250507,judy shelton,0,0,0
+20250507,kalshi,0,0,0
+20250507,lawsuit,0,0,0
+20250507,layoff,0,1,0
+20250507,median,0,0,0
+20250507,michigan,0,0,0
+20250507,miran|stephen,0,0,0
+20250507,moderation,0,0,0
+20250507,national debt,0,0,0
+20250507,obvious,0,2,0
+20250507,oil,0,0,0
+20250507,overheating,0,0,0
+20250507,pandemic,0,2,0
+20250507,pardon,1,0,0
+20250507,pivot,0,0,0
+20250507,powell,0,0,0
+20250507,president,0,3,0
+20250507,probability,0,0,0
+20250507,productivity,0,0,0
+20250507,projection,0,2,0
+20250507,qe|quantitative easing,0,3,0
+20250507,qt|quantitative tightening,0,1,0
+20250507,r star|r*|r-star,0,0,0
+20250507,real wage,0,0,0
+20250507,recalibration,0,0,0
+20250507,recession,0,2,0
+20250507,reconciliation,0,0,0
+20250507,redemption,0,0,0
+20250507,renovation,0,0,0
+20250507,replace|replaced|replacement|replaces,0,0,0
+20250507,resign,0,0,0
+20250507,restrictive,0,5,0
+20250507,risk management,0,0,0
+20250507,shock,0,2,0
+20250507,shut down|shutdown,0,0,0
+20250507,slow down|slowdown,1,0,0
+20250507,soft landing,0,0,0
+20250507,softening,0,0,0
+20250507,spending,3,6,0
+20250507,stablecoin,0,0,0
+20250507,stagflation,0,0,0
+20250507,subpoena|subpoenaed,0,0,0
+20250507,survey,2,1,0
+20250507,tariff,6,11,0
+20250507,tariff inflation,0,0,0
+20250507,tax,0,0,0
+20250507,trade war,0,0,0
+20250507,truflation,0,0,0
+20250507,trump,0,0,0
+20250507,uncertainty,2,4,1
+20250507,unchanged,1,0,0
+20250507,unemployment,4,15,1
+20250507,volatility,0,0,0
+20250507,wife,0,0,0
+20250507,yield curve,0,0,0
+20250618,2008|financial crisis,0,0,0
+20250618,50|fifty,0,0,0
+20250618,adp,0,0,0
+20250618,ai|artificial intelligence,0,5,0
+20250618,anchor,0,0,0
+20250618,anchor|anchored,3,1,0
+20250618,balance of risk,1,1,1
+20250618,balance sheet,1,0,0
+20250618,beige book,0,0,0
+20250618,bitcoin,0,0,0
+20250618,bitcoin|crypto,0,0,0
+20250618,central bank,0,0,0
+20250618,china,0,0,0
+20250618,citrini,0,0,0
+20250618,commodity,0,0,0
+20250618,confidence,0,5,0
+20250618,consumer confidence,0,0,0
+20250618,cook|lisa,0,0,0
+20250618,credit,0,0,0
+20250618,crypto reserve|cryptocurrency reserve,0,0,0
+20250618,crypto|cryptocurrency,0,0,0
+20250618,cut,0,9,0
+20250618,data,2,16,1
+20250618,deepseek,0,0,0
+20250618,default,0,0,0
+20250618,defense,0,0,0
+20250618,deport|deportation,0,0,0
+20250618,diesel,0,0,0
+20250618,disinflation,0,0,0
+20250618,dissent,0,0,0
+20250618,dollar,0,0,0
+20250618,dot plot,0,0,0
+20250618,dual,1,0,1
+20250618,earnings,0,0,0
+20250618,egg,0,0,0
+20250618,energy,1,2,0
+20250618,eu|european union,0,0,0
+20250618,expectation,6,1,1
+20250618,family feud|family fight,0,0,0
+20250618,forecast,1,15,0
+20250618,fort knox,0,0,0
+20250618,fraud,0,0,0
+20250618,fuel,0,0,0
+20250618,gas|gasoline|natural gas,0,0,0
+20250618,genius,0,0,0
+20250618,geopolitical,0,1,0
+20250618,gold,0,0,0
+20250618,good afternoon,1,0,0
+20250618,good day,0,0,0
+20250618,goods inflation,0,1,0
+20250618,growth,3,4,0
+20250618,immigration,1,5,0
+20250618,independence|independent,0,0,0
+20250618,inflation,13,35,1
+20250618,inflation expectation,4,1,1
+20250618,iran,0,0,0
+20250618,japan|japanese|yen,0,0,0
+20250618,judy shelton,0,0,0
+20250618,kalshi,0,0,0
+20250618,lawsuit,0,0,0
+20250618,layoff,0,3,0
+20250618,median,7,0,0
+20250618,michigan,0,0,0
+20250618,miran|stephen,0,0,0
+20250618,moderation,0,0,0
+20250618,national debt,0,0,0
+20250618,obvious,0,0,0
+20250618,oil,0,1,0
+20250618,overheating,0,0,0
+20250618,pandemic,0,2,0
+20250618,pardon,0,2,0
+20250618,pivot,0,0,0
+20250618,powell,0,0,0
+20250618,president,0,0,0
+20250618,probability,0,1,0
+20250618,productivity,0,1,0
+20250618,projection,8,0,0
+20250618,qe|quantitative easing,0,0,0
+20250618,qt|quantitative tightening,0,0,0
+20250618,r star|r*|r-star,0,0,0
+20250618,real wage,0,3,0
+20250618,recalibration,0,0,0
+20250618,recession,0,0,0
+20250618,reconciliation,0,0,0
+20250618,redemption,0,0,0
+20250618,renovation,0,0,0
+20250618,replace|replaced|replacement|replaces,0,1,0
+20250618,resign,0,0,0
+20250618,restrictive,0,3,0
+20250618,risk management,0,0,0
+20250618,shock,0,2,0
+20250618,shut down|shutdown,0,0,0
+20250618,slow down|slowdown,0,0,0
+20250618,soft landing,0,0,0
+20250618,softening,0,1,0
+20250618,spending,3,1,0
+20250618,stablecoin,0,0,0
+20250618,stagflation,0,0,0
+20250618,subpoena|subpoenaed,0,0,0
+20250618,survey,2,4,0
+20250618,tariff,5,25,0
+20250618,tariff inflation,0,1,0
+20250618,tax,0,0,0
+20250618,trade war,0,0,0
+20250618,truflation,0,0,0
+20250618,trump,0,0,0
+20250618,uncertainty,4,10,1
+20250618,unchanged,1,0,0
+20250618,unemployment,3,12,1
+20250618,volatility,0,1,0
+20250618,wife,0,0,0
+20250618,yield curve,0,0,0
+20250730,2008|financial crisis,0,0,0
+20250730,50|fifty,0,0,0
+20250730,adp,0,0,0
+20250730,ai|artificial intelligence,0,0,0
+20250730,anchor,0,0,0
+20250730,anchor|anchored,2,0,0
+20250730,balance of risk,3,2,1
+20250730,balance sheet,1,0,0
+20250730,beige book,0,0,0
+20250730,bitcoin,0,0,0
+20250730,bitcoin|crypto,0,0,0
+20250730,central bank,0,3,0
+20250730,china,0,0,0
+20250730,citrini,0,0,0
+20250730,commodity,0,0,0
+20250730,confidence,0,1,0
+20250730,consumer confidence,0,0,0
+20250730,cook|lisa,0,0,0
+20250730,credit,0,2,0
+20250730,crypto reserve|cryptocurrency reserve,0,0,0
+20250730,crypto|cryptocurrency,0,0,0
+20250730,cut,0,3,0
+20250730,data,3,24,1
+20250730,deepseek,0,0,0
+20250730,default,0,0,0
+20250730,defense,0,0,0
+20250730,deport|deportation,0,0,0
+20250730,diesel,0,0,0
+20250730,disinflation,0,0,0
+20250730,dissent,0,1,0
+20250730,dollar,0,2,0
+20250730,dot plot,0,0,0
+20250730,dual,1,0,1
+20250730,earnings,0,1,0
+20250730,egg,0,0,0
+20250730,energy,1,0,0
+20250730,eu|european union,0,0,0
+20250730,expectation,4,0,1
+20250730,family feud|family fight,0,0,0
+20250730,forecast,0,0,0
+20250730,fort knox,0,0,0
+20250730,fraud,0,0,0
+20250730,fuel,0,0,0
+20250730,gas|gasoline|natural gas,0,0,0
+20250730,genius,0,0,0
+20250730,geopolitical,0,0,0
+20250730,gold,0,1,0
+20250730,good afternoon,1,0,0
+20250730,good day,0,0,0
+20250730,goods inflation,0,5,0
+20250730,growth,3,1,1
+20250730,immigration,0,1,0
+20250730,independence|independent,0,1,0
+20250730,inflation,13,44,1
+20250730,inflation expectation,3,0,1
+20250730,iran,0,0,0
+20250730,japan|japanese|yen,0,0,0
+20250730,judy shelton,0,0,0
+20250730,kalshi,0,0,0
+20250730,lawsuit,0,0,0
+20250730,layoff,0,0,0
+20250730,median,0,0,0
+20250730,michigan,0,0,0
+20250730,miran|stephen,0,0,0
+20250730,moderation,1,0,0
+20250730,national debt,0,0,0
+20250730,obvious,0,0,0
+20250730,oil,0,0,0
+20250730,overheating,0,0,0
+20250730,pandemic,0,1,0
+20250730,pardon,0,0,0
+20250730,pivot,0,0,0
+20250730,powell,0,0,0
+20250730,president,0,4,0
+20250730,probability,0,0,0
+20250730,productivity,0,1,0
+20250730,projection,0,0,0
+20250730,qe|quantitative easing,0,0,0
+20250730,qt|quantitative tightening,0,0,0
+20250730,r star|r*|r-star,0,0,0
+20250730,real wage,0,0,0
+20250730,recalibration,0,0,0
+20250730,recession,0,0,0
+20250730,reconciliation,0,0,0
+20250730,redemption,0,0,0
+20250730,renovation,0,0,0
+20250730,replace|replaced|replacement|replaces,0,0,0
+20250730,resign,0,0,0
+20250730,restrictive,0,17,0
+20250730,risk management,0,0,0
+20250730,shock,0,1,0
+20250730,shut down|shutdown,0,0,0
+20250730,slow down|slowdown,1,1,0
+20250730,soft landing,0,0,0
+20250730,softening,0,0,0
+20250730,spending,1,4,0
+20250730,stablecoin,0,0,0
+20250730,stagflation,0,0,0
+20250730,subpoena|subpoenaed,0,0,0
+20250730,survey,0,1,0
+20250730,tariff,3,11,0
+20250730,tariff inflation,0,0,0
+20250730,tax,0,1,0
+20250730,trade war,0,0,0
+20250730,truflation,0,0,0
+20250730,trump,0,1,0
+20250730,uncertainty,1,2,1
+20250730,unchanged,1,0,0
+20250730,unemployment,2,9,1
+20250730,volatility,1,0,0
+20250730,wife,0,0,0
+20250730,yield curve,0,0,0
+20250917,2008|financial crisis,0,0,0
+20250917,50|fifty,0,2,0
+20250917,adp,0,0,0
+20250917,ai|artificial intelligence,0,3,0
+20250917,anchor,0,0,0
+20250917,anchor|anchored,1,0,0
+20250917,balance of risk,3,1,1
+20250917,balance sheet,1,2,0
+20250917,beige book,0,0,0
+20250917,bitcoin,0,0,0
+20250917,bitcoin|crypto,0,0,0
+20250917,central bank,0,0,0
+20250917,china,0,0,0
+20250917,citrini,0,0,0
+20250917,commodity,0,0,0
+20250917,confidence,0,1,0
+20250917,consumer confidence,0,0,0
+20250917,cook|lisa,0,0,0
+20250917,credit,0,1,0
+20250917,crypto reserve|cryptocurrency reserve,0,0,0
+20250917,crypto|cryptocurrency,0,0,0
+20250917,cut,0,11,0
+20250917,data,2,11,1
+20250917,deepseek,0,0,0
+20250917,default,0,1,0
+20250917,defense,0,0,0
+20250917,deport|deportation,0,0,0
+20250917,diesel,0,0,0
+20250917,disinflation,1,0,0
+20250917,dissent,0,0,0
+20250917,dollar,0,0,0
+20250917,dot plot,0,1,0
+20250917,dual,2,1,1
+20250917,earnings,0,0,0
+20250917,egg,0,0,0
+20250917,energy,1,0,0
+20250917,eu|european union,0,0,0
+20250917,expectation,3,8,1
+20250917,family feud|family fight,0,0,0
+20250917,forecast,1,4,0
+20250917,fort knox,0,0,0
+20250917,fraud,0,0,0
+20250917,fuel,0,0,0
+20250917,gas|gasoline|natural gas,0,0,0
+20250917,genius,0,0,0
+20250917,geopolitical,0,0,0
+20250917,gold,0,0,0
+20250917,good afternoon,1,0,0
+20250917,good day,0,0,0
+20250917,goods inflation,0,4,0
+20250917,growth,4,6,1
+20250917,immigration,1,3,0
+20250917,independence|independent,0,3,0
+20250917,inflation,13,37,1
+20250917,inflation expectation,2,3,1
+20250917,iran,0,0,0
+20250917,japan|japanese|yen,0,0,0
+20250917,judy shelton,0,0,0
+20250917,kalshi,0,0,0
+20250917,lawsuit,0,0,0
+20250917,layoff,0,2,0
+20250917,median,4,1,0
+20250917,michigan,0,1,0
+20250917,miran|stephen,0,0,0
+20250917,moderation,1,0,0
+20250917,national debt,0,0,0
+20250917,obvious,0,1,0
+20250917,oil,0,0,0
+20250917,overheating,0,0,0
+20250917,pandemic,0,2,0
+20250917,pardon,0,0,0
+20250917,pivot,0,0,0
+20250917,powell,0,0,0
+20250917,president,0,0,0
+20250917,probability,0,1,0
+20250917,productivity,0,0,0
+20250917,projection,3,3,0
+20250917,qe|quantitative easing,0,0,0
+20250917,qt|quantitative tightening,0,0,0
+20250917,r star|r*|r-star,0,0,0
+20250917,real wage,0,0,0
+20250917,recalibration,0,0,0
+20250917,recession,0,0,0
+20250917,reconciliation,0,0,0
+20250917,redemption,0,0,0
+20250917,renovation,0,0,0
+20250917,replace|replaced|replacement|replaces,0,0,0
+20250917,resign,0,0,0
+20250917,restrictive,0,2,0
+20250917,risk management,0,0,0
+20250917,shock,0,0,0
+20250917,shut down|shutdown,0,0,0
+20250917,slow down|slowdown,1,0,0
+20250917,soft landing,0,0,0
+20250917,softening,0,2,0
+20250917,spending,1,3,0
+20250917,stablecoin,0,0,0
+20250917,stagflation,0,0,0
+20250917,subpoena|subpoenaed,0,0,0
+20250917,survey,0,3,0
+20250917,tariff,2,6,0
+20250917,tariff inflation,0,0,0
+20250917,tax,0,0,0
+20250917,trade war,0,0,0
+20250917,truflation,0,0,0
+20250917,trump,0,0,0
+20250917,uncertainty,1,1,1
+20250917,unchanged,0,0,0
+20250917,unemployment,4,10,1
+20250917,volatility,0,0,0
+20250917,wife,0,0,0
+20250917,yield curve,0,0,0
+20251029,2008|financial crisis,0,1,0
+20251029,50|fifty,0,3,0
+20251029,adp,0,1,0
+20251029,ai|artificial intelligence,0,5,0
+20251029,anchor,0,0,0
+20251029,anchor|anchored,1,0,0
+20251029,balance of risk,3,1,1
+20251029,balance sheet,7,12,0
+20251029,beige book,0,3,0
+20251029,bitcoin,0,0,0
+20251029,bitcoin|crypto,0,0,0
+20251029,central bank,0,1,0
+20251029,china,0,0,0
+20251029,citrini,0,0,0
+20251029,commodity,0,0,0
+20251029,confidence,0,0,0
+20251029,consumer confidence,0,0,0
+20251029,cook|lisa,0,0,0
+20251029,credit,0,5,0
+20251029,crypto reserve|cryptocurrency reserve,0,0,0
+20251029,crypto|cryptocurrency,0,0,0
+20251029,cut,0,6,0
+20251029,data,5,25,1
+20251029,deepseek,0,0,0
+20251029,default,0,2,0
+20251029,defense,0,0,0
+20251029,deport|deportation,0,0,0
+20251029,diesel,0,0,0
+20251029,disinflation,1,0,0
+20251029,dissent,0,1,0
+20251029,dollar,0,5,0
+20251029,dot plot,0,0,0
+20251029,dual,2,0,1
+20251029,earnings,0,3,0
+20251029,egg,0,0,0
+20251029,energy,1,0,0
+20251029,eu|european union,0,0,0
+20251029,expectation,3,3,1
+20251029,family feud|family fight,0,0,0
+20251029,forecast,0,6,0
+20251029,fort knox,0,0,0
+20251029,fraud,0,0,0
+20251029,fuel,0,0,0
+20251029,gas|gasoline|natural gas,0,0,0
+20251029,genius,0,0,0
+20251029,geopolitical,0,0,0
+20251029,gold,0,0,0
+20251029,good afternoon,1,0,0
+20251029,good day,0,0,0
+20251029,goods inflation,0,0,0
+20251029,growth,2,6,0
+20251029,immigration,1,2,0
+20251029,independence|independent,0,0,0
+20251029,inflation,14,35,1
+20251029,inflation expectation,2,1,1
+20251029,iran,0,0,0
+20251029,japan|japanese|yen,0,0,0
+20251029,judy shelton,0,0,0
+20251029,kalshi,0,0,0
+20251029,lawsuit,0,0,0
+20251029,layoff,1,4,0
+20251029,median,0,1,0
+20251029,michigan,0,0,0
+20251029,miran|stephen,0,0,0
+20251029,moderation,0,0,0
+20251029,national debt,0,0,0
+20251029,obvious,0,0,0
+20251029,oil,0,0,0
+20251029,overheating,0,0,0
+20251029,pandemic,0,0,0
+20251029,pardon,0,0,0
+20251029,pivot,0,0,0
+20251029,powell,0,0,0
+20251029,president,0,0,0
+20251029,probability,0,0,0
+20251029,productivity,0,1,0
+20251029,projection,0,2,0
+20251029,qe|quantitative easing,0,0,0
+20251029,qt|quantitative tightening,0,0,0
+20251029,r star|r*|r-star,0,0,0
+20251029,real wage,0,0,0
+20251029,recalibration,0,0,0
+20251029,recession,0,0,0
+20251029,reconciliation,0,0,0
+20251029,redemption,0,0,0
+20251029,renovation,0,0,0
+20251029,replace|replaced|replacement|replaces,0,2,0
+20251029,resign,0,0,0
+20251029,restrictive,0,3,0
+20251029,risk management,0,1,0
+20251029,shock,0,1,0
+20251029,shut down|shutdown,4,1,0
+20251029,slow down|slowdown,0,3,0
+20251029,soft landing,0,0,0
+20251029,softening,0,1,0
+20251029,spending,1,11,0
+20251029,stablecoin,0,0,0
+20251029,stagflation,0,0,0
+20251029,subpoena|subpoenaed,0,0,0
+20251029,survey,0,2,0
+20251029,tariff,2,9,0
+20251029,tariff inflation,0,1,0
+20251029,tax,0,0,0
+20251029,trade war,0,0,0
+20251029,truflation,0,0,0
+20251029,trump,0,0,0
+20251029,uncertainty,0,2,1
+20251029,unchanged,0,0,0
+20251029,unemployment,1,5,1
+20251029,volatility,0,0,0
+20251029,wife,0,0,0
+20251029,yield curve,0,0,0
+20251210,2008|financial crisis,0,0,0
+20251210,50|fifty,0,0,0
+20251210,adp,0,0,0
+20251210,ai|artificial intelligence,0,8,0
+20251210,anchor,0,0,0
+20251210,anchor|anchored,1,0,0
+20251210,balance of risk,3,1,1
+20251210,balance sheet,0,2,0
+20251210,beige book,0,0,0
+20251210,bitcoin,0,0,0
+20251210,bitcoin|crypto,0,0,0
+20251210,central bank,0,0,0
+20251210,china,0,0,0
+20251210,citrini,0,0,0
+20251210,commodity,0,0,0
+20251210,confidence,0,0,0
+20251210,consumer confidence,0,0,0
+20251210,cook|lisa,0,0,0
+20251210,credit,0,0,0
+20251210,crypto reserve|cryptocurrency reserve,0,0,0
+20251210,crypto|cryptocurrency,0,0,0
+20251210,cut,0,8,0
+20251210,data,6,17,1
+20251210,deepseek,0,0,0
+20251210,default,0,0,0
+20251210,defense,0,0,0
+20251210,deport|deportation,0,0,0
+20251210,diesel,0,0,0
+20251210,disinflation,1,0,0
+20251210,dissent,0,0,0
+20251210,dollar,0,0,0
+20251210,dot plot,0,0,0
+20251210,dual,2,0,1
+20251210,earnings,0,1,0
+20251210,egg,0,0,0
+20251210,energy,1,0,0
+20251210,eu|european union,0,0,0
+20251210,expectation,3,3,1
+20251210,family feud|family fight,0,0,0
+20251210,forecast,1,3,0
+20251210,fort knox,0,0,0
+20251210,fraud,0,0,0
+20251210,fuel,0,0,0
+20251210,gas|gasoline|natural gas,0,0,0
+20251210,genius,0,0,0
+20251210,geopolitical,0,0,0
+20251210,gold,0,0,0
+20251210,good afternoon,1,0,0
+20251210,good day,0,0,0
+20251210,goods inflation,0,2,0
+20251210,growth,3,11,0
+20251210,immigration,1,0,0
+20251210,independence|independent,0,0,0
+20251210,inflation,16,46,1
+20251210,inflation expectation,2,0,1
+20251210,iran,0,0,0
+20251210,japan|japanese|yen,0,0,0
+20251210,judy shelton,0,0,0
+20251210,kalshi,0,0,0
+20251210,lawsuit,0,0,0
+20251210,layoff,1,3,0
+20251210,median,6,1,0
+20251210,michigan,0,0,0
+20251210,miran|stephen,0,0,0
+20251210,moderation,0,0,0
+20251210,national debt,0,0,0
+20251210,obvious,0,0,0
+20251210,oil,0,0,0
+20251210,overheating,0,0,0
+20251210,pandemic,0,3,0
+20251210,pardon,0,0,0
+20251210,pivot,0,0,0
+20251210,powell,0,0,0
+20251210,president,0,0,0
+20251210,probability,0,0,0
+20251210,productivity,0,10,0
+20251210,projection,5,0,0
+20251210,qe|quantitative easing,0,0,0
+20251210,qt|quantitative tightening,0,1,0
+20251210,r star|r*|r-star,0,0,0
+20251210,real wage,0,1,0
+20251210,recalibration,0,0,0
+20251210,recession,0,0,0
+20251210,reconciliation,0,0,0
+20251210,redemption,0,0,0
+20251210,renovation,0,0,0
+20251210,replace|replaced|replacement|replaces,0,3,0
+20251210,resign,0,0,0
+20251210,restrictive,0,1,0
+20251210,risk management,0,0,0
+20251210,shock,0,0,0
+20251210,shut down|shutdown,1,1,0
+20251210,slow down|slowdown,0,0,0
+20251210,soft landing,0,0,0
+20251210,softening,0,0,0
+20251210,spending,1,3,0
+20251210,stablecoin,0,0,0
+20251210,stagflation,0,0,0
+20251210,subpoena|subpoenaed,0,0,0
+20251210,survey,0,7,0
+20251210,tariff,3,15,0
+20251210,tariff inflation,0,3,0
+20251210,tax,0,2,0
+20251210,trade war,0,0,0
+20251210,truflation,0,0,0
+20251210,trump,0,0,0
+20251210,uncertainty,1,0,1
+20251210,unchanged,1,0,0
+20251210,unemployment,2,6,1
+20251210,volatility,0,0,0
+20251210,wife,0,0,0
+20251210,yield curve,0,0,0
+20260128,2008|financial crisis,0,0,0
+20260128,50|fifty,0,1,0
+20260128,adp,0,0,0
+20260128,ai|artificial intelligence,0,6,0
+20260128,anchor,0,0,0
+20260128,anchor|anchored,1,0,0
+20260128,balance of risk,1,1,1
+20260128,balance sheet,0,0,0
+20260128,beige book,0,1,0
+20260128,bitcoin,0,0,0
+20260128,bitcoin|crypto,0,0,0
+20260128,central bank,0,1,0
+20260128,china,0,0,0
+20260128,citrini,0,0,0
+20260128,commodity,0,0,0
+20260128,confidence,0,2,0
+20260128,consumer confidence,0,0,0
+20260128,cook|lisa,0,0,0
+20260128,credit,0,0,0
+20260128,crypto reserve|cryptocurrency reserve,0,0,0
+20260128,crypto|cryptocurrency,0,0,0
+20260128,cut,0,7,0
+20260128,data,1,23,1
+20260128,deepseek,0,0,0
+20260128,default,0,0,0
+20260128,defense,0,0,0
+20260128,deport|deportation,0,0,0
+20260128,diesel,0,0,0
+20260128,disinflation,1,1,0
+20260128,dissent,0,0,0
+20260128,dollar,0,3,0
+20260128,dot plot,0,0,0
+20260128,dual,1,1,1
+20260128,earnings,0,0,0
+20260128,egg,0,0,0
+20260128,energy,1,1,0
+20260128,eu|european union,0,0,0
+20260128,expectation,3,7,1
+20260128,family feud|family fight,0,0,0
+20260128,forecast,0,4,0
+20260128,fort knox,0,0,0
+20260128,fraud,0,0,0
+20260128,fuel,0,0,0
+20260128,gas|gasoline|natural gas,0,0,0
+20260128,genius,0,0,0
+20260128,geopolitical,0,1,0
+20260128,gold,0,0,0
+20260128,good afternoon,1,0,0
+20260128,good day,0,0,0
+20260128,goods inflation,0,0,0
+20260128,growth,4,13,0
+20260128,immigration,1,2,0
+20260128,independence|independent,0,1,0
+20260128,inflation,9,23,1
+20260128,inflation expectation,2,3,1
+20260128,iran,0,0,0
+20260128,japan|japanese|yen,0,2,0
+20260128,judy shelton,0,0,0
+20260128,kalshi,0,0,0
+20260128,lawsuit,0,0,0
+20260128,layoff,1,0,0
+20260128,median,0,0,0
+20260128,michigan,0,0,0
+20260128,miran|stephen,0,0,0
+20260128,moderation,0,0,0
+20260128,national debt,0,0,0
+20260128,obvious,0,0,0
+20260128,oil,0,2,0
+20260128,overheating,0,0,0
+20260128,pandemic,0,1,0
+20260128,pardon,0,0,0
+20260128,pivot,0,0,0
+20260128,powell,0,0,0
+20260128,president,0,0,0
+20260128,probability,0,0,0
+20260128,productivity,0,8,0
+20260128,projection,0,1,0
+20260128,qe|quantitative easing,0,0,0
+20260128,qt|quantitative tightening,0,0,0
+20260128,r star|r*|r-star,0,0,0
+20260128,real wage,0,0,0
+20260128,recalibration,0,0,0
+20260128,recession,0,0,0
+20260128,reconciliation,0,0,0
+20260128,redemption,0,0,0
+20260128,renovation,0,0,0
+20260128,replace|replaced|replacement|replaces,0,0,0
+20260128,resign,0,0,0
+20260128,restrictive,0,2,0
+20260128,risk management,0,0,0
+20260128,shock,0,0,0
+20260128,shut down|shutdown,1,1,0
+20260128,slow down|slowdown,0,0,0
+20260128,soft landing,0,0,0
+20260128,softening,1,2,0
+20260128,spending,1,5,0
+20260128,stablecoin,0,0,0
+20260128,stagflation,0,0,0
+20260128,subpoena|subpoenaed,0,0,0
+20260128,survey,0,4,0
+20260128,tariff,2,13,0
+20260128,tariff inflation,0,1,0
+20260128,tax,0,0,0
+20260128,trade war,0,1,0
+20260128,truflation,0,0,0
+20260128,trump,0,0,0
+20260128,uncertainty,0,1,1
+20260128,unchanged,1,0,0
+20260128,unemployment,2,3,1
+20260128,volatility,0,0,0
+20260128,wife,0,0,0
+20260128,yield curve,0,0,0
+20260318,2008|financial crisis,0,0,0
+20260318,50|fifty,0,0,0
+20260318,adp,0,0,0
+20260318,ai|artificial intelligence,0,4,0
+20260318,anchor,0,0,0
+20260318,anchor|anchored,1,2,0
+20260318,balance of risk,1,0,1
+20260318,balance sheet,0,0,0
+20260318,beige book,0,0,0
+20260318,bitcoin,0,0,0
+20260318,bitcoin|crypto,0,0,0
+20260318,central bank,0,1,0
+20260318,china,0,0,0
+20260318,citrini,0,0,0
+20260318,commodity,0,0,0
+20260318,confidence,0,3,0
+20260318,consumer confidence,0,0,0
+20260318,cook|lisa,0,0,0
+20260318,credit,0,0,0
+20260318,crypto reserve|cryptocurrency reserve,0,0,0
+20260318,crypto|cryptocurrency,0,0,0
+20260318,cut,0,4,0
+20260318,data,2,1,1
+20260318,deepseek,0,0,0
+20260318,default,0,0,0
+20260318,defense,0,0,0
+20260318,deport|deportation,0,0,0
+20260318,diesel,0,2,0
+20260318,disinflation,0,1,0
+20260318,dissent,0,0,0
+20260318,dollar,0,1,0
+20260318,dot plot,0,0,0
+20260318,dual,2,0,1
+20260318,earnings,0,0,0
+20260318,egg,0,0,0
+20260318,energy,2,8,0
+20260318,eu|european union,0,0,0
+20260318,expectation,3,8,1
+20260318,family feud|family fight,0,0,0
+20260318,forecast,1,6,0
+20260318,fort knox,0,0,0
+20260318,fraud,0,0,0
+20260318,fuel,0,0,0
+20260318,gas|gasoline|natural gas,0,3,0
+20260318,genius,0,0,0
+20260318,geopolitical,0,0,0
+20260318,gold,0,0,0
+20260318,good afternoon,1,0,0
+20260318,good day,0,0,0
+20260318,goods inflation,0,4,0
+20260318,growth,3,5,0
+20260318,immigration,1,2,0
+20260318,independence|independent,0,2,0
+20260318,inflation,11,39,1
+20260318,inflation expectation,2,6,1
+20260318,iran,0,0,0
+20260318,japan|japanese|yen,0,0,0
+20260318,judy shelton,0,0,0
+20260318,kalshi,0,0,0
+20260318,lawsuit,0,0,0
+20260318,layoff,1,0,0
+20260318,median,4,1,0
+20260318,michigan,0,0,0
+20260318,miran|stephen,0,0,0
+20260318,moderation,0,0,0
+20260318,national debt,0,0,0
+20260318,obvious,0,0,0
+20260318,oil,1,12,0
+20260318,overheating,0,0,0
+20260318,pandemic,0,4,0
+20260318,pardon,0,0,0
+20260318,pivot,0,0,0
+20260318,powell,0,0,0
+20260318,president,0,0,0
+20260318,probability,0,0,0
+20260318,productivity,0,8,0
+20260318,projection,3,0,0
+20260318,qe|quantitative easing,0,0,0
+20260318,qt|quantitative tightening,0,0,0
+20260318,r star|r*|r-star,0,0,0
+20260318,real wage,0,1,0
+20260318,recalibration,0,0,0
+20260318,recession,0,1,0
+20260318,reconciliation,0,0,0
+20260318,redemption,0,0,0
+20260318,renovation,0,0,0
+20260318,replace|replaced|replacement|replaces,0,0,0
+20260318,resign,0,0,0
+20260318,restrictive,0,9,0
+20260318,risk management,0,0,0
+20260318,shock,0,14,0
+20260318,shut down|shutdown,0,0,0
+20260318,slow down|slowdown,0,0,0
+20260318,soft landing,0,0,0
+20260318,softening,0,0,0
+20260318,spending,1,2,0
+20260318,stablecoin,0,0,0
+20260318,stagflation,0,5,0
+20260318,subpoena|subpoenaed,0,0,0
+20260318,survey,0,2,0
+20260318,tariff,1,23,0
+20260318,tariff inflation,0,2,0
+20260318,tax,0,0,0
+20260318,trade war,0,0,0
+20260318,truflation,0,0,0
+20260318,trump,0,0,0
+20260318,uncertainty,1,1,1
+20260318,unchanged,2,0,0
+20260318,unemployment,3,5,1
+20260318,volatility,0,0,0
+20260318,wife,0,0,0
+20260318,yield curve,0,0,0
+20260429,2008|financial crisis,0,0,0
+20260429,50|fifty,0,1,0
+20260429,adp,0,0,0
+20260429,ai|artificial intelligence,0,0,0
+20260429,anchor,0,0,0
+20260429,anchor|anchored,0,0,0
+20260429,balance of risk,1,0,1
+20260429,balance sheet,0,0,0
+20260429,beige book,0,0,0
+20260429,bitcoin,0,0,0
+20260429,bitcoin|crypto,0,0,0
+20260429,central bank,0,9,0
+20260429,china,0,0,0
+20260429,citrini,0,0,0
+20260429,commodity,0,0,0
+20260429,confidence,0,0,0
+20260429,consumer confidence,0,0,0
+20260429,cook|lisa,0,0,0
+20260429,credit,0,1,0
+20260429,crypto reserve|cryptocurrency reserve,0,0,0
+20260429,crypto|cryptocurrency,0,0,0
+20260429,cut,0,3,0
+20260429,data,2,3,1
+20260429,deepseek,0,0,0
+20260429,default,0,0,0
+20260429,defense,0,0,0
+20260429,deport|deportation,0,0,0
+20260429,diesel,0,0,0
+20260429,disinflation,0,0,0
+20260429,dissent,0,0,0
+20260429,dollar,0,0,0
+20260429,dot plot,0,2,0
+20260429,dual,3,1,1
+20260429,earnings,0,0,0
+20260429,egg,0,0,0
+20260429,energy,3,6,1
+20260429,eu|european union,0,0,0
+20260429,expectation,2,1,1
+20260429,family feud|family fight,0,0,0
+20260429,forecast,0,3,0
+20260429,fort knox,0,0,0
+20260429,fraud,0,0,0
+20260429,fuel,0,0,0
+20260429,gas|gasoline|natural gas,0,5,0
+20260429,genius,0,0,0
+20260429,geopolitical,0,0,0
+20260429,gold,0,0,0
+20260429,good afternoon,1,0,0
+20260429,good day,0,0,0
+20260429,goods inflation,0,0,0
+20260429,growth,3,1,0
+20260429,immigration,1,0,0
+20260429,independence|independent,0,3,0
+20260429,inflation,6,27,1
+20260429,inflation expectation,1,0,1
+20260429,iran,0,1,0
+20260429,japan|japanese|yen,0,0,0
+20260429,judy shelton,0,0,0
+20260429,kalshi,0,0,0
+20260429,lawsuit,0,0,0
+20260429,layoff,1,0,0
+20260429,median,0,0,0
+20260429,michigan,0,0,0
+20260429,miran|stephen,0,0,0
+20260429,moderation,0,0,0
+20260429,national debt,0,0,0
+20260429,obvious,0,1,0
+20260429,oil,2,5,0
+20260429,overheating,0,0,0
+20260429,pandemic,0,5,0
+20260429,pardon,0,0,0
+20260429,pivot,0,0,0
+20260429,powell,0,0,0
+20260429,president,0,3,0
+20260429,probability,0,0,0
+20260429,productivity,0,0,0
+20260429,projection,0,0,0
+20260429,qe|quantitative easing,0,0,0
+20260429,qt|quantitative tightening,0,0,0
+20260429,r star|r*|r-star,0,0,0
+20260429,real wage,0,0,0
+20260429,recalibration,0,0,0
+20260429,recession,0,0,0
+20260429,reconciliation,0,0,0
+20260429,redemption,0,0,0
+20260429,renovation,0,0,0
+20260429,replace|replaced|replacement|replaces,0,0,0
+20260429,resign,0,0,0
+20260429,restrictive,0,4,0
+20260429,risk management,0,0,0
+20260429,shock,0,12,0
+20260429,shut down|shutdown,0,0,0
+20260429,slow down|slowdown,0,2,0
+20260429,soft landing,0,0,0
+20260429,softening,0,0,0
+20260429,spending,1,7,0
+20260429,stablecoin,0,0,0
+20260429,stagflation,0,0,0
+20260429,subpoena|subpoenaed,1,0,0
+20260429,survey,0,0,0
+20260429,tariff,1,7,0
+20260429,tariff inflation,0,0,0
+20260429,tax,0,0,0
+20260429,trade war,0,0,0
+20260429,truflation,0,0,0
+20260429,trump,0,0,0
+20260429,uncertainty,2,1,1
+20260429,unchanged,1,0,0
+20260429,unemployment,2,3,1
+20260429,volatility,0,0,0
+20260429,wife,0,0,0
+20260429,yield curve,0,0,0
+20260617,2008|financial crisis,0,0,0
+20260617,50|fifty,0,0,0
+20260617,adp,0,0,0
+20260617,ai|artificial intelligence,1,5,0
+20260617,anchor,0,0,0
+20260617,anchor|anchored,0,0,0
+20260617,balance of risk,0,0,0
+20260617,balance sheet,3,2,0
+20260617,beige book,0,0,0
+20260617,bitcoin,0,0,0
+20260617,bitcoin|crypto,0,0,0
+20260617,central bank,0,8,0
+20260617,china,0,0,0
+20260617,citrini,0,0,0
+20260617,commodity,0,0,0
+20260617,confidence,0,0,0
+20260617,consumer confidence,0,0,0
+20260617,cook|lisa,0,0,0
+20260617,credit,0,0,0
+20260617,crypto reserve|cryptocurrency reserve,0,0,0
+20260617,crypto|cryptocurrency,0,0,0
+20260617,cut,0,0,0
+20260617,data,3,19,0
+20260617,deepseek,0,0,0
+20260617,default,0,0,0
+20260617,defense,0,0,0
+20260617,deport|deportation,0,0,0
+20260617,diesel,0,0,0
+20260617,disinflation,0,0,0
+20260617,dissent,0,0,0
+20260617,dollar,0,0,0
+20260617,dot plot,0,1,0
+20260617,dual,1,1,1
+20260617,earnings,0,0,0
+20260617,egg,0,2,0
+20260617,energy,1,1,1
+20260617,eu|european union,0,0,0
+20260617,expectation,0,2,0
+20260617,family feud|family fight,0,3,0
+20260617,forecast,0,2,0
+20260617,fort knox,0,0,0
+20260617,fraud,0,0,0
+20260617,fuel,0,0,0
+20260617,gas|gasoline|natural gas,0,0,0
+20260617,genius,0,0,0
+20260617,geopolitical,0,0,0
+20260617,gold,0,0,0
+20260617,good afternoon,0,0,0
+20260617,good day,1,0,0
+20260617,goods inflation,0,0,0
+20260617,growth,1,4,1
+20260617,immigration,0,0,0
+20260617,independence|independent,1,1,0
+20260617,inflation,7,12,1
+20260617,inflation expectation,0,0,0
+20260617,iran,0,0,0
+20260617,japan|japanese|yen,0,0,0
+20260617,judy shelton,0,0,0
+20260617,kalshi,0,0,0
+20260617,lawsuit,0,0,0
+20260617,layoff,0,0,0
+20260617,median,2,0,0
+20260617,michigan,0,0,0
+20260617,miran|stephen,0,0,0
+20260617,moderation,0,0,0
+20260617,national debt,0,0,0
+20260617,obvious,0,0,0
+20260617,oil,0,2,0
+20260617,overheating,0,0,0
+20260617,pandemic,0,0,0
+20260617,pardon,0,0,0
+20260617,pivot,0,0,0
+20260617,powell,0,0,0
+20260617,president,0,1,0
+20260617,probability,0,0,0
+20260617,productivity,3,1,1
+20260617,projection,4,0,0
+20260617,qe|quantitative easing,0,0,0
+20260617,qt|quantitative tightening,0,0,0
+20260617,r star|r*|r-star,0,0,0
+20260617,real wage,0,0,0
+20260617,recalibration,0,0,0
+20260617,recession,0,0,0
+20260617,reconciliation,0,0,0
+20260617,redemption,0,0,0
+20260617,renovation,0,0,0
+20260617,replace|replaced|replacement|replaces,0,0,0
+20260617,resign,0,0,0
+20260617,restrictive,0,1,0
+20260617,risk management,0,0,0
+20260617,shock,0,1,1
+20260617,shut down|shutdown,0,0,0
+20260617,slow down|slowdown,0,0,0
+20260617,soft landing,0,0,0
+20260617,softening,0,0,0
+20260617,spending,0,0,0
+20260617,stablecoin,0,0,0
+20260617,stagflation,0,0,0
+20260617,subpoena|subpoenaed,0,0,0
+20260617,survey,1,2,0
+20260617,tariff,0,0,0
+20260617,tariff inflation,0,0,0
+20260617,tax,0,0,0
+20260617,trade war,0,0,0
+20260617,truflation,0,0,0
+20260617,trump,0,0,0
+20260617,uncertainty,1,0,1
+20260617,unchanged,0,0,0
+20260617,unemployment,2,0,1
+20260617,volatility,0,0,0
+20260617,wife,0,0,0
+20260617,yield curve,0,0,0
+20260729,2008|financial crisis,0,1,0
+20260729,50|fifty,0,0,0
+20260729,adp,0,0,0
+20260729,ai|artificial intelligence,1,1,0
+20260729,anchor,0,0,0
+20260729,anchor|anchored,0,0,0
+20260729,balance of risk,0,0,0
+20260729,balance sheet,1,1,0
+20260729,beige book,0,0,0
+20260729,bitcoin,0,0,0
+20260729,bitcoin|crypto,0,0,0
+20260729,central bank,1,1,0
+20260729,china,0,0,0
+20260729,citrini,0,0,0
+20260729,commodity,0,0,0
+20260729,confidence,0,2,0
+20260729,consumer confidence,0,0,0
+20260729,cook|lisa,0,0,0
+20260729,credit,0,1,0
+20260729,crypto reserve|cryptocurrency reserve,0,0,0
+20260729,crypto|cryptocurrency,0,0,0
+20260729,cut,0,0,0
+20260729,data,2,14,0
+20260729,deepseek,0,0,0
+20260729,default,0,0,0
+20260729,defense,0,0,0
+20260729,deport|deportation,0,0,0
+20260729,diesel,0,0,0
+20260729,disinflation,0,0,0
+20260729,dissent,0,0,0
+20260729,dollar,0,2,0
+20260729,dot plot,0,0,0
+20260729,dual,0,0,1
+20260729,earnings,0,0,0
+20260729,egg,0,0,0
+20260729,energy,1,0,1
+20260729,eu|european union,0,0,0
+20260729,expectation,0,2,0
+20260729,family feud|family fight,0,4,0
+20260729,forecast,1,4,0
+20260729,fort knox,0,0,0
+20260729,fraud,0,0,0
+20260729,fuel,0,0,0
+20260729,gas|gasoline|natural gas,0,0,0
+20260729,genius,0,0,0
+20260729,geopolitical,0,0,0
+20260729,gold,0,0,0
+20260729,good afternoon,0,0,0
+20260729,good day,1,0,0
+20260729,goods inflation,0,0,0
+20260729,growth,4,2,1
+20260729,immigration,0,0,0
+20260729,independence|independent,0,0,0
+20260729,inflation,6,22,1
+20260729,inflation expectation,0,0,0
+20260729,iran,0,0,0
+20260729,japan|japanese|yen,0,0,0
+20260729,judy shelton,0,0,0
+20260729,kalshi,0,0,0
+20260729,lawsuit,0,0,0
+20260729,layoff,0,0,0
+20260729,median,0,0,0
+20260729,michigan,0,0,0
+20260729,miran|stephen,0,0,0
+20260729,moderation,0,0,0
+20260729,national debt,0,0,0
+20260729,obvious,0,0,0
+20260729,oil,0,0,0
+20260729,overheating,0,0,0
+20260729,pandemic,1,0,0
+20260729,pardon,0,0,0
+20260729,pivot,0,0,0
+20260729,powell,0,0,0
+20260729,president,0,0,0
+20260729,probability,0,0,0
+20260729,productivity,0,3,1
+20260729,projection,0,0,0
+20260729,qe|quantitative easing,0,0,0
+20260729,qt|quantitative tightening,0,0,0
+20260729,r star|r*|r-star,0,0,0
+20260729,real wage,0,0,0
+20260729,recalibration,0,0,0
+20260729,recession,0,0,0
+20260729,reconciliation,0,0,0
+20260729,redemption,0,0,0
+20260729,renovation,0,0,0
+20260729,replace|replaced|replacement|replaces,0,0,0
+20260729,resign,0,0,0
+20260729,restrictive,0,1,0
+20260729,risk management,0,0,0
+20260729,shock,3,7,1
+20260729,shut down|shutdown,0,0,0
+20260729,slow down|slowdown,0,0,0
+20260729,soft landing,0,0,0
+20260729,softening,0,0,0
+20260729,spending,0,0,0
+20260729,stablecoin,0,0,0
+20260729,stagflation,0,0,0
+20260729,subpoena|subpoenaed,0,0,0
+20260729,survey,0,1,0
+20260729,tariff,1,0,0
+20260729,tariff inflation,0,0,0
+20260729,tax,0,0,0
+20260729,trade war,0,0,0
+20260729,truflation,0,0,0
+20260729,trump,0,0,0
+20260729,uncertainty,1,0,1
+20260729,unchanged,0,0,0
+20260729,unemployment,1,0,1
+20260729,volatility,0,0,0
+20260729,wife,0,0,0
+20260729,yield curve,0,0,0
+20260916,2008|financial crisis,0,0,0
+20260916,50|fifty,0,1,0
+20260916,adp,0,0,0
+20260916,ai|artificial intelligence,0,2,0
+20260916,anchor,0,0,0
+20260916,anchor|anchored,1,0,0
+20260916,balance of risk,0,0,0
+20260916,balance sheet,0,0,0
+20260916,beige book,0,0,0
+20260916,bitcoin,0,0,0
+20260916,bitcoin|crypto,0,0,0
+20260916,central bank,2,4,0
+20260916,china,0,0,0
+20260916,citrini,0,0,0
+20260916,commodity,1,0,0
+20260916,confidence,0,0,0
+20260916,consumer confidence,0,0,0
+20260916,cook|lisa,0,0,0
+20260916,credit,2,1,0
+20260916,crypto reserve|cryptocurrency reserve,0,0,0
+20260916,crypto|cryptocurrency,0,0,0
+20260916,cut,0,0,0
+20260916,data,1,7,0
+20260916,deepseek,0,0,0
+20260916,default,0,0,0
+20260916,defense,0,0,0
+20260916,deport|deportation,0,0,0
+20260916,diesel,0,0,0
+20260916,disinflation,0,0,0
+20260916,dissent,0,0,0
+20260916,dollar,0,0,0
+20260916,dot plot,0,0,0
+20260916,dual,1,0,1
+20260916,earnings,1,0,0
+20260916,egg,0,0,0
+20260916,energy,0,1,0
+20260916,eu|european union,0,0,0
+20260916,expectation,1,0,0
+20260916,family feud|family fight,0,0,0
+20260916,forecast,0,3,0
+20260916,fort knox,0,0,0
+20260916,fraud,0,0,0
+20260916,fuel,0,0,0
+20260916,gas|gasoline|natural gas,0,0,0
+20260916,genius,0,0,0
+20260916,geopolitical,2,1,1
+20260916,gold,0,0,0
+20260916,good afternoon,0,0,0
+20260916,good day,1,0,0
+20260916,goods inflation,0,0,0
+20260916,growth,1,6,1
+20260916,immigration,0,0,0
+20260916,independence|independent,0,3,0
+20260916,inflation,11,7,1
+20260916,inflation expectation,1,0,0
+20260916,iran,0,0,0
+20260916,japan|japanese|yen,0,0,0
+20260916,judy shelton,0,0,0
+20260916,kalshi,0,0,0
+20260916,lawsuit,0,0,0
+20260916,layoff,0,0,0
+20260916,median,2,0,0
+20260916,michigan,0,0,0
+20260916,miran|stephen,0,0,0
+20260916,moderation,0,0,0
+20260916,national debt,0,0,0
+20260916,obvious,0,0,0
+20260916,oil,0,1,0
+20260916,overheating,0,0,0
+20260916,pandemic,0,0,0
+20260916,pardon,0,0,0
+20260916,pivot,0,0,0
+20260916,powell,0,0,0
+20260916,president,0,2,0
+20260916,probability,0,0,0
+20260916,productivity,1,0,1
+20260916,projection,4,0,0
+20260916,qe|quantitative easing,0,0,0
+20260916,qt|quantitative tightening,0,0,0
+20260916,r star|r*|r-star,0,0,0
+20260916,real wage,0,0,0
+20260916,recalibration,0,0,0
+20260916,recession,0,0,0
+20260916,reconciliation,0,0,0
+20260916,redemption,0,0,0
+20260916,renovation,0,0,0
+20260916,replace|replaced|replacement|replaces,0,0,0
+20260916,resign,0,0,0
+20260916,restrictive,1,1,0
+20260916,risk management,0,0,0
+20260916,shock,1,0,0
+20260916,shut down|shutdown,0,0,0
+20260916,slow down|slowdown,0,0,0
+20260916,soft landing,0,0,0
+20260916,softening,0,0,0
+20260916,spending,1,0,1
+20260916,stablecoin,0,0,0
+20260916,stagflation,0,0,0
+20260916,subpoena|subpoenaed,0,0,0
+20260916,survey,0,0,0
+20260916,tariff,0,0,0
+20260916,tariff inflation,0,0,0
+20260916,tax,0,0,0
+20260916,trade war,0,0,0
+20260916,truflation,0,0,0
+20260916,trump,0,0,0
+20260916,uncertainty,2,0,1
+20260916,unchanged,0,0,0
+20260916,unemployment,3,1,1
+20260916,volatility,0,0,0
+20260916,wife,0,0,0
+20260916,yield curve,0,0,0
+20261028,2008|financial crisis,0,3,0
+20261028,50|fifty,0,0,0
+20261028,adp,0,0,0
+20261028,ai|artificial intelligence,0,2,0
+20261028,anchor,0,0,0
+20261028,anchor|anchored,1,0,0
+20261028,balance of risk,0,0,0
+20261028,balance sheet,0,5,0
+20261028,beige book,0,0,0
+20261028,bitcoin,0,0,0
+20261028,bitcoin|crypto,0,0,0
+20261028,central bank,0,2,0
+20261028,china,0,0,0
+20261028,citrini,0,0,0
+20261028,commodity,0,0,0
+20261028,confidence,0,1,0
+20261028,consumer confidence,0,0,0
+20261028,cook|lisa,0,0,1
+20261028,credit,1,1,0
+20261028,crypto reserve|cryptocurrency reserve,0,0,0
+20261028,crypto|cryptocurrency,0,0,0
+20261028,cut,0,0,0
+20261028,data,0,4,0
+20261028,deepseek,0,0,0
+20261028,default,0,0,0
+20261028,defense,0,0,0
+20261028,deport|deportation,0,0,0
+20261028,diesel,0,0,0
+20261028,disinflation,0,0,0
+20261028,dissent,0,0,0
+20261028,dollar,0,0,0
+20261028,dot plot,0,0,0
+20261028,dual,2,2,1
+20261028,earnings,0,0,0
+20261028,egg,0,0,0
+20261028,energy,1,0,0
+20261028,eu|european union,0,0,0
+20261028,expectation,1,4,0
+20261028,family feud|family fight,0,1,0
+20261028,forecast,0,0,0
+20261028,fort knox,0,0,0
+20261028,fraud,0,0,0
+20261028,fuel,0,0,0
+20261028,gas|gasoline|natural gas,0,1,0
+20261028,genius,0,0,0
+20261028,geopolitical,2,2,1
+20261028,gold,0,0,0
+20261028,good afternoon,0,0,0
+20261028,good day,1,0,0
+20261028,goods inflation,0,0,0
+20261028,growth,5,3,1
+20261028,immigration,0,0,0
+20261028,independence|independent,0,2,0
+20261028,inflation,6,14,1
+20261028,inflation expectation,1,1,0
+20261028,iran,0,0,0
+20261028,japan|japanese|yen,0,1,0
+20261028,judy shelton,0,0,0
+20261028,kalshi,0,0,0
+20261028,lawsuit,0,0,0
+20261028,layoff,0,0,0
+20261028,median,0,0,0
+20261028,michigan,0,0,0
+20261028,miran|stephen,0,0,0
+20261028,moderation,0,0,0
+20261028,national debt,0,0,0
+20261028,obvious,0,1,0
+20261028,oil,0,6,0
+20261028,overheating,0,0,0
+20261028,pandemic,0,0,0
+20261028,pardon,0,0,0
+20261028,pivot,0,0,0
+20261028,powell,0,0,0
+20261028,president,0,0,0
+20261028,probability,0,0,0
+20261028,productivity,1,6,1
+20261028,projection,0,0,0
+20261028,qe|quantitative easing,0,0,0
+20261028,qt|quantitative tightening,0,0,0
+20261028,r star|r*|r-star,0,0,0
+20261028,real wage,0,0,0
+20261028,recalibration,0,0,0
+20261028,recession,0,0,0
+20261028,reconciliation,0,0,0
+20261028,redemption,0,0,0
+20261028,renovation,0,0,0
+20261028,replace|replaced|replacement|replaces,0,0,0
+20261028,resign,0,0,0
+20261028,restrictive,0,0,0
+20261028,risk management,0,0,0
+20261028,shock,0,0,0
+20261028,shut down|shutdown,0,0,0
+20261028,slow down|slowdown,0,0,0
+20261028,soft landing,0,0,0
+20261028,softening,0,0,0
+20261028,spending,2,0,1
+20261028,stablecoin,0,0,0
+20261028,stagflation,0,0,0
+20261028,subpoena|subpoenaed,0,0,0
+20261028,survey,1,0,0
+20261028,tariff,0,0,0
+20261028,tariff inflation,0,0,0
+20261028,tax,0,0,0
+20261028,trade war,0,0,0
+20261028,truflation,0,0,0
+20261028,trump,0,0,0
+20261028,uncertainty,1,0,1
+20261028,unchanged,0,0,0
+20261028,unemployment,2,0,1
+20261028,volatility,1,0,0
+20261028,wife,0,0,0
+20261028,yield curve,0,0,0
+20261209,2008|financial crisis,0,0,0
+20261209,50|fifty,0,0,0
+20261209,adp,0,0,0
+20261209,ai|artificial intelligence,0,0,0
+20261209,anchor,0,0,0
+20261209,anchor|anchored,0,0,0
+20261209,balance of risk,0,0,0
+20261209,balance sheet,0,0,0
+20261209,beige book,0,0,0
+20261209,bitcoin,0,0,0
+20261209,bitcoin|crypto,0,0,0
+20261209,central bank,1,1,0
+20261209,china,0,0,0
+20261209,citrini,0,0,0
+20261209,commodity,1,1,0
+20261209,confidence,1,3,0
+20261209,consumer confidence,0,0,0
+20261209,cook|lisa,0,0,0
+20261209,credit,2,2,0
+20261209,crypto reserve|cryptocurrency reserve,0,0,0
+20261209,crypto|cryptocurrency,0,0,0
+20261209,cut,0,1,0
+20261209,data,0,1,0
+20261209,deepseek,0,0,0
+20261209,default,0,0,0
+20261209,defense,0,0,0
+20261209,deport|deportation,0,0,0
+20261209,diesel,0,0,0
+20261209,disinflation,0,0,0
+20261209,dissent,0,0,0
+20261209,dollar,4,0,0
+20261209,dot plot,2,0,0
+20261209,dual,1,1,1
+20261209,earnings,0,0,0
+20261209,egg,0,0,0
+20261209,energy,1,0,0
+20261209,eu|european union,0,0,0
+20261209,expectation,0,0,0
+20261209,family feud|family fight,0,1,0
+20261209,forecast,0,3,0
+20261209,fort knox,0,0,0
+20261209,fraud,0,0,0
+20261209,fuel,0,0,0
+20261209,gas|gasoline|natural gas,0,0,0
+20261209,genius,0,0,0
+20261209,geopolitical,1,0,1
+20261209,gold,0,0,0
+20261209,good afternoon,0,0,0
+20261209,good day,1,0,0
+20261209,goods inflation,0,0,0
+20261209,growth,4,2,1
+20261209,immigration,0,0,0
+20261209,independence|independent,0,3,0
+20261209,inflation,13,19,1
+20261209,inflation expectation,0,0,0
+20261209,iran,0,0,0
+20261209,japan|japanese|yen,0,0,0
+20261209,judy shelton,0,0,0
+20261209,kalshi,0,0,0
+20261209,lawsuit,0,0,0
+20261209,layoff,1,0,0
+20261209,median,2,0,0
+20261209,michigan,0,0,0
+20261209,miran|stephen,0,0,0
+20261209,moderation,0,0,0
+20261209,national debt,0,0,0
+20261209,obvious,0,0,0
+20261209,oil,0,0,0
+20261209,overheating,0,0,0
+20261209,pandemic,1,0,0
+20261209,pardon,0,0,0
+20261209,pivot,0,0,0
+20261209,powell,0,0,0
+20261209,president,1,6,0
+20261209,probability,0,0,0
+20261209,productivity,1,2,1
+20261209,projection,2,0,0
+20261209,qe|quantitative easing,0,0,0
+20261209,qt|quantitative tightening,0,0,0
+20261209,r star|r*|r-star,0,0,0
+20261209,real wage,0,0,0
+20261209,recalibration,0,0,0
+20261209,recession,0,0,0
+20261209,reconciliation,0,0,0
+20261209,redemption,0,0,0
+20261209,renovation,0,0,0
+20261209,replace|replaced|replacement|replaces,0,0,0
+20261209,resign,0,0,0
+20261209,restrictive,0,0,0
+20261209,risk management,0,0,0
+20261209,shock,1,3,0
+20261209,shut down|shutdown,0,0,0
+20261209,slow down|slowdown,0,0,0
+20261209,soft landing,0,0,0
+20261209,softening,0,0,0
+20261209,spending,2,0,1
+20261209,stablecoin,0,0,0
+20261209,stagflation,0,0,0
+20261209,subpoena|subpoenaed,0,0,0
+20261209,survey,0,0,0
+20261209,tariff,0,0,0
+20261209,tariff inflation,0,0,0
+20261209,tax,0,0,0
+20261209,trade war,0,0,0
+20261209,truflation,0,0,0
+20261209,trump,0,0,0
+20261209,uncertainty,1,0,1
+20261209,unchanged,0,0,0
+20261209,unemployment,2,1,1
+20261209,volatility,1,0,0
+20261209,wife,0,0,0
+20261209,yield curve,0,0,0
